@@ -21,7 +21,7 @@ import json
 import re
 from html import escape
 
-WORKSPACE_ROOT = "/Users/quangtri/Documents/Bryan-Portfolio-Antigravity"
+WORKSPACE_ROOT = os.path.dirname(os.path.abspath(__file__))
 SOURCE_JSON = os.path.join(WORKSPACE_ROOT, "fintech-intelligence", "edition-data.json")
 OUT_TARGETS = [
     os.path.join(WORKSPACE_ROOT, "pilot-output", "newsletter-preview.html"),

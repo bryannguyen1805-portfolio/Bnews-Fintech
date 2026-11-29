@@ -41,7 +41,7 @@ def get_latest_market_trading_day(edition_date_str: str) -> str:
     except Exception:
         return edition_date_str
 
-WORKSPACE_ROOT = "/Users/quangtri/Documents/Bryan-Portfolio-Antigravity"
+WORKSPACE_ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
 PILOT_OUTPUT_DIR = os.path.join(WORKSPACE_ROOT, "pilot-output")
 P07_DIR = os.path.join(WORKSPACE_ROOT, "BRYAN_FINTECH_INTELLIGENCE", "03_WORKING_PHASES", "PHASE07_R1.0.4-P1")
 RUNTIME_DIR = os.path.join(P07_DIR, "04_INTELLIGENCE_OUTPUTS", "PHASE07_RUNTIME")
@@ -169,6 +169,12 @@ try:
 except ImportError:
     ED43_COVER_OVERRIDE = {}
     ED43_ARTICLE_INTEL = {}
+
+try:
+    from ed44_editorial_content import ED44_COVER_OVERRIDE, ED44_ARTICLE_INTEL
+except ImportError:
+    ED44_COVER_OVERRIDE = {}
+    ED44_ARTICLE_INTEL = {}
 
 from html.parser import HTMLParser
 
@@ -713,8 +719,10 @@ def derive_daily_cover_story(eligible_news, market_pulse, edition_date, ct_raw=N
             "monitoringWatchpoint": "Theo dõi sát diễn biến phiên tiếp theo."
         }
 
-    # Check explicit curated lead override first (ED43, ED42, ED41, ED40, ED39, ED38, ED37, ED36, ED35, ED34, ED33, ED32, ED31, ED30 or ED29)
-    if "28/11/2026" in str(edition_date) or "2026-11-28" in str(edition_date):
+    # Check explicit curated lead override first (ED44, ED43, ED42, ED41, ED40, ED39, ED38, ED37, ED36, ED35, ED34, ED33, ED32, ED31, ED30 or ED29)
+    if "29/11/2026" in str(edition_date) or "2026-11-29" in str(edition_date):
+        cover_override = ED44_COVER_OVERRIDE
+    elif "28/11/2026" in str(edition_date) or "2026-11-28" in str(edition_date):
         cover_override = ED43_COVER_OVERRIDE
     elif "27/11/2026" in str(edition_date) or "2026-11-27" in str(edition_date):
         cover_override = ED42_COVER_OVERRIDE
@@ -1148,6 +1156,7 @@ def main():
     # 3. Build Verified Eligible News List with rich, event-specific analysis
     eligible_news = []
     records = news_raw.get("records", [])
+    is_ed44 = ("29/11/2026" in str(edition_date_display) or "2026-11-29" in str(edition_date_raw))
     is_ed43 = ("28/11/2026" in str(edition_date_display) or "2026-11-28" in str(edition_date_raw))
     is_ed42 = ("27/11/2026" in str(edition_date_display) or "2026-11-27" in str(edition_date_raw))
     is_ed41 = ("26/11/2026" in str(edition_date_display) or "2026-11-26" in str(edition_date_raw))
@@ -1178,7 +1187,9 @@ def main():
             pub_display = pub_time[:16].replace("T", " ")
 
         curated = None
-        if is_ed43:
+        if is_ed44:
+            curated = ED44_ARTICLE_INTEL.get(origin_evt_id)
+        elif is_ed43:
             curated = ED43_ARTICLE_INTEL.get(origin_evt_id)
         elif is_ed42:
             curated = ED42_ARTICLE_INTEL.get(origin_evt_id)
@@ -1411,6 +1422,97 @@ def main():
             "lockNotice": "Mã tham chiếu 'Khách quốc tế' và link tra cứu gốc tại Báo Thanh Niên đã được khóa cố định theo chỉ đạo điều hành."
         }
     }
+
+    _ED44_MARKET_PULSE_DEFS = [
+        {
+            **LOCKED_MARKET_PULSE_REGISTRY["usdVndCenter"],
+            "articleTitle": "Tỷ giá USD hôm nay 29/11: Tỷ giá trung tâm ổn định 25.687đ, VCB bán ra 26.030đ, DXY neo 104,04 điểm",
+            "value": "25.687 VND/USD",
+            "unit": "VND/USD",
+            "asOf": "2026-11-29",
+            "referenceValue": "NHNN: 25.687 VND/USD (ổn định) | VCB: 25.620 - 26.030 VND/USD | DXY: 104,04 điểm",
+            "change": "Trung tâm 25.687đ (ổn định) · VCB 26.030đ",
+            "compactDelta": "NHNN 0đ · DXY 104,04",
+            "compactSubRef": "VCB: 25.620 - 26.030 VND/USD",
+            "dailyArticleUrl": "https://vov.vn/thi-truong/ty-gia-usd-hom-nay-2911-ty-gia-trung-tam-o-muc-25687-dongusd-post1354022.vov",
+            "secondarySourceUrls": [
+                "https://thanhnien.vn/gia-usd-hom-nay-29112026-giu-da-tang-cung-euro-yen-nhat-185261128181325714.htm"
+            ],
+            "statusReason": "Sáng 29/11/2026, NHNN giữ tỷ giá trung tâm ở mức 25.687 VND/USD (biên độ giao dịch NHTM 25.500–26.921 VND/USD). Tại Vietcombank, USD niêm yết 25.620 VND/USD mua tiền mặt, 25.650 VND/USD mua chuyển khoản và 26.030 VND/USD bán ra; BIDV giữ 25.660–26.040 VND/USD, ACB 25.630–26.020 VND/USD, tự do 26.460–26.560 VND/USD khi DXY neo 104,04 điểm.",
+            "financialInterpretation": "Tỷ giá bán USD tại Vietcombank neo trên mốc 26.030 đồng khi DXY duy trì vùng đỉnh 22 tháng (104,04 điểm) buộc doanh nghiệp xuất nhập khẩu tối ưu dòng tiền ngoại tệ và thúc đẩy tính năng chuyển đổi ngoại tệ động (DCC) trên SmartPOS.",
+            "monitoringWatchpoint": "Theo dõi phản ứng tỷ giá đầu tuần khi FedWatch định giá 99% xác suất Fed tăng lãi suất vào cuộc họp ngày 8–9/12.",
+            "status": "negative",
+            "verificationStatus": "VERIFIED",
+            "publishedAt": "2026-11-29T07:30:00+07:00",
+            "observationAt": "2026-11-29T09:55:00+07:00"
+        },
+        {
+            **LOCKED_MARKET_PULSE_REGISTRY["maxDeposit12M"],
+            "articleTitle": "Lãi suất ngân hàng 29/11: Agribank hạ mạnh lãi suất online 12T về 5,4%/năm (-1,4đ%), VCBNeo giữ 7,0%/năm",
+            "value": "7,00%/năm",
+            "unit": "%/năm",
+            "asOf": "2026-11-29",
+            "referenceValue": "Big4 (12T): 5,4%/năm (Agribank hạ -1,4đ% online) | VCBNeo 12T: 7,0% | Cake 12T: 6,9% (ưu đãi tới 9,1% hết 30/11)",
+            "change": "Big4 5,4% (Agribank -1,4đ% online) · NHTMCP 6,9–7,0%",
+            "compactDelta": "Big4 5,4% · NHTMCP 7,0%",
+            "compactSubRef": "Agribank hạ online · VCBNeo 7,0%",
+            "dailyArticleUrl": "https://cafef.vn/agribank-vua-giam-manh-lai-suat-tiet-kiem-co-ky-han-giam-toi-31-diem-188261129095940422.chn",
+            "secondarySourceUrls": [
+                "https://laodong.vn/kinh-doanh/lai-suat-ngan-hang-hom-nay-2911-ky-han-12-thang-cao-nhat-10-1808338.ldo"
+            ],
+            "statusReason": "Sáng 29/11/2026, Agribank điều chỉnh giảm mạnh lãi suất tiền gửi trực tuyến tới 3,1 điểm % ở kỳ hạn 6–11T (còn 3,5%/năm) và hạ kỳ hạn 12–23T online từ 6,8% xuống 5,4%/năm (ngang tại quầy Big4, cao nhất 24T+ là 5,5%/năm). Ở khối NHTMCP, VCBNeo niêm yết 12T 7,0%/năm, Cake by VPBank 6,9%/năm (ưu đãi +2,2% tới 9,1%/năm hết 30/11).",
+            "financialInterpretation": "Động thái hạ đồng loạt lãi suất online của Agribank về 5,4%/năm (12T) nới rộng khoảng cách 1,5–1,6 điểm % so với khối NHTMCP, tạo dư địa giảm chi phí vốn đầu vào và hỗ trợ các chương trình trả góp 0% cuối năm.",
+            "monitoringWatchpoint": "Theo dõi động thái điều chỉnh biểu lãi suất online của các ngân hàng Big4 còn lại và NHTMCP trong tuần đầu tháng 12.",
+            "status": "positive",
+            "verificationStatus": "VERIFIED",
+            "publishedAt": "2026-11-29T09:59:00+07:00",
+            "observationAt": "2026-11-29T09:59:00+07:00"
+        },
+        {
+            **LOCKED_MARKET_PULSE_REGISTRY["vnIndex"],
+            "articleTitle": "Chứng khoán cuối tuần 29/11: VN-Index chốt 1.653,9 điểm (+1,49% phiên 27/11), cả tuần giảm 34,89 điểm (-2,07%)",
+            "value": "1.653,90 điểm",
+            "unit": "Điểm",
+            "asOf": "2026-11-27",
+            "referenceValue": "Chốt 27/11: 1.653,9đ (+24,22đ; +1,49%) | Tuần 23–27/11: -34,89đ (-2,07%) | Vùng thử thách: 1.640–1.660đ",
+            "change": "Chốt 27/11: 1.653,9đ (+1,49%) · Cả tuần -34,89đ (-2,07%)",
+            "compactDelta": "Chốt +1,49% · Tuần -2,07%",
+            "compactSubRef": "Tích lũy 1.640–1.660 điểm",
+            "dailyArticleUrl": "https://thoibaonganhang.vn/tuan-giao-dich-giau-cam-xuc-ban-thao-dien-rong-vn-index-danh-roi-gan-35-diem-191394.html",
+            "secondarySourceUrls": [
+                "https://bnews.vn/chung-khoan-tuan-da-u-tha-ng-cuoi-nam-truoc-thu-thach-phuc-hoi/446017.html"
+            ],
+            "statusReason": "Tổng kết tuần giao dịch 23–27/11/2026 trước phiên đầu tuần mới, VN-Index hồi +24,22 điểm (+1,49%) trong phiên 27/11 đóng cửa tại 1.653,90 điểm nhưng vẫn mất 34,89 điểm (-2,07%) cả tuần do áp lực bán tháo từ biến số thuế quan Mỹ; HNX-Index về 228,11 điểm (-2,76%). BSC và SHS dự báo chỉ số tích lũy quanh 1.640–1.660 điểm.",
+            "financialInterpretation": "Nhịp giằng co quanh vùng 1.640–1.660 điểm sau tuần giảm 34,89 điểm phản ánh tâm lý phòng thủ của nhà đầu tư cá nhân trước rủi ro thuế quan, thúc đẩy xu hướng phân bổ chi tiêu qua thanh toán trả góp và tích điểm hoàn tiền.",
+            "monitoringWatchpoint": "Theo dõi thanh khoản sàn HOSE khi bước vào tuần giao dịch đầu tháng 12 và khả năng giữ vững vùng hỗ trợ 1.640–1.660 điểm.",
+            "status": "positive",
+            "verificationStatus": "VERIFIED",
+            "publishedAt": "2026-11-29T08:08:00+07:00",
+            "observationAt": "2026-11-27T15:00:00+07:00"
+        },
+        {
+            **LOCKED_MARKET_PULSE_REGISTRY["inboundTourists"],
+            "articleTitle": "Khách quốc tế 10T/2026 đạt 19,54 triệu lượt (+13,8% YoY), châu Âu tăng 51,5% trong chặng nước rút",
+            "value": "19,54 Triệu lượt",
+            "unit": "Triệu lượt",
+            "asOf": "10T/2026",
+            "referenceValue": "10T/2026: 19,54 triệu lượt (+13,8% YoY; 78% mục tiêu 25M) | Riêng T10: 1,85M (+4,9% MoM) | Châu Âu +51,5% YoY",
+            "change": "10T: 19,54M (+13,8% YoY) · Châu Âu +51,5% YoY",
+            "compactDelta": "10T +13,8% · Châu Âu +51,5%",
+            "compactSubRef": "78% mục tiêu 25M · T11–12 cao điểm",
+            "dailyArticleUrl": "https://baodautu.vn/du-lich-viet-voi-bai-toan-thu-hut-khach-quoc-te-trong-chang-nuoc-rut-d744639.html",
+            "secondarySourceUrls": [
+                "https://thanhnien.vn/viet-nam-don-195-trieu-khach-quoc-te-khach-chau-au-tang-manh-185261103141701446.htm"
+            ],
+            "statusReason": "Theo Cục Du lịch Quốc gia Việt Nam, lũy kế 10 tháng năm 2026 Việt Nam đón 19.535.396 lượt khách quốc tế (+13,8% YoY, đạt 78% mục tiêu 25 triệu lượt; riêng tháng 10 đạt 1.854.682 lượt, +4,9% MoM), dẫn đầu bởi Trung Quốc (~4,4 triệu), Hàn Quốc (3,4 triệu) và Nga (1,25 triệu) với khu vực châu Âu tăng mạnh 51,5% YoY.",
+            "financialInterpretation": "Đà tăng trưởng 51,5% từ thị trường châu Âu cùng cao điểm đón khách mùa đông cuối năm mở rộng nhu cầu chấp nhận thẻ EMV Contactless, DCC và VietQR Global tại các điểm bán du lịch, lưu trú và bán lẻ.",
+            "monitoringWatchpoint": "Theo dõi số liệu chính thức khách quốc tế tháng 11/2026 dự kiến công bố đầu tháng 12 và doanh số giao dịch thẻ quốc tế mùa cao điểm.",
+            "status": "positive",
+            "verificationStatus": "VERIFIED",
+            "publishedAt": "2026-11-26T08:46:00+07:00",
+            "observationAt": "2026-11-29T08:30:00+07:00"
+        }
+    ]
 
     _ED43_MARKET_PULSE_DEFS = [
         {
@@ -2056,7 +2158,10 @@ def main():
         }
     ]
 
-    if "28/11/2026" in str(edition_date_display) or "2026-11-28" in str(edition_date_raw):
+    if "29/11/2026" in str(edition_date_display) or "2026-11-29" in str(edition_date_raw):
+        CORE_4_DEFS = _ED44_MARKET_PULSE_DEFS
+        raw_indicators = []
+    elif "28/11/2026" in str(edition_date_display) or "2026-11-28" in str(edition_date_raw):
         CORE_4_DEFS = _ED43_MARKET_PULSE_DEFS
         raw_indicators = []
     elif "27/11/2026" in str(edition_date_display) or "2026-11-27" in str(edition_date_raw):
@@ -2632,7 +2737,10 @@ def main():
         ]
 
     # Dynamic synchronization from live daily market-pulse.json if available (strict semantic + unit match)
-    if "28/11/2026" in str(edition_date_display) or "2026-11-28" in str(edition_date_raw):
+    if "29/11/2026" in str(edition_date_display) or "2026-11-29" in str(edition_date_raw):
+        CORE_4_DEFS = _ED44_MARKET_PULSE_DEFS
+        raw_indicators = []
+    elif "28/11/2026" in str(edition_date_display) or "2026-11-28" in str(edition_date_raw):
         CORE_4_DEFS = _ED43_MARKET_PULSE_DEFS
         raw_indicators = []
     elif "27/11/2026" in str(edition_date_display) or "2026-11-27" in str(edition_date_raw):

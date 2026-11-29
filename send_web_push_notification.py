@@ -17,7 +17,7 @@ import re
 import sys
 import json
 
-WORKSPACE_ROOT = "/Users/quangtri/Documents/Bryan-Portfolio-Antigravity"
+WORKSPACE_ROOT = os.path.dirname(os.path.abspath(__file__))
 EDITION_JSON = os.path.join(WORKSPACE_ROOT, "fintech-intelligence", "edition-data.json")
 DEFAULT_SA_PATH = os.path.expanduser("~/.gemini/config/firebase/bnews-11b05-service-account.json")
 

@@ -1,0 +1,2401 @@
+{
+  "cards": [
+    {
+      "decisionId": "DECISION-01",
+      "decisionTitle": "Mở rộng Chấp nhận Thanh toán cho Du lịch, Khách sạn & Bán lẻ Quốc tế",
+      "title": "Mở rộng Chấp nhận Thanh toán cho Du lịch, Khách sạn & Bán lẻ Quốc tế",
+      "headline": "Mở rộng Chấp nhận Thanh toán cho Du lịch, Khách sạn & Bán lẻ Quốc tế",
+      "decisionCategory": "COMMERCIAL_OPPORTUNITY",
+      "executiveSummary": "Sản lượng khách du lịch quốc tế đạt 19.54 Triệu lượt.",
+      "whatChanged": "Sản lượng khách du lịch quốc tế đạt 19.54 Triệu lượt.",
+      "whyItMatters": "Tác động lan tỏa từ sự chuyển dịch của Du lịch, Khách sạn & Bán lẻ Quốc tế mở ra cơ hội gia tăng doanh số thanh toán số và tối ưu chi phí đối soát.",
+      "supportingThesisIds": [
+        "THESIS-04"
+      ],
+      "supportingThesisId": "THESIS-04",
+      "supportingChainIds": [
+        "CHAIN-01"
+      ],
+      "supportingMacroChainId": "CHAIN-01",
+      "supportingRadarIds": [
+        "RADAR-01"
+      ],
+      "supportingRadarSignalId": "RADAR-01",
+      "relatedRadarIds": [
+        "RADAR-01"
+      ],
+      "supportingEventIds": [
+        "EVT-20261129-062",
+        "EVT-20261129-024",
+        "EVT-20261129-118",
+        "EVT-20261129-095",
+        "EVT-20261129-241",
+        "EVT-20261129-022",
+        "EVT-20261129-018",
+        "EVT-20261129-133",
+        "EVT-20261129-083",
+        "EVT-20261129-019",
+        "EVT-20261129-005",
+        "EVT-20261129-009",
+        "EVT-20261129-055",
+        "EVT-20261129-160",
+        "EVT-20261129-178",
+        "EVT-20261129-002",
+        "EVT-20261129-042",
+        "EVT-20261129-111",
+        "EVT-20261129-063",
+        "EVT-20261129-067",
+        "EVT-20261129-087",
+        "EVT-20261129-030",
+        "EVT-20261129-098",
+        "EVT-20261129-169",
+        "EVT-20261129-008",
+        "EVT-20261129-006",
+        "EVT-20261129-107",
+        "EVT-20261129-120",
+        "EVT-20261129-003",
+        "EVT-20261129-074",
+        "EVT-20261129-188",
+        "EVT-20261129-054",
+        "EVT-20261129-079",
+        "EVT-20261129-021",
+        "EVT-20261129-127",
+        "EVT-20261129-011",
+        "EVT-20261129-076",
+        "EVT-20261129-205"
+      ],
+      "supportingMarketPulseIds": [
+        "MP-07"
+      ],
+      "supportingFacts": [],
+      "supportingFactIds": [],
+      "opportunity": "Triển khai SmartPOS chấp nhận đa thẻ quốc tế kết hợp mã VietQR Global và DCC chuyển đổi ngoại tệ linh hoạt.",
+      "opportunities": [
+        "Triển khai SmartPOS chấp nhận đa thẻ quốc tế kết hợp mã VietQR Global và DCC chuyển đổi ngoại tệ linh hoạt."
+      ],
+      "risk": "Rủi ro thích ứng công nghệ và chi phí lắp đặt thiết bị đầu cuối tại điểm bán.",
+      "risks": [
+        "Rủi ro thích ứng công nghệ và chi phí lắp đặt thiết bị đầu cuối tại điểm bán."
+      ],
+      "recommendedAction": "VALIDATE",
+      "monitoringTriggers": [
+        "Doanh số giao dịch và tốc độ phủ điểm chấp nhận thanh toán tại Du lịch, Khách sạn & Bán lẻ Quốc tế."
+      ],
+      "timeHorizon": "IMMEDIATE_1_2_WEEKS",
+      "confidence": "MEDIUM",
+      "confidenceLevel": "MEDIUM",
+      "limitations": [
+        "Cần đối chiếu số liệu triển khai thực tế và năng lực tích hợp hệ thống của các bên trước khi mở rộng quy mô."
+      ],
+      "evidenceReferences": [
+        {
+          "referenceId": "EVT-20261129-062",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/vua-phat-hanh-160-ty-dong-trai-phieu-lai-suat-12-nam-vesco-doi-mat-ap-luc-tai-chinh-ra-sao-188261129003626144.chn",
+          "canonicalUrl": "https://cafef.vn/vua-phat-hanh-160-ty-dong-trai-phieu-lai-suat-12-nam-vesco-doi-mat-ap-luc-tai-chinh-ra-sao-188261129003626144.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_065_48d4d6114d.html",
+          "evidenceSha256": "48d4d6114d54c36152e334be115fa4b20c3ec46b6ed0166b11c45e1f022094de",
+          "supportingQuote": "CTCP Dịch vụ Điện tử Việt (VESCO) vừa công bố hoàn tất phát hành lô trái phiếu mã VSBL12601 với tổng giá trị 160 tỷ đồng."
+        },
+        {
+          "referenceId": "EVT-20261129-024",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://nguoiquansat.vn/tong-giam-doc-shb-ngo-thu-ha-duoc-un-women-vinh-danh-tai-weps-awards-2026-330595.html",
+          "canonicalUrl": "https://nguoiquansat.vn/tong-giam-doc-shb-ngo-thu-ha-duoc-un-women-vinh-danh-tai-weps-awards-2026-330595.html",
+          "publisher": "Tạp chí Người Quan Sát",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_025_6230faf0f5.html",
+          "evidenceSha256": "6230faf0f5dd1affb06622233bd5084683674ef8b0d4e12912c00da2a951b2d6",
+          "supportingQuote": "WEPs Awards Việt Nam 2026 do UN Women phối hợp với Bộ Ngoại giao và Thương mại Australia (DFAT) tổ chức thông qua Quan hệ Đối tác Mekong - Australia."
+        },
+        {
+          "referenceId": "EVT-20261129-118",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/ngay-29-11-gui-duoi-100-trieu-dong-ky-han-9-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261128230855111.chn",
+          "canonicalUrl": "https://cafef.vn/ngay-29-11-gui-duoi-100-trieu-dong-ky-han-9-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261128230855111.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_121_0b69060982.html",
+          "evidenceSha256": "0b69060982db3a401922994abac04952945e5c34b9244c86b92f66b11155962f",
+          "supportingQuote": "Gửi tại quầy: VPBank có lãi suất cao nhất Theo biểu lãi suất đang áp dụng, VPBank niêm yết lãi suất tiền gửi tại quầy kỳ hạn 9 tháng ở mức 6,3%/năm đối với khoản tiền gửi dưới 1 tỷ"
+        },
+        {
+          "referenceId": "EVT-20261129-095",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/than-trong-phuong-an-doi-ga-ha-noi-va-giap-bat-ve-phu-xuyen-188261129073534687.chn",
+          "canonicalUrl": "https://cafef.vn/than-trong-phuong-an-doi-ga-ha-noi-va-giap-bat-ve-phu-xuyen-188261129073534687.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_098_ead42be5bf.html",
+          "evidenceSha256": "ead42be5bfba5ef34aacabbb3fc1580561b866be477199954cb2dff591c40621",
+          "supportingQuote": "Phương án chuyển hoạt động đón, trả khách tại ga Hà Nội và vận tải hàng hóa tại ga Giáp Bát về ga Phú Xuyên đang được đề xuất."
+        },
+        {
+          "referenceId": "EVT-20261129-241",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/dong-cua-nha-may-trung-quoc-hang-dien-tu-my-tang-gap-doi-quy-mo-o-viet-nam-doanh-thu-tang-hon-100-188261128113919512.chn",
+          "canonicalUrl": "https://cafef.vn/dong-cua-nha-may-trung-quoc-hang-dien-tu-my-tang-gap-doi-quy-mo-o-viet-nam-doanh-thu-tang-hon-100-188261128113919512.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_245_259600daed.html",
+          "evidenceSha256": "259600daedf4ef04aba1590dbe0d02c5eef072057faae0ab564146e0109d2b85",
+          "supportingQuote": "Trong báo cáo thường niên năm tài chính 2026, Key Tronic (Nasdaq: KTCC), doanh nghiệp gia công điện tử của Mỹ, công bố kết quả tái cấu trúc mạng lưới sản xuất toàn cầu với những th"
+        },
+        {
+          "referenceId": "EVT-20261129-022",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://nguoiquansat.vn/so-xay-dung-de-nghi-ha-noi-xem-xet-giao-green-sm-nghien-cuu-du-an-xe-dien-moi-tai-thu-do-330677.html",
+          "canonicalUrl": "https://nguoiquansat.vn/so-xay-dung-de-nghi-ha-noi-xem-xet-giao-green-sm-nghien-cuu-du-an-xe-dien-moi-tai-thu-do-330677.html",
+          "publisher": "Tạp chí Người Quan Sát",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_023_f7c532e46b.html",
+          "evidenceSha256": "f7c532e46bea629a3fd2bd0c4388c6c9765142e97df4b18520020ad722a025dc",
+          "supportingQuote": "Doanh nghiệp dự kiến tự bố trí kinh phí nghiên cứu, xây dựng phương án triển khai mô hình."
+        },
+        {
+          "referenceId": "EVT-20261129-018",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://vietnamnet.vn/gia-xang-dau-hom-nay-29-11-the-gioi-trai-chieu-trong-nuoc-giam-2579877.html",
+          "canonicalUrl": "https://vietnamnet.vn/gia-xang-dau-hom-nay-29-11-the-gioi-trai-chieu-trong-nuoc-giam-2579877.html",
+          "publisher": "Báo VietNamNet",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_019_eea92d9f1e.html",
+          "evidenceSha256": "eea92d9f1eec1ffd5120ca490e44b1f60568297321cff660cd009aa1c0c0c3f2",
+          "supportingQuote": "Giá xăng dầu hôm nay 28/11: Thế giới giảm, xăng trong nước về 19.000 đồng/lít Giá xăng dầu hôm nay (28/11) trên thị trường quốc tế giảm nhẹ."
+        },
+        {
+          "referenceId": "EVT-20261129-133",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://nguoiquansat.vn/ngay-mai-29-11-nha-may-o-to-trung-quoc-dau-tien-tai-viet-nam-chinh-thuc-khanh-thanh-330642.html",
+          "canonicalUrl": "https://nguoiquansat.vn/ngay-mai-29-11-nha-may-o-to-trung-quoc-dau-tien-tai-viet-nam-chinh-thuc-khanh-thanh-330642.html",
+          "publisher": "Tạp chí Người Quan Sát",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_136_d13564f70c.html",
+          "evidenceSha256": "d13564f70cfc1be869b7c91a6f08490caa39e61bc744ecedfb32e52281d80f3d",
+          "supportingQuote": "Ngày 29/11, liên doanh Chery và Geleximco sẽ khánh thành nhà máy ô tô Omoda & Jaecoo vốn đầu tư 319 triệu USD tại Khu công nghiệp Hưng Phú - Tiền Hải, công suất 120.000 xe/năm."
+        },
+        {
+          "referenceId": "EVT-20261129-083",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/nghich-canh-xang-dau-mien-tay-tiet-lo-chieu-bai-thoat-chet-188261129075400273.chn",
+          "canonicalUrl": "https://cafef.vn/nghich-canh-xang-dau-mien-tay-tiet-lo-chieu-bai-thoat-chet-188261129075400273.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_086_a6c0538640.html",
+          "evidenceSha256": "a6c053864004802fbf8c2f5d5bdc12c0a76e255a1f2e1683075c5840333a9227",
+          "supportingQuote": "Thống kê của ngành công thương cho thấy, tại Vĩnh Long, trong 10 tháng của năm 2026, có 28 cửa hàng xăng dầu dừng hoạt động."
+        },
+        {
+          "referenceId": "EVT-20261129-019",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://baodautu.vn/mo-rong-kenh-dan-von-cho-muc-tieu-tang-truong-hai-con-so-d750140.html",
+          "canonicalUrl": "https://baodautu.vn/mo-rong-kenh-dan-von-cho-muc-tieu-tang-truong-hai-con-so-d750140.html",
+          "publisher": "Báo Đầu tư",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_020_a0ac2947d8.html",
+          "evidenceSha256": "a0ac2947d809527c3373b3ddf74180255096009a47f7a985deb8a7e931e1da44",
+          "supportingQuote": "Tại Diễn đàn Đầu tư tạo tác động - Vietnam Impact Investing Forum 2026 tổ chức ngày 25/11, TS."
+        },
+        {
+          "referenceId": "EVT-20261129-005",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://nguoiquansat.vn/ha-noi-tim-don-bay-moi-cho-tham-vong-grdp-200-ti-usd-vao-nam-2035-330662.html",
+          "canonicalUrl": "https://nguoiquansat.vn/ha-noi-tim-don-bay-moi-cho-tham-vong-grdp-200-ti-usd-vao-nam-2035-330662.html",
+          "publisher": "Tạp chí Người Quan Sát",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_005_c089c5a6fd.html",
+          "evidenceSha256": "c089c5a6fd7e571278879fc594ce354eb7a72d0363b85d1ef1c88e10af118280",
+          "supportingQuote": "Hà Nội kỳ vọng thị trường mua bán, sáp nhập doanh nghiệp (M&A) trở thành kênh hút vốn, công nghệ và nhà đầu tư chiến lược, góp phần hiện thực hóa mục tiêu GRDP 200 tỉ USD vào năm 2"
+        },
+        {
+          "referenceId": "EVT-20261129-009",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/pho-tong-giam-doc-nam-viet-dang-ky-mua-1-trieu-co-phieu-anv-188261129094313399.chn",
+          "canonicalUrl": "https://cafef.vn/pho-tong-giam-doc-nam-viet-dang-ky-mua-1-trieu-co-phieu-anv-188261129094313399.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_009_96b3bbaf1d.html",
+          "evidenceSha256": "96b3bbaf1dcad3f748e494ad616e3a11f26358ac44296cd1ea279bbd964e58c6",
+          "supportingQuote": "Công ty Cổ phần Nam Việt (MCK: ANV, sàn HoSE) vừa công bố văn bản thông báo về giao dịch cổ phiếu của người nội bộ và người có liên quan của người nội bộ."
+        },
+        {
+          "referenceId": "EVT-20261129-055",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/gia-vang-tuan-toi-lieu-da-phuc-hoi-co-duoc-duy-tri-188261129074705366.chn",
+          "canonicalUrl": "https://cafef.vn/gia-vang-tuan-toi-lieu-da-phuc-hoi-co-duoc-duy-tri-188261129074705366.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_058_45260c319d.html",
+          "evidenceSha256": "45260c319df478d6dd8720e476396af8eff265c0a7027b305b3e44af470a07a7",
+          "supportingQuote": "Giá vàng trải qua một đợt bán tháo mạnh trước khi phục hồi đáng kể trong tuần giao dịch rút ngắn do kỳ nghỉ Lễ Tạ ơn tại Mỹ."
+        },
+        {
+          "referenceId": "EVT-20261129-160",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/hon-mot-thap-ky-lam-xe-dua-dien-cua-sinh-vien-indonesia-va-loi-giai-cho-bai-toan-50000-nhan-luc-ban-dan-viet-nam-188261128132203551.chn",
+          "canonicalUrl": "https://cafef.vn/hon-mot-thap-ky-lam-xe-dua-dien-cua-sinh-vien-indonesia-va-loi-giai-cho-bai-toan-50000-nhan-luc-ban-dan-viet-nam-188261128132203551.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_163_38c5eb657b.html",
+          "evidenceSha256": "38c5eb657be62853f1ba04ce6da0856c4af7e32c2374e9b20da08116f818f1ba",
+          "supportingQuote": "Đối với các sinh viên thuộc Arjuna EV Team của Trường Đại học Gadjah Mada (UGM), Indonesia, việc chế tạo một chiếc xe đua điện là trải nghiệm học tập vượt ra ngoài phạm vi giảng đư"
+        },
+        {
+          "referenceId": "EVT-20261129-178",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://thoibaonganhang.vn/fed-se-tang-lai-suat-nhieu-nhu-thi-truong-ky-vong-191375.html",
+          "canonicalUrl": "https://thoibaonganhang.vn/fed-se-tang-lai-suat-nhieu-nhu-thi-truong-ky-vong-191375.html",
+          "publisher": "Thời báo Ngân hàng",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_182_38eaba065d.html",
+          "evidenceSha256": "38eaba065d5599527a62de3af691cb723146457e0e3ad5f654ad1e19e709c5dd",
+          "supportingQuote": "Thị trường kỳ vọng nhiều đợt tăng lãi suất Theo công cụ FedWatch của CME Group tính đến ngày 27/11, các nhà giao dịch hợp đồng tương lai lãi suất Fed đang định giá xác suất tăng lã"
+        },
+        {
+          "referenceId": "EVT-20261129-002",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/agribank-vua-giam-manh-lai-suat-tiet-kiem-co-ky-han-giam-toi-31-diem-188261129095940422.chn",
+          "canonicalUrl": "https://cafef.vn/agribank-vua-giam-manh-lai-suat-tiet-kiem-co-ky-han-giam-toi-31-diem-188261129095940422.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_002_63db79c98c.html",
+          "evidenceSha256": "63db79c98c51598c04fa2600465ad4f67fb6dbc9860b8ae056a15d1779982f24",
+          "supportingQuote": "Theo biểu lãi suất huy động được cập nhật, Ngân hàng Nông nghiệp và Phát triển Nông thôn Việt Nam (Agribank) đã giảm mạnh lãi suất tiền gửi trực tuyến dành cho khách hàng cá nhân."
+        },
+        {
+          "referenceId": "EVT-20261129-042",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/gia-vang-hom-nay-29-11-tru-vung-tren-nguong-3600-usd-ounce-188261129085011612.chn",
+          "canonicalUrl": "https://cafef.vn/gia-vang-hom-nay-29-11-tru-vung-tren-nguong-3600-usd-ounce-188261129085011612.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_045_09a8336f8d.html",
+          "evidenceSha256": "09a8336f8dfd5fc3034352c6510a704c6b9a5c8b6f4436ddd9ba3df535d9a136",
+          "supportingQuote": "Giá vàng thế giới hồi phục mạnh vào phiên cuối tuần nhờ được hỗ trợ bởi hoạt động mua vào khi giá giảm, nhu cầu vàng vật chất tại Trung Quốc cải thiện và đồng USD suy yếu trong một"
+        },
+        {
+          "referenceId": "EVT-20261129-111",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafebiz.vn/bat-ngo-muc-thuong-tet-o-can-tho-176261129061011799.chn",
+          "canonicalUrl": "https://cafebiz.vn/bat-ngo-muc-thuong-tet-o-can-tho-176261129061011799.chn",
+          "publisher": "CafeBiz / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_114_7881d75156.html",
+          "evidenceSha256": "7881d751568292ef4cfff4fdf228c6707c3e2e5f5b005292f930791ac221894a",
+          "supportingQuote": "Cần Thơ vừa có báo cáo tổng hợp về tình hình tiền lương, tiền thưởng và quan hệ lao động tại các doanh nghiệp trên địa bàn, trong đó thông tin về kế hoạch thưởng Tết Dương lịch và"
+        },
+        {
+          "referenceId": "EVT-20261129-063",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/tat-ca-nguoi-dan-chu-y-quy-dinh-quan-trong-se-bi-bai-bo-sau-2-tuan-nua-188261129080251307.chn",
+          "canonicalUrl": "https://cafef.vn/tat-ca-nguoi-dan-chu-y-quy-dinh-quan-trong-se-bi-bai-bo-sau-2-tuan-nua-188261129080251307.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_066_73bf995376.html",
+          "evidenceSha256": "73bf995376b78465d722c84655f8ad9f422df7df29dd01f884f203f545b95363",
+          "supportingQuote": "Bộ Tài chính đã ban hành Thông tư số 158/2026/TT-BTC, chính thức chấm dứt hiệu lực toàn bộ các quy định về chế độ thanh toán tiền nghỉ phép hằng năm tại Thông tư 141/2011/TT-BTC và"
+        },
+        {
+          "referenceId": "EVT-20261129-067",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://nguoiquansat.vn/chuan-bi-cho-loat-du-an-na-duong-nui-hong-khanh-hoa-mo-viet-bac-mvb-trinh-chia-co-phieu-thuong-34-330675.html",
+          "canonicalUrl": "https://nguoiquansat.vn/chuan-bi-cho-loat-du-an-na-duong-nui-hong-khanh-hoa-mo-viet-bac-mvb-trinh-chia-co-phieu-thuong-34-330675.html",
+          "publisher": "Tạp chí Người Quan Sát",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_070_412ac06e0c.html",
+          "evidenceSha256": "412ac06e0ccbd7266966b887403ea8bf8800c6f60426d853088330a7816474a0",
+          "supportingQuote": "Mỏ Việt Bắc (MVB) còn hơn 600 tỷ đồng 'của để dành' là các quỹ và lợi nhuận sau thuế chưa phân phối."
+        },
+        {
+          "referenceId": "EVT-20261129-087",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/ngan-hang-tang-von-don-dau-basel-iii-188261129074523234.chn",
+          "canonicalUrl": "https://cafef.vn/ngan-hang-tang-von-don-dau-basel-iii-188261129074523234.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_090_2bb80b083f.html",
+          "evidenceSha256": "2bb80b083ff1a554b4377f20ed6f498d015991bbb57a4c859511c1c2d7447d9a",
+          "supportingQuote": "“Cuộc đua” nâng vốn điều lệ vượt ngưỡng trăm nghìn tỷ Cuộc đua tăng vốn đang diễn ra sôi động ở nhiều phân khúc ngân hàng, với những đợt triển khai có quy mô hàng chục nghìn tỷ đồn"
+        },
+        {
+          "referenceId": "EVT-20261129-030",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/vietcombank-vietinbank-bidv-agribank-dong-loat-canh-bao-iphone-chua-lam-dieu-nay-co-the-bi-lay-sach-tien-trong-tai-khoan-188261129092154079.chn",
+          "canonicalUrl": "https://cafef.vn/vietcombank-vietinbank-bidv-agribank-dong-loat-canh-bao-iphone-chua-lam-dieu-nay-co-the-bi-lay-sach-tien-trong-tai-khoan-188261129092154079.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_031_448d01f311.html",
+          "evidenceSha256": "448d01f3116cf48a2b011af9d992f74d2d144353c5a2353abdb4555dec970146",
+          "supportingQuote": "Ngày 24/10/2026, VietinBank gửi thông báo khuyến nghị khách hàng dùng iPhone cập nhật iOS."
+        },
+        {
+          "referenceId": "EVT-20261129-098",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://thoibaotaichinhvietnam.vn/prudential-va-truong-dai-hoc-van-lang-hop-tac-nang-cao-nang-luc-nghe-nghiep-va-tai-chinh-cho-nguoi-tre-207690.html",
+          "canonicalUrl": "https://thoibaotaichinhvietnam.vn/prudential-va-truong-dai-hoc-van-lang-hop-tac-nang-cao-nang-luc-nghe-nghiep-va-tai-chinh-cho-nguoi-tre-207690.html",
+          "publisher": "Thời báo Tài chính Việt Nam",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_101_21a4a2019c.html",
+          "evidenceSha256": "21a4a2019c0c214ad843791dfea0e98247268d64451b2f55984d55bc9b5997f6",
+          "supportingQuote": "Bước chuyển từ giảng đường sang môi trường làm việc đòi hỏi sinh viên không chỉ có kiến thức chuyên môn, mà còn cần hiểu về yêu cầu thực tế của doanh nghiệp và những năng lực cần t"
+        },
+        {
+          "referenceId": "EVT-20261129-169",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://vietnamnet.vn/gia-xang-dau-giam-manh-chuyen-phat-nhanh-van-tai-bat-dau-giam-cuoc-2579388.html",
+          "canonicalUrl": "https://vietnamnet.vn/gia-xang-dau-giam-manh-chuyen-phat-nhanh-van-tai-bat-dau-giam-cuoc-2579388.html",
+          "publisher": "Báo VietNamNet",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_172_2f19f6aed2.html",
+          "evidenceSha256": "2f19f6aed2ef5d16ebf84c9bb12344d0dfb3d53d2264df9e8ea1b7e676d070ee",
+          "supportingQuote": "Giá xăng giảm nhiều kỳ, vì sao cước xe khách vẫn chưa hạ?"
+        },
+        {
+          "referenceId": "EVT-20261129-008",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://thitruongtaichinhtiente.vn/tu-ngay-1-12-2026-ngan-hang-co-them-du-dia-tin-dung-nang-chuan-quan-tri-thanh-khoan-87380.html",
+          "canonicalUrl": "https://thitruongtaichinhtiente.vn/tu-ngay-1-12-2026-ngan-hang-co-them-du-dia-tin-dung-nang-chuan-quan-tri-thanh-khoan-87380.html",
+          "publisher": "Tạp chí Thị trường Tài chính Tiền tệ",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_008_e348f2f6b8.html",
+          "evidenceSha256": "e348f2f6b8d4930e69fe331a63f4db96c19210fc21ea274a2423ab5934cc3cbb",
+          "supportingQuote": "Ngày 1/12/2026, Thông tư 50/2026/TT-NHNN sẽ chính thức có hiệu lực. Những thay đổi trong cách xác định LDR, cùng lộ trình áp dụng các tiêu chuẩn quản trị thanh khoản theo Basel III"
+        },
+        {
+          "referenceId": "EVT-20261129-006",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://thoibaonganhang.vn/tuan-giao-dich-giau-cam-xuc-ban-thao-dien-rong-vn-index-danh-roi-gan-35-diem-191394.html",
+          "canonicalUrl": "https://thoibaonganhang.vn/tuan-giao-dich-giau-cam-xuc-ban-thao-dien-rong-vn-index-danh-roi-gan-35-diem-191394.html",
+          "publisher": "Thời báo Ngân hàng",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_006_fe8272f46d.html",
+          "evidenceSha256": "fe8272f46d03de1bf9354b78d3962a13dd2b3c7e7127321185291261bfcdf2b1",
+          "supportingQuote": "Nhóm cổ phiếu trụ cột tạo sức ép lớn lên chỉ số chung, trong khi dòng tiền khối ngoại và tự doanh trở thành điểm tựa tâm lý hiếm hoi trong tuần qua Tuần giao dịch từ ngày 23 - 27/1"
+        },
+        {
+          "referenceId": "EVT-20261129-107",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/openai-kien-nguoc-apple-danh-cap-bi-mat-thuong-mai-188261128142737831.chn",
+          "canonicalUrl": "https://cafef.vn/openai-kien-nguoc-apple-danh-cap-bi-mat-thuong-mai-188261128142737831.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_110_7a808cbb5a.html",
+          "evidenceSha256": "7a808cbb5af71c23f3a34f1e13b9575f8411c76cc43b1665c29cd578fe57619e",
+          "supportingQuote": "Ngày 27/11, OpenAI đệ đơn phản tố lên tòa án liên bang tại California, Mỹ, cáo buộc Apple đánh cắp bí mật thương mại và gây sức ép lên các nhà cung cấp phần cứng nhằm ngăn họ hợp t"
+        },
+        {
+          "referenceId": "EVT-20261129-120",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://nguoiquansat.vn/tra-luong-17-trieu-chua-du-mot-doanh-nghiep-mua-830-xe-vinfast-tang-nguoi-lao-dong-330649.html",
+          "canonicalUrl": "https://nguoiquansat.vn/tra-luong-17-trieu-chua-du-mot-doanh-nghiep-mua-830-xe-vinfast-tang-nguoi-lao-dong-330649.html",
+          "publisher": "Tạp chí Người Quan Sát",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_123_23aeefb612.html",
+          "evidenceSha256": "23aeefb61240c55bfa24e2d82bf4082577a1437b4e55639a6326ac0b6bce2c15",
+          "supportingQuote": "Năm 2025, Đạm Ninh Bình đạt tổng doanh thu 5.113 tỷ đồng, lợi nhuận 91 tỷ đồng."
+        },
+        {
+          "referenceId": "EVT-20261129-003",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://thoibaotaichinhvietnam.vn/viet-nam-chu-dong-kien-tao-dong-luc-moi-cho-hop-tac-tieu-vung-me-kong-mo-rong-207696.html",
+          "canonicalUrl": "https://thoibaotaichinhvietnam.vn/viet-nam-chu-dong-kien-tao-dong-luc-moi-cho-hop-tac-tieu-vung-me-kong-mo-rong-207696.html",
+          "publisher": "Thời báo Tài chính Việt Nam",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_003_7bc89f5f77.html",
+          "evidenceSha256": "7bc89f5f7745649a59534a99521af8ce8d702c9bd153b87c13e8ec61535fb002",
+          "supportingQuote": "Phóng viên: Thưa Thứ trưởng, Việt Nam đăng cai Hội nghị Bộ trưởng GMS lần thứ 28 trong bối cảnh Chương trình hợp tác GMS đã trải qua hơn ba thập kỷ hình thành và phát triển."
+        },
+        {
+          "referenceId": "EVT-20261129-074",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://thoibaonganhang.vn/ke-chuyen-di-san-tai-chung-ket-huong-dan-vien-tai-nang-2026-cua-hoc-vien-ngan-hang-191383.html",
+          "canonicalUrl": "https://thoibaonganhang.vn/ke-chuyen-di-san-tai-chung-ket-huong-dan-vien-tai-nang-2026-cua-hoc-vien-ngan-hang-191383.html",
+          "publisher": "Thời báo Ngân hàng",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_077_2361ec43e8.html",
+          "evidenceSha256": "2361ec43e8b908b09acabff09c0a7089102eaeddbc3f588b270615d684903d0b",
+          "supportingQuote": "Sinh viên Lương Thị Thanh Huyền giới thiệu chủ đề “Hồn then - Âm vang đàn tính” tại vòng chung kết Cuộc thi do Khoa Quản trị kinh doanh, Học viện Ngân hàng tổ chức, với sự đồng hàn"
+        },
+        {
+          "referenceId": "EVT-20261129-188",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/xe-tang-viet-nam-gan-19-tan-co-kha-nang-boi-tren-bien-ung-pho-may-bay-uav-trang-bi-phao-762-mm-dong-co-470-ma-luc-do-nha-may-quoc-phong-doanh-thu-hon-800-ty-phat-trien-188261128181303939.chn",
+          "canonicalUrl": "https://cafef.vn/xe-tang-viet-nam-gan-19-tan-co-kha-nang-boi-tren-bien-ung-pho-may-bay-uav-trang-bi-phao-762-mm-dong-co-470-ma-luc-do-nha-may-quoc-phong-doanh-thu-hon-800-ty-phat-trien-188261128181303939.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_192_bb7aa8e9b3.html",
+          "evidenceSha256": "bb7aa8e9b36d7a687d81768d342309628a892a80c94ac238dd956b7334d329c3",
+          "supportingQuote": "Tại Triển lãm Quốc phòng quốc tế Việt Nam 2026, diễn ra từ ngày 10 đến 13/12 tại sân bay Gia Lâm (Hà Nội), Nhà máy Z125 thuộc Tổng cục Công nghiệp quốc phòng dự kiến trưng bày 10 s"
+        },
+        {
+          "referenceId": "EVT-20261129-054",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/thuc-day-lien-thong-thanh-toan-tai-viet-nam-ket-noi-dong-tien-trong-nuoc-va-quoc-te-188261128204926138.chn",
+          "canonicalUrl": "https://cafef.vn/thuc-day-lien-thong-thanh-toan-tai-viet-nam-ket-noi-dong-tien-trong-nuoc-va-quoc-te-188261128204926138.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_057_30a0fea34f.html",
+          "evidenceSha256": "30a0fea34fcb32b05801452d436abd8097a06e1f0614b613eb87c3fcf1e7ca7f",
+          "supportingQuote": "Mới đâ, Visa, công ty công nghệ thanh toán điện tử hàng đầu thế giới, đã tổ chức Diễn đàn Cấp cao Visa Direct 2026 – Chuyên đề “Dòng chảy Thanh toán: Kết nối Chuyển tiền”, thảo luậ"
+        },
+        {
+          "referenceId": "EVT-20261129-079",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafebiz.vn/van-de-lon-voi-thanh-pho-co-quy-mo-san-xuat-cong-nghiep-33-trieu-ty-dong-chiem-20-xuat-khau-ca-nuoc-176261129062903448.chn",
+          "canonicalUrl": "https://cafebiz.vn/van-de-lon-voi-thanh-pho-co-quy-mo-san-xuat-cong-nghiep-33-trieu-ty-dong-chiem-20-xuat-khau-ca-nuoc-176261129062903448.chn",
+          "publisher": "CafeBiz / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_082_4345fd2239.html",
+          "evidenceSha256": "4345fd2239edef83205e6ff6cc3e6a47cf567f2eadb8ff2e54b77c6a139d7866",
+          "supportingQuote": "Tham gia đoàn có lãnh đạo các đơn vị thuộc Bộ, Tập đoàn Điện lực Việt Nam (EVN) và Công ty Vận hành hệ thống điện và thị trường điện quốc gia (NSMO)."
+        },
+        {
+          "referenceId": "EVT-20261129-021",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://thoibaotaichinhvietnam.vn/gia-vang-hom-nay-ngay-29-11-vang-mieng-vang-nhan-tang-tai-mot-so-thuong-hieu-207695.html",
+          "canonicalUrl": "https://thoibaotaichinhvietnam.vn/gia-vang-hom-nay-ngay-29-11-vang-mieng-vang-nhan-tang-tai-mot-so-thuong-hieu-207695.html",
+          "publisher": "Thời báo Tài chính Việt Nam",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_022_df35c28bb3.html",
+          "evidenceSha256": "df35c28bb33ac4fbd5f1268215c88c6023f2a0407b4cbe3943721002b0ee1ce3",
+          "supportingQuote": "Giá vàng thế giới được niêm yết ở mức 3.655 USD/ounce, không thay đổi so với sáng hôm trước."
+        },
+        {
+          "referenceId": "EVT-20261129-127",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/doanh-nghiep-fdi-va-doanh-nghiep-trong-nuoc-can-hinh-thanh-co-che-ket-noi-thuc-chat-188261129072533234.chn",
+          "canonicalUrl": "https://cafef.vn/doanh-nghiep-fdi-va-doanh-nghiep-trong-nuoc-can-hinh-thanh-co-che-ket-noi-thuc-chat-188261129072533234.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_130_5a75b52d3a.html",
+          "evidenceSha256": "5a75b52d3a52a2a76656c52f32d750fbd2518e9a1d5d18bd514b776e83c2607d",
+          "supportingQuote": "Điểm nghẽn từ thị trường và khoảng cách kết nối Dư địa kết nối giữa doanh nghiệp FDI với doanh nghiệp nhỏ và vừa tại Hà Nội còn rất lớn."
+        },
+        {
+          "referenceId": "EVT-20261129-011",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/ngay-thang-sau-lien-danh-deo-ca-du-kien-mo-cua-trai-phia-dong-ham-xuyen-nui-thuoc-du-an-24000-ty-dong-quyet-dao-thong-trong-thang-5-2027-188261129083755849.chn",
+          "canonicalUrl": "https://cafef.vn/ngay-thang-sau-lien-danh-deo-ca-du-kien-mo-cua-trai-phia-dong-ham-xuyen-nui-thuoc-du-an-24000-ty-dong-quyet-dao-thong-trong-thang-5-2027-188261129083755849.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_011_e47db94624.html",
+          "evidenceSha256": "e47db9462423dec3f2b1eebc2bdae756cb0976ee33bc2abf748db4891083bfad",
+          "supportingQuote": "Chiều 27/11, Chủ tịch HĐQT Tập đoàn Đèo Cả Hồ Minh Hoàng dẫn đầu đoàn công tác kiểm tra gói thầu XL01 thuộc dự án cao tốc Vinh – Thanh Thủy (Nghệ An)."
+        },
+        {
+          "referenceId": "EVT-20261129-076",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://vietnamnet.vn/lai-suat-cho-vay-ngan-hang-ngoai-noi-thap-hon-huy-dong-noi-vuot-12-nam-2579544.html",
+          "canonicalUrl": "https://vietnamnet.vn/lai-suat-cho-vay-ngan-hang-ngoai-noi-thap-hon-huy-dong-noi-vuot-12-nam-2579544.html",
+          "publisher": "Báo VietNamNet",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_079_0719b14a13.html",
+          "evidenceSha256": "0719b14a13e125e4db57f2e2b575f66f27c2f41bffd1235bb6cb3317d7cd7587",
+          "supportingQuote": "Ngân hàng này áp lãi suất cho vay thấp hơn cả lãi suất huy động Tuân Nguyễn Xem các bài viết của tác giả Sao chép liên kết 29/11/2026 07:05 (GMT+07:00)"
+        },
+        {
+          "referenceId": "EVT-20261129-205",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://thoibaonganhang.vn/vifc-da-nang-trao-chung-nhan-cho-11-thanh-vien-moi-voi-tong-von-dieu-le-dang-ky-gan-35-trieu-do-la-my-191374.html",
+          "canonicalUrl": "https://thoibaonganhang.vn/vifc-da-nang-trao-chung-nhan-cho-11-thanh-vien-moi-voi-tong-von-dieu-le-dang-ky-gan-35-trieu-do-la-my-191374.html",
+          "publisher": "Thời báo Ngân hàng",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_209_d0ad7e0dc9.html",
+          "evidenceSha256": "d0ad7e0dc901f0e3828d6039e4e8c7cf4e537386e145662cf822e5fcbb110e6d",
+          "supportingQuote": "Tham dự buổi lễ có đồng chí Phạm Đức Ấn, Ủy viên Ban Chấp hành Trung ương Đảng, Thống đốc ngân hàng Nhà nước Việt Nam, Phó Chủ tịch Hội đồng điều hành Trung tâm tài chính quốc tế t"
+        },
+        {
+          "referenceId": "MP-07",
+          "referenceType": "MARKET_PULSE_INDICATOR",
+          "indicatorName": "Khách quốc tế đến Việt Nam",
+          "currentValue": "19.54",
+          "unit": "Triệu lượt",
+          "observationPeriod": "2026-11-29",
+          "sourceUrl": "https://baodautu.vn/du-lich-viet-voi-bai-toan-thu-hut-khach-quoc-te-trong-chang-nuoc-rut-d744639.html",
+          "evidencePath": "",
+          "evidenceSha256": ""
+        }
+      ]
+    },
+    {
+      "decisionId": "DECISION-02",
+      "decisionTitle": "Theo dõi Tác động Thanh khoản từ Kênh Ngoại hối & Lãi suất Huy động",
+      "title": "Theo dõi Tác động Thanh khoản từ Kênh Ngoại hối & Lãi suất Huy động",
+      "headline": "Theo dõi Tác động Thanh khoản từ Kênh Ngoại hối & Lãi suất Huy động",
+      "decisionCategory": "MONITORING_REQUIRED",
+      "executiveSummary": "Ngân hàng, Tín dụng & Lãi suất: Nền tảng định giá thương hiệu và chất lượng vốn vững chắc từ 'Ngân hàng này áp lãi suất cho vay thấp hơn cả lãi suất huy động' tạo trợ lực quan trọng giúp các tổ chức tín dụng tối ưu hóa chi phí vốn (COF), củng cố tỷ lệ CASA và giữ ổn định biên lãi ròng NIM.",
+      "whatChanged": "Ngân hàng, Tín dụng & Lãi suất: Nền tảng định giá thương hiệu và chất lượng vốn vững chắc từ 'Ngân hàng này áp lãi suất cho vay thấp hơn cả lãi suất huy động' tạo trợ lực quan trọng giúp các tổ chức tín dụng tối ưu hóa chi phí vốn (COF), củng cố tỷ lệ CASA và giữ ổn định biên lãi ròng NIM.",
+      "whyItMatters": "Chi phí vốn ngân hàng ảnh hưởng trực tiếp đến biên lợi nhuận tài trợ vốn của doanh nghiệp và người tiêu dùng.",
+      "supportingThesisIds": [
+        "THESIS-01"
+      ],
+      "supportingThesisId": "THESIS-01",
+      "supportingChainIds": [
+        "CHAIN-01"
+      ],
+      "supportingMacroChainId": "CHAIN-01",
+      "supportingRadarIds": [
+        "RADAR-03"
+      ],
+      "supportingRadarSignalId": "RADAR-03",
+      "relatedRadarIds": [
+        "RADAR-03"
+      ],
+      "supportingEventIds": [
+        "EVT-20261129-076",
+        "EVT-20261129-118",
+        "EVT-20261129-008",
+        "EVT-20261129-002",
+        "EVT-20261129-062",
+        "EVT-20261129-030",
+        "EVT-20261129-087",
+        "EVT-20261129-178",
+        "EVT-20261129-074",
+        "EVT-20261129-054",
+        "EVT-20261129-024",
+        "EVT-20261129-019",
+        "EVT-20261129-055",
+        "EVT-20261129-042",
+        "EVT-20261129-009",
+        "EVT-20261129-006",
+        "EVT-20261129-067",
+        "EVT-20261129-127",
+        "EVT-20261129-083",
+        "EVT-20261129-120",
+        "EVT-20261129-005",
+        "EVT-20261129-011",
+        "EVT-20261129-095",
+        "EVT-20261129-111",
+        "EVT-20261129-205",
+        "EVT-20261129-133",
+        "EVT-20261129-021",
+        "EVT-20261129-241",
+        "EVT-20261129-079",
+        "EVT-20261129-188",
+        "EVT-20261129-117",
+        "EVT-20261129-107",
+        "EVT-20261129-160",
+        "EVT-20261129-003",
+        "EVT-20261129-022",
+        "EVT-20261129-063",
+        "EVT-20261129-169",
+        "EVT-20261129-018",
+        "EVT-20261129-098"
+      ],
+      "supportingMarketPulseIds": [
+        "MP-03"
+      ],
+      "supportingFacts": [
+        "6,3%/năm",
+        "1 tỷ đồng",
+        "85%"
+      ],
+      "supportingFactIds": [
+        "6,3%/năm",
+        "1 tỷ đồng",
+        "85%"
+      ],
+      "opportunity": "Thúc đẩy giải pháp trả góp 0% để giảm áp lực chi trả một lần cho người tiêu dùng.",
+      "opportunities": [
+        "Thúc đẩy giải pháp trả góp 0% để giảm áp lực chi trả một lần cho người tiêu dùng."
+      ],
+      "risk": "Biến động lãi suất liên ngân hàng và thanh khoản hệ thống.",
+      "risks": [
+        "Biến động lãi suất liên ngân hàng và thanh khoản hệ thống."
+      ],
+      "recommendedAction": "MONITOR",
+      "monitoringTriggers": [
+        "Biểu lãi suất huy động tại các NHTM và số liệu can thiệp thị trường của NHNN."
+      ],
+      "timeHorizon": "IMMEDIATE_1_2_WEEKS",
+      "confidence": "HIGH",
+      "confidenceLevel": "HIGH",
+      "limitations": [
+        "Cần đối chiếu số liệu triển khai thực tế và năng lực tích hợp hệ thống của các bên trước khi mở rộng quy mô."
+      ],
+      "evidenceReferences": [
+        {
+          "referenceId": "EVT-20261129-076",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://vietnamnet.vn/lai-suat-cho-vay-ngan-hang-ngoai-noi-thap-hon-huy-dong-noi-vuot-12-nam-2579544.html",
+          "canonicalUrl": "https://vietnamnet.vn/lai-suat-cho-vay-ngan-hang-ngoai-noi-thap-hon-huy-dong-noi-vuot-12-nam-2579544.html",
+          "publisher": "Báo VietNamNet",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_079_0719b14a13.html",
+          "evidenceSha256": "0719b14a13e125e4db57f2e2b575f66f27c2f41bffd1235bb6cb3317d7cd7587",
+          "supportingQuote": "Ngân hàng này áp lãi suất cho vay thấp hơn cả lãi suất huy động Tuân Nguyễn Xem các bài viết của tác giả Sao chép liên kết 29/11/2026 07:05 (GMT+07:00)"
+        },
+        {
+          "referenceId": "EVT-20261129-118",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/ngay-29-11-gui-duoi-100-trieu-dong-ky-han-9-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261128230855111.chn",
+          "canonicalUrl": "https://cafef.vn/ngay-29-11-gui-duoi-100-trieu-dong-ky-han-9-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261128230855111.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_121_0b69060982.html",
+          "evidenceSha256": "0b69060982db3a401922994abac04952945e5c34b9244c86b92f66b11155962f",
+          "supportingQuote": "Gửi tại quầy: VPBank có lãi suất cao nhất Theo biểu lãi suất đang áp dụng, VPBank niêm yết lãi suất tiền gửi tại quầy kỳ hạn 9 tháng ở mức 6,3%/năm đối với khoản tiền gửi dưới 1 tỷ"
+        },
+        {
+          "referenceId": "EVT-20261129-008",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://thitruongtaichinhtiente.vn/tu-ngay-1-12-2026-ngan-hang-co-them-du-dia-tin-dung-nang-chuan-quan-tri-thanh-khoan-87380.html",
+          "canonicalUrl": "https://thitruongtaichinhtiente.vn/tu-ngay-1-12-2026-ngan-hang-co-them-du-dia-tin-dung-nang-chuan-quan-tri-thanh-khoan-87380.html",
+          "publisher": "Tạp chí Thị trường Tài chính Tiền tệ",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_008_e348f2f6b8.html",
+          "evidenceSha256": "e348f2f6b8d4930e69fe331a63f4db96c19210fc21ea274a2423ab5934cc3cbb",
+          "supportingQuote": "Ngày 1/12/2026, Thông tư 50/2026/TT-NHNN sẽ chính thức có hiệu lực. Những thay đổi trong cách xác định LDR, cùng lộ trình áp dụng các tiêu chuẩn quản trị thanh khoản theo Basel III"
+        },
+        {
+          "referenceId": "EVT-20261129-002",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/agribank-vua-giam-manh-lai-suat-tiet-kiem-co-ky-han-giam-toi-31-diem-188261129095940422.chn",
+          "canonicalUrl": "https://cafef.vn/agribank-vua-giam-manh-lai-suat-tiet-kiem-co-ky-han-giam-toi-31-diem-188261129095940422.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_002_63db79c98c.html",
+          "evidenceSha256": "63db79c98c51598c04fa2600465ad4f67fb6dbc9860b8ae056a15d1779982f24",
+          "supportingQuote": "Theo biểu lãi suất huy động được cập nhật, Ngân hàng Nông nghiệp và Phát triển Nông thôn Việt Nam (Agribank) đã giảm mạnh lãi suất tiền gửi trực tuyến dành cho khách hàng cá nhân."
+        },
+        {
+          "referenceId": "EVT-20261129-062",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/vua-phat-hanh-160-ty-dong-trai-phieu-lai-suat-12-nam-vesco-doi-mat-ap-luc-tai-chinh-ra-sao-188261129003626144.chn",
+          "canonicalUrl": "https://cafef.vn/vua-phat-hanh-160-ty-dong-trai-phieu-lai-suat-12-nam-vesco-doi-mat-ap-luc-tai-chinh-ra-sao-188261129003626144.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_065_48d4d6114d.html",
+          "evidenceSha256": "48d4d6114d54c36152e334be115fa4b20c3ec46b6ed0166b11c45e1f022094de",
+          "supportingQuote": "CTCP Dịch vụ Điện tử Việt (VESCO) vừa công bố hoàn tất phát hành lô trái phiếu mã VSBL12601 với tổng giá trị 160 tỷ đồng."
+        },
+        {
+          "referenceId": "EVT-20261129-030",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/vietcombank-vietinbank-bidv-agribank-dong-loat-canh-bao-iphone-chua-lam-dieu-nay-co-the-bi-lay-sach-tien-trong-tai-khoan-188261129092154079.chn",
+          "canonicalUrl": "https://cafef.vn/vietcombank-vietinbank-bidv-agribank-dong-loat-canh-bao-iphone-chua-lam-dieu-nay-co-the-bi-lay-sach-tien-trong-tai-khoan-188261129092154079.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_031_448d01f311.html",
+          "evidenceSha256": "448d01f3116cf48a2b011af9d992f74d2d144353c5a2353abdb4555dec970146",
+          "supportingQuote": "Ngày 24/10/2026, VietinBank gửi thông báo khuyến nghị khách hàng dùng iPhone cập nhật iOS."
+        },
+        {
+          "referenceId": "EVT-20261129-087",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/ngan-hang-tang-von-don-dau-basel-iii-188261129074523234.chn",
+          "canonicalUrl": "https://cafef.vn/ngan-hang-tang-von-don-dau-basel-iii-188261129074523234.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_090_2bb80b083f.html",
+          "evidenceSha256": "2bb80b083ff1a554b4377f20ed6f498d015991bbb57a4c859511c1c2d7447d9a",
+          "supportingQuote": "“Cuộc đua” nâng vốn điều lệ vượt ngưỡng trăm nghìn tỷ Cuộc đua tăng vốn đang diễn ra sôi động ở nhiều phân khúc ngân hàng, với những đợt triển khai có quy mô hàng chục nghìn tỷ đồn"
+        },
+        {
+          "referenceId": "EVT-20261129-178",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://thoibaonganhang.vn/fed-se-tang-lai-suat-nhieu-nhu-thi-truong-ky-vong-191375.html",
+          "canonicalUrl": "https://thoibaonganhang.vn/fed-se-tang-lai-suat-nhieu-nhu-thi-truong-ky-vong-191375.html",
+          "publisher": "Thời báo Ngân hàng",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_182_38eaba065d.html",
+          "evidenceSha256": "38eaba065d5599527a62de3af691cb723146457e0e3ad5f654ad1e19e709c5dd",
+          "supportingQuote": "Thị trường kỳ vọng nhiều đợt tăng lãi suất Theo công cụ FedWatch của CME Group tính đến ngày 27/11, các nhà giao dịch hợp đồng tương lai lãi suất Fed đang định giá xác suất tăng lã"
+        },
+        {
+          "referenceId": "EVT-20261129-074",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://thoibaonganhang.vn/ke-chuyen-di-san-tai-chung-ket-huong-dan-vien-tai-nang-2026-cua-hoc-vien-ngan-hang-191383.html",
+          "canonicalUrl": "https://thoibaonganhang.vn/ke-chuyen-di-san-tai-chung-ket-huong-dan-vien-tai-nang-2026-cua-hoc-vien-ngan-hang-191383.html",
+          "publisher": "Thời báo Ngân hàng",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_077_2361ec43e8.html",
+          "evidenceSha256": "2361ec43e8b908b09acabff09c0a7089102eaeddbc3f588b270615d684903d0b",
+          "supportingQuote": "Sinh viên Lương Thị Thanh Huyền giới thiệu chủ đề “Hồn then - Âm vang đàn tính” tại vòng chung kết Cuộc thi do Khoa Quản trị kinh doanh, Học viện Ngân hàng tổ chức, với sự đồng hàn"
+        },
+        {
+          "referenceId": "EVT-20261129-054",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/thuc-day-lien-thong-thanh-toan-tai-viet-nam-ket-noi-dong-tien-trong-nuoc-va-quoc-te-188261128204926138.chn",
+          "canonicalUrl": "https://cafef.vn/thuc-day-lien-thong-thanh-toan-tai-viet-nam-ket-noi-dong-tien-trong-nuoc-va-quoc-te-188261128204926138.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_057_30a0fea34f.html",
+          "evidenceSha256": "30a0fea34fcb32b05801452d436abd8097a06e1f0614b613eb87c3fcf1e7ca7f",
+          "supportingQuote": "Mới đâ, Visa, công ty công nghệ thanh toán điện tử hàng đầu thế giới, đã tổ chức Diễn đàn Cấp cao Visa Direct 2026 – Chuyên đề “Dòng chảy Thanh toán: Kết nối Chuyển tiền”, thảo luậ"
+        },
+        {
+          "referenceId": "EVT-20261129-024",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://nguoiquansat.vn/tong-giam-doc-shb-ngo-thu-ha-duoc-un-women-vinh-danh-tai-weps-awards-2026-330595.html",
+          "canonicalUrl": "https://nguoiquansat.vn/tong-giam-doc-shb-ngo-thu-ha-duoc-un-women-vinh-danh-tai-weps-awards-2026-330595.html",
+          "publisher": "Tạp chí Người Quan Sát",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_025_6230faf0f5.html",
+          "evidenceSha256": "6230faf0f5dd1affb06622233bd5084683674ef8b0d4e12912c00da2a951b2d6",
+          "supportingQuote": "WEPs Awards Việt Nam 2026 do UN Women phối hợp với Bộ Ngoại giao và Thương mại Australia (DFAT) tổ chức thông qua Quan hệ Đối tác Mekong - Australia."
+        },
+        {
+          "referenceId": "EVT-20261129-019",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://baodautu.vn/mo-rong-kenh-dan-von-cho-muc-tieu-tang-truong-hai-con-so-d750140.html",
+          "canonicalUrl": "https://baodautu.vn/mo-rong-kenh-dan-von-cho-muc-tieu-tang-truong-hai-con-so-d750140.html",
+          "publisher": "Báo Đầu tư",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_020_a0ac2947d8.html",
+          "evidenceSha256": "a0ac2947d809527c3373b3ddf74180255096009a47f7a985deb8a7e931e1da44",
+          "supportingQuote": "Tại Diễn đàn Đầu tư tạo tác động - Vietnam Impact Investing Forum 2026 tổ chức ngày 25/11, TS."
+        },
+        {
+          "referenceId": "EVT-20261129-055",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/gia-vang-tuan-toi-lieu-da-phuc-hoi-co-duoc-duy-tri-188261129074705366.chn",
+          "canonicalUrl": "https://cafef.vn/gia-vang-tuan-toi-lieu-da-phuc-hoi-co-duoc-duy-tri-188261129074705366.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_058_45260c319d.html",
+          "evidenceSha256": "45260c319df478d6dd8720e476396af8eff265c0a7027b305b3e44af470a07a7",
+          "supportingQuote": "Giá vàng trải qua một đợt bán tháo mạnh trước khi phục hồi đáng kể trong tuần giao dịch rút ngắn do kỳ nghỉ Lễ Tạ ơn tại Mỹ."
+        },
+        {
+          "referenceId": "EVT-20261129-042",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/gia-vang-hom-nay-29-11-tru-vung-tren-nguong-3600-usd-ounce-188261129085011612.chn",
+          "canonicalUrl": "https://cafef.vn/gia-vang-hom-nay-29-11-tru-vung-tren-nguong-3600-usd-ounce-188261129085011612.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_045_09a8336f8d.html",
+          "evidenceSha256": "09a8336f8dfd5fc3034352c6510a704c6b9a5c8b6f4436ddd9ba3df535d9a136",
+          "supportingQuote": "Giá vàng thế giới hồi phục mạnh vào phiên cuối tuần nhờ được hỗ trợ bởi hoạt động mua vào khi giá giảm, nhu cầu vàng vật chất tại Trung Quốc cải thiện và đồng USD suy yếu trong một"
+        },
+        {
+          "referenceId": "EVT-20261129-009",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/pho-tong-giam-doc-nam-viet-dang-ky-mua-1-trieu-co-phieu-anv-188261129094313399.chn",
+          "canonicalUrl": "https://cafef.vn/pho-tong-giam-doc-nam-viet-dang-ky-mua-1-trieu-co-phieu-anv-188261129094313399.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_009_96b3bbaf1d.html",
+          "evidenceSha256": "96b3bbaf1dcad3f748e494ad616e3a11f26358ac44296cd1ea279bbd964e58c6",
+          "supportingQuote": "Công ty Cổ phần Nam Việt (MCK: ANV, sàn HoSE) vừa công bố văn bản thông báo về giao dịch cổ phiếu của người nội bộ và người có liên quan của người nội bộ."
+        },
+        {
+          "referenceId": "EVT-20261129-006",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://thoibaonganhang.vn/tuan-giao-dich-giau-cam-xuc-ban-thao-dien-rong-vn-index-danh-roi-gan-35-diem-191394.html",
+          "canonicalUrl": "https://thoibaonganhang.vn/tuan-giao-dich-giau-cam-xuc-ban-thao-dien-rong-vn-index-danh-roi-gan-35-diem-191394.html",
+          "publisher": "Thời báo Ngân hàng",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_006_fe8272f46d.html",
+          "evidenceSha256": "fe8272f46d03de1bf9354b78d3962a13dd2b3c7e7127321185291261bfcdf2b1",
+          "supportingQuote": "Nhóm cổ phiếu trụ cột tạo sức ép lớn lên chỉ số chung, trong khi dòng tiền khối ngoại và tự doanh trở thành điểm tựa tâm lý hiếm hoi trong tuần qua Tuần giao dịch từ ngày 23 - 27/1"
+        },
+        {
+          "referenceId": "EVT-20261129-067",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://nguoiquansat.vn/chuan-bi-cho-loat-du-an-na-duong-nui-hong-khanh-hoa-mo-viet-bac-mvb-trinh-chia-co-phieu-thuong-34-330675.html",
+          "canonicalUrl": "https://nguoiquansat.vn/chuan-bi-cho-loat-du-an-na-duong-nui-hong-khanh-hoa-mo-viet-bac-mvb-trinh-chia-co-phieu-thuong-34-330675.html",
+          "publisher": "Tạp chí Người Quan Sát",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_070_412ac06e0c.html",
+          "evidenceSha256": "412ac06e0ccbd7266966b887403ea8bf8800c6f60426d853088330a7816474a0",
+          "supportingQuote": "Mỏ Việt Bắc (MVB) còn hơn 600 tỷ đồng 'của để dành' là các quỹ và lợi nhuận sau thuế chưa phân phối."
+        },
+        {
+          "referenceId": "EVT-20261129-127",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/doanh-nghiep-fdi-va-doanh-nghiep-trong-nuoc-can-hinh-thanh-co-che-ket-noi-thuc-chat-188261129072533234.chn",
+          "canonicalUrl": "https://cafef.vn/doanh-nghiep-fdi-va-doanh-nghiep-trong-nuoc-can-hinh-thanh-co-che-ket-noi-thuc-chat-188261129072533234.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_130_5a75b52d3a.html",
+          "evidenceSha256": "5a75b52d3a52a2a76656c52f32d750fbd2518e9a1d5d18bd514b776e83c2607d",
+          "supportingQuote": "Điểm nghẽn từ thị trường và khoảng cách kết nối Dư địa kết nối giữa doanh nghiệp FDI với doanh nghiệp nhỏ và vừa tại Hà Nội còn rất lớn."
+        },
+        {
+          "referenceId": "EVT-20261129-083",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/nghich-canh-xang-dau-mien-tay-tiet-lo-chieu-bai-thoat-chet-188261129075400273.chn",
+          "canonicalUrl": "https://cafef.vn/nghich-canh-xang-dau-mien-tay-tiet-lo-chieu-bai-thoat-chet-188261129075400273.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_086_a6c0538640.html",
+          "evidenceSha256": "a6c053864004802fbf8c2f5d5bdc12c0a76e255a1f2e1683075c5840333a9227",
+          "supportingQuote": "Thống kê của ngành công thương cho thấy, tại Vĩnh Long, trong 10 tháng của năm 2026, có 28 cửa hàng xăng dầu dừng hoạt động."
+        },
+        {
+          "referenceId": "EVT-20261129-120",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://nguoiquansat.vn/tra-luong-17-trieu-chua-du-mot-doanh-nghiep-mua-830-xe-vinfast-tang-nguoi-lao-dong-330649.html",
+          "canonicalUrl": "https://nguoiquansat.vn/tra-luong-17-trieu-chua-du-mot-doanh-nghiep-mua-830-xe-vinfast-tang-nguoi-lao-dong-330649.html",
+          "publisher": "Tạp chí Người Quan Sát",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_123_23aeefb612.html",
+          "evidenceSha256": "23aeefb61240c55bfa24e2d82bf4082577a1437b4e55639a6326ac0b6bce2c15",
+          "supportingQuote": "Năm 2025, Đạm Ninh Bình đạt tổng doanh thu 5.113 tỷ đồng, lợi nhuận 91 tỷ đồng."
+        },
+        {
+          "referenceId": "EVT-20261129-005",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://nguoiquansat.vn/ha-noi-tim-don-bay-moi-cho-tham-vong-grdp-200-ti-usd-vao-nam-2035-330662.html",
+          "canonicalUrl": "https://nguoiquansat.vn/ha-noi-tim-don-bay-moi-cho-tham-vong-grdp-200-ti-usd-vao-nam-2035-330662.html",
+          "publisher": "Tạp chí Người Quan Sát",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_005_c089c5a6fd.html",
+          "evidenceSha256": "c089c5a6fd7e571278879fc594ce354eb7a72d0363b85d1ef1c88e10af118280",
+          "supportingQuote": "Hà Nội kỳ vọng thị trường mua bán, sáp nhập doanh nghiệp (M&A) trở thành kênh hút vốn, công nghệ và nhà đầu tư chiến lược, góp phần hiện thực hóa mục tiêu GRDP 200 tỉ USD vào năm 2"
+        },
+        {
+          "referenceId": "EVT-20261129-011",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/ngay-thang-sau-lien-danh-deo-ca-du-kien-mo-cua-trai-phia-dong-ham-xuyen-nui-thuoc-du-an-24000-ty-dong-quyet-dao-thong-trong-thang-5-2027-188261129083755849.chn",
+          "canonicalUrl": "https://cafef.vn/ngay-thang-sau-lien-danh-deo-ca-du-kien-mo-cua-trai-phia-dong-ham-xuyen-nui-thuoc-du-an-24000-ty-dong-quyet-dao-thong-trong-thang-5-2027-188261129083755849.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_011_e47db94624.html",
+          "evidenceSha256": "e47db9462423dec3f2b1eebc2bdae756cb0976ee33bc2abf748db4891083bfad",
+          "supportingQuote": "Chiều 27/11, Chủ tịch HĐQT Tập đoàn Đèo Cả Hồ Minh Hoàng dẫn đầu đoàn công tác kiểm tra gói thầu XL01 thuộc dự án cao tốc Vinh – Thanh Thủy (Nghệ An)."
+        },
+        {
+          "referenceId": "EVT-20261129-095",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/than-trong-phuong-an-doi-ga-ha-noi-va-giap-bat-ve-phu-xuyen-188261129073534687.chn",
+          "canonicalUrl": "https://cafef.vn/than-trong-phuong-an-doi-ga-ha-noi-va-giap-bat-ve-phu-xuyen-188261129073534687.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_098_ead42be5bf.html",
+          "evidenceSha256": "ead42be5bfba5ef34aacabbb3fc1580561b866be477199954cb2dff591c40621",
+          "supportingQuote": "Phương án chuyển hoạt động đón, trả khách tại ga Hà Nội và vận tải hàng hóa tại ga Giáp Bát về ga Phú Xuyên đang được đề xuất."
+        },
+        {
+          "referenceId": "EVT-20261129-111",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafebiz.vn/bat-ngo-muc-thuong-tet-o-can-tho-176261129061011799.chn",
+          "canonicalUrl": "https://cafebiz.vn/bat-ngo-muc-thuong-tet-o-can-tho-176261129061011799.chn",
+          "publisher": "CafeBiz / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_114_7881d75156.html",
+          "evidenceSha256": "7881d751568292ef4cfff4fdf228c6707c3e2e5f5b005292f930791ac221894a",
+          "supportingQuote": "Cần Thơ vừa có báo cáo tổng hợp về tình hình tiền lương, tiền thưởng và quan hệ lao động tại các doanh nghiệp trên địa bàn, trong đó thông tin về kế hoạch thưởng Tết Dương lịch và"
+        },
+        {
+          "referenceId": "EVT-20261129-205",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://thoibaonganhang.vn/vifc-da-nang-trao-chung-nhan-cho-11-thanh-vien-moi-voi-tong-von-dieu-le-dang-ky-gan-35-trieu-do-la-my-191374.html",
+          "canonicalUrl": "https://thoibaonganhang.vn/vifc-da-nang-trao-chung-nhan-cho-11-thanh-vien-moi-voi-tong-von-dieu-le-dang-ky-gan-35-trieu-do-la-my-191374.html",
+          "publisher": "Thời báo Ngân hàng",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_209_d0ad7e0dc9.html",
+          "evidenceSha256": "d0ad7e0dc901f0e3828d6039e4e8c7cf4e537386e145662cf822e5fcbb110e6d",
+          "supportingQuote": "Tham dự buổi lễ có đồng chí Phạm Đức Ấn, Ủy viên Ban Chấp hành Trung ương Đảng, Thống đốc ngân hàng Nhà nước Việt Nam, Phó Chủ tịch Hội đồng điều hành Trung tâm tài chính quốc tế t"
+        },
+        {
+          "referenceId": "EVT-20261129-133",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://nguoiquansat.vn/ngay-mai-29-11-nha-may-o-to-trung-quoc-dau-tien-tai-viet-nam-chinh-thuc-khanh-thanh-330642.html",
+          "canonicalUrl": "https://nguoiquansat.vn/ngay-mai-29-11-nha-may-o-to-trung-quoc-dau-tien-tai-viet-nam-chinh-thuc-khanh-thanh-330642.html",
+          "publisher": "Tạp chí Người Quan Sát",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_136_d13564f70c.html",
+          "evidenceSha256": "d13564f70cfc1be869b7c91a6f08490caa39e61bc744ecedfb32e52281d80f3d",
+          "supportingQuote": "Ngày 29/11, liên doanh Chery và Geleximco sẽ khánh thành nhà máy ô tô Omoda & Jaecoo vốn đầu tư 319 triệu USD tại Khu công nghiệp Hưng Phú - Tiền Hải, công suất 120.000 xe/năm."
+        },
+        {
+          "referenceId": "EVT-20261129-021",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://thoibaotaichinhvietnam.vn/gia-vang-hom-nay-ngay-29-11-vang-mieng-vang-nhan-tang-tai-mot-so-thuong-hieu-207695.html",
+          "canonicalUrl": "https://thoibaotaichinhvietnam.vn/gia-vang-hom-nay-ngay-29-11-vang-mieng-vang-nhan-tang-tai-mot-so-thuong-hieu-207695.html",
+          "publisher": "Thời báo Tài chính Việt Nam",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_022_df35c28bb3.html",
+          "evidenceSha256": "df35c28bb33ac4fbd5f1268215c88c6023f2a0407b4cbe3943721002b0ee1ce3",
+          "supportingQuote": "Giá vàng thế giới được niêm yết ở mức 3.655 USD/ounce, không thay đổi so với sáng hôm trước."
+        },
+        {
+          "referenceId": "EVT-20261129-241",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/dong-cua-nha-may-trung-quoc-hang-dien-tu-my-tang-gap-doi-quy-mo-o-viet-nam-doanh-thu-tang-hon-100-188261128113919512.chn",
+          "canonicalUrl": "https://cafef.vn/dong-cua-nha-may-trung-quoc-hang-dien-tu-my-tang-gap-doi-quy-mo-o-viet-nam-doanh-thu-tang-hon-100-188261128113919512.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_245_259600daed.html",
+          "evidenceSha256": "259600daedf4ef04aba1590dbe0d02c5eef072057faae0ab564146e0109d2b85",
+          "supportingQuote": "Trong báo cáo thường niên năm tài chính 2026, Key Tronic (Nasdaq: KTCC), doanh nghiệp gia công điện tử của Mỹ, công bố kết quả tái cấu trúc mạng lưới sản xuất toàn cầu với những th"
+        },
+        {
+          "referenceId": "EVT-20261129-079",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafebiz.vn/van-de-lon-voi-thanh-pho-co-quy-mo-san-xuat-cong-nghiep-33-trieu-ty-dong-chiem-20-xuat-khau-ca-nuoc-176261129062903448.chn",
+          "canonicalUrl": "https://cafebiz.vn/van-de-lon-voi-thanh-pho-co-quy-mo-san-xuat-cong-nghiep-33-trieu-ty-dong-chiem-20-xuat-khau-ca-nuoc-176261129062903448.chn",
+          "publisher": "CafeBiz / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_082_4345fd2239.html",
+          "evidenceSha256": "4345fd2239edef83205e6ff6cc3e6a47cf567f2eadb8ff2e54b77c6a139d7866",
+          "supportingQuote": "Tham gia đoàn có lãnh đạo các đơn vị thuộc Bộ, Tập đoàn Điện lực Việt Nam (EVN) và Công ty Vận hành hệ thống điện và thị trường điện quốc gia (NSMO)."
+        },
+        {
+          "referenceId": "EVT-20261129-188",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/xe-tang-viet-nam-gan-19-tan-co-kha-nang-boi-tren-bien-ung-pho-may-bay-uav-trang-bi-phao-762-mm-dong-co-470-ma-luc-do-nha-may-quoc-phong-doanh-thu-hon-800-ty-phat-trien-188261128181303939.chn",
+          "canonicalUrl": "https://cafef.vn/xe-tang-viet-nam-gan-19-tan-co-kha-nang-boi-tren-bien-ung-pho-may-bay-uav-trang-bi-phao-762-mm-dong-co-470-ma-luc-do-nha-may-quoc-phong-doanh-thu-hon-800-ty-phat-trien-188261128181303939.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_192_bb7aa8e9b3.html",
+          "evidenceSha256": "bb7aa8e9b36d7a687d81768d342309628a892a80c94ac238dd956b7334d329c3",
+          "supportingQuote": "Tại Triển lãm Quốc phòng quốc tế Việt Nam 2026, diễn ra từ ngày 10 đến 13/12 tại sân bay Gia Lâm (Hà Nội), Nhà máy Z125 thuộc Tổng cục Công nghiệp quốc phòng dự kiến trưng bày 10 s"
+        },
+        {
+          "referenceId": "EVT-20261129-117",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://baodautu.vn/seabank-thong-bao-moi-thau-d749799.html",
+          "canonicalUrl": "https://baodautu.vn/seabank-thong-bao-moi-thau-d749799.html",
+          "publisher": "Báo Đầu tư",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_120_4aec9ecdbd.html",
+          "evidenceSha256": "4aec9ecdbd7a74b036bf7f2517a42eccd6d5504e4f02fc71d27ebd7580bc11ba",
+          "supportingQuote": "Xây dựng hệ thống Chatbot AI trên website SeABank Mã số gói thầu: SB-IT-2026-CHATBOT AI Thời hạn nộp thầu: Trước 17h ngày 11 tháng 12 năm 2026."
+        },
+        {
+          "referenceId": "EVT-20261129-107",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/openai-kien-nguoc-apple-danh-cap-bi-mat-thuong-mai-188261128142737831.chn",
+          "canonicalUrl": "https://cafef.vn/openai-kien-nguoc-apple-danh-cap-bi-mat-thuong-mai-188261128142737831.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_110_7a808cbb5a.html",
+          "evidenceSha256": "7a808cbb5af71c23f3a34f1e13b9575f8411c76cc43b1665c29cd578fe57619e",
+          "supportingQuote": "Ngày 27/11, OpenAI đệ đơn phản tố lên tòa án liên bang tại California, Mỹ, cáo buộc Apple đánh cắp bí mật thương mại và gây sức ép lên các nhà cung cấp phần cứng nhằm ngăn họ hợp t"
+        },
+        {
+          "referenceId": "EVT-20261129-160",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/hon-mot-thap-ky-lam-xe-dua-dien-cua-sinh-vien-indonesia-va-loi-giai-cho-bai-toan-50000-nhan-luc-ban-dan-viet-nam-188261128132203551.chn",
+          "canonicalUrl": "https://cafef.vn/hon-mot-thap-ky-lam-xe-dua-dien-cua-sinh-vien-indonesia-va-loi-giai-cho-bai-toan-50000-nhan-luc-ban-dan-viet-nam-188261128132203551.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_163_38c5eb657b.html",
+          "evidenceSha256": "38c5eb657be62853f1ba04ce6da0856c4af7e32c2374e9b20da08116f818f1ba",
+          "supportingQuote": "Đối với các sinh viên thuộc Arjuna EV Team của Trường Đại học Gadjah Mada (UGM), Indonesia, việc chế tạo một chiếc xe đua điện là trải nghiệm học tập vượt ra ngoài phạm vi giảng đư"
+        },
+        {
+          "referenceId": "EVT-20261129-003",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://thoibaotaichinhvietnam.vn/viet-nam-chu-dong-kien-tao-dong-luc-moi-cho-hop-tac-tieu-vung-me-kong-mo-rong-207696.html",
+          "canonicalUrl": "https://thoibaotaichinhvietnam.vn/viet-nam-chu-dong-kien-tao-dong-luc-moi-cho-hop-tac-tieu-vung-me-kong-mo-rong-207696.html",
+          "publisher": "Thời báo Tài chính Việt Nam",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_003_7bc89f5f77.html",
+          "evidenceSha256": "7bc89f5f7745649a59534a99521af8ce8d702c9bd153b87c13e8ec61535fb002",
+          "supportingQuote": "Phóng viên: Thưa Thứ trưởng, Việt Nam đăng cai Hội nghị Bộ trưởng GMS lần thứ 28 trong bối cảnh Chương trình hợp tác GMS đã trải qua hơn ba thập kỷ hình thành và phát triển."
+        },
+        {
+          "referenceId": "EVT-20261129-022",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://nguoiquansat.vn/so-xay-dung-de-nghi-ha-noi-xem-xet-giao-green-sm-nghien-cuu-du-an-xe-dien-moi-tai-thu-do-330677.html",
+          "canonicalUrl": "https://nguoiquansat.vn/so-xay-dung-de-nghi-ha-noi-xem-xet-giao-green-sm-nghien-cuu-du-an-xe-dien-moi-tai-thu-do-330677.html",
+          "publisher": "Tạp chí Người Quan Sát",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_023_f7c532e46b.html",
+          "evidenceSha256": "f7c532e46bea629a3fd2bd0c4388c6c9765142e97df4b18520020ad722a025dc",
+          "supportingQuote": "Doanh nghiệp dự kiến tự bố trí kinh phí nghiên cứu, xây dựng phương án triển khai mô hình."
+        },
+        {
+          "referenceId": "EVT-20261129-063",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/tat-ca-nguoi-dan-chu-y-quy-dinh-quan-trong-se-bi-bai-bo-sau-2-tuan-nua-188261129080251307.chn",
+          "canonicalUrl": "https://cafef.vn/tat-ca-nguoi-dan-chu-y-quy-dinh-quan-trong-se-bi-bai-bo-sau-2-tuan-nua-188261129080251307.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_066_73bf995376.html",
+          "evidenceSha256": "73bf995376b78465d722c84655f8ad9f422df7df29dd01f884f203f545b95363",
+          "supportingQuote": "Bộ Tài chính đã ban hành Thông tư số 158/2026/TT-BTC, chính thức chấm dứt hiệu lực toàn bộ các quy định về chế độ thanh toán tiền nghỉ phép hằng năm tại Thông tư 141/2011/TT-BTC và"
+        },
+        {
+          "referenceId": "EVT-20261129-169",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://vietnamnet.vn/gia-xang-dau-giam-manh-chuyen-phat-nhanh-van-tai-bat-dau-giam-cuoc-2579388.html",
+          "canonicalUrl": "https://vietnamnet.vn/gia-xang-dau-giam-manh-chuyen-phat-nhanh-van-tai-bat-dau-giam-cuoc-2579388.html",
+          "publisher": "Báo VietNamNet",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_172_2f19f6aed2.html",
+          "evidenceSha256": "2f19f6aed2ef5d16ebf84c9bb12344d0dfb3d53d2264df9e8ea1b7e676d070ee",
+          "supportingQuote": "Giá xăng giảm nhiều kỳ, vì sao cước xe khách vẫn chưa hạ?"
+        },
+        {
+          "referenceId": "EVT-20261129-018",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://vietnamnet.vn/gia-xang-dau-hom-nay-29-11-the-gioi-trai-chieu-trong-nuoc-giam-2579877.html",
+          "canonicalUrl": "https://vietnamnet.vn/gia-xang-dau-hom-nay-29-11-the-gioi-trai-chieu-trong-nuoc-giam-2579877.html",
+          "publisher": "Báo VietNamNet",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_019_eea92d9f1e.html",
+          "evidenceSha256": "eea92d9f1eec1ffd5120ca490e44b1f60568297321cff660cd009aa1c0c0c3f2",
+          "supportingQuote": "Giá xăng dầu hôm nay 28/11: Thế giới giảm, xăng trong nước về 19.000 đồng/lít Giá xăng dầu hôm nay (28/11) trên thị trường quốc tế giảm nhẹ."
+        },
+        {
+          "referenceId": "EVT-20261129-098",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://thoibaotaichinhvietnam.vn/prudential-va-truong-dai-hoc-van-lang-hop-tac-nang-cao-nang-luc-nghe-nghiep-va-tai-chinh-cho-nguoi-tre-207690.html",
+          "canonicalUrl": "https://thoibaotaichinhvietnam.vn/prudential-va-truong-dai-hoc-van-lang-hop-tac-nang-cao-nang-luc-nghe-nghiep-va-tai-chinh-cho-nguoi-tre-207690.html",
+          "publisher": "Thời báo Tài chính Việt Nam",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_101_21a4a2019c.html",
+          "evidenceSha256": "21a4a2019c0c214ad843791dfea0e98247268d64451b2f55984d55bc9b5997f6",
+          "supportingQuote": "Bước chuyển từ giảng đường sang môi trường làm việc đòi hỏi sinh viên không chỉ có kiến thức chuyên môn, mà còn cần hiểu về yêu cầu thực tế của doanh nghiệp và những năng lực cần t"
+        },
+        {
+          "referenceId": "MP-03",
+          "referenceType": "MARKET_PULSE_INDICATOR",
+          "indicatorName": "Lãi suất tiền gửi 12T cao nhất",
+          "currentValue": "7.0",
+          "unit": "%/năm",
+          "observationPeriod": "2026-11-29",
+          "sourceUrl": "https://cafef.vn/agribank-vua-giam-manh-lai-suat-tiet-kiem-co-ky-han-giam-toi-31-diem-188261129095940422.chn",
+          "evidencePath": "",
+          "evidenceSha256": ""
+        }
+      ]
+    },
+    {
+      "decisionId": "DECISION-03",
+      "decisionTitle": "Chiến lược Giải pháp Thanh toán Chuyên sâu cho Bán lẻ Giá trị cao, Điện máy & Xe điện",
+      "title": "Chiến lược Giải pháp Thanh toán Chuyên sâu cho Bán lẻ Giá trị cao, Điện máy & Xe điện",
+      "headline": "Chiến lược Giải pháp Thanh toán Chuyên sâu cho Bán lẻ Giá trị cao, Điện máy & Xe điện",
+      "decisionCategory": "STRATEGIC_SIGNAL",
+      "executiveSummary": "Mặt bằng lãi suất tiền gửi 12 tháng 7.0%/năm và chi phí vốn thúc đẩy nhu cầu phân bổ chi tiêu trả góp.",
+      "whatChanged": "Mặt bằng lãi suất tiền gửi 12 tháng 7.0%/năm và chi phí vốn thúc đẩy nhu cầu phân bổ chi tiêu trả góp.",
+      "whyItMatters": "Đón đầu xu hướng chuyển dịch thanh toán số và chuẩn hóa tuân thủ dòng tiền.",
+      "supportingThesisIds": [
+        "THESIS-02"
+      ],
+      "supportingThesisId": "THESIS-02",
+      "supportingChainIds": [
+        "CHAIN-02"
+      ],
+      "supportingMacroChainId": "CHAIN-02",
+      "supportingRadarIds": [
+        "RADAR-02"
+      ],
+      "supportingRadarSignalId": "RADAR-02",
+      "relatedRadarIds": [
+        "RADAR-02"
+      ],
+      "supportingEventIds": [
+        "EVT-20261129-002",
+        "EVT-20261129-055",
+        "EVT-20261129-042",
+        "EVT-20261129-083",
+        "EVT-20261129-021",
+        "EVT-20261129-118"
+      ],
+      "supportingMarketPulseIds": [
+        "MP-03"
+      ],
+      "supportingFacts": [],
+      "supportingFactIds": [],
+      "opportunity": "Dịch vụ Trả góp 0% qua thẻ tín dụng liên kết đa ngân hàng trên thiết bị SmartPOS và cổng thanh toán trực tuyến.",
+      "opportunities": [
+        "Dịch vụ Trả góp 0% qua thẻ tín dụng liên kết đa ngân hàng trên thiết bị SmartPOS và cổng thanh toán trực tuyến."
+      ],
+      "risk": "Thời gian thích ứng quy trình nghiệp vụ và chi phí đầu tư ban đầu.",
+      "risks": [
+        "Thời gian thích ứng quy trình nghiệp vụ và chi phí đầu tư ban đầu."
+      ],
+      "recommendedAction": "VALIDATE",
+      "monitoringTriggers": [
+        "Văn bản hướng dẫn thi hành và tốc độ tiếp nhận giải pháp của thị trường."
+      ],
+      "timeHorizon": "IMMEDIATE_1_2_WEEKS",
+      "confidence": "MEDIUM",
+      "confidenceLevel": "MEDIUM",
+      "limitations": [
+        "Cần đối chiếu số liệu triển khai thực tế và năng lực tích hợp hệ thống của các bên trước khi mở rộng quy mô."
+      ],
+      "evidenceReferences": [
+        {
+          "referenceId": "EVT-20261129-002",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/agribank-vua-giam-manh-lai-suat-tiet-kiem-co-ky-han-giam-toi-31-diem-188261129095940422.chn",
+          "canonicalUrl": "https://cafef.vn/agribank-vua-giam-manh-lai-suat-tiet-kiem-co-ky-han-giam-toi-31-diem-188261129095940422.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_002_63db79c98c.html",
+          "evidenceSha256": "63db79c98c51598c04fa2600465ad4f67fb6dbc9860b8ae056a15d1779982f24",
+          "supportingQuote": "Theo biểu lãi suất huy động được cập nhật, Ngân hàng Nông nghiệp và Phát triển Nông thôn Việt Nam (Agribank) đã giảm mạnh lãi suất tiền gửi trực tuyến dành cho khách hàng cá nhân."
+        },
+        {
+          "referenceId": "EVT-20261129-055",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/gia-vang-tuan-toi-lieu-da-phuc-hoi-co-duoc-duy-tri-188261129074705366.chn",
+          "canonicalUrl": "https://cafef.vn/gia-vang-tuan-toi-lieu-da-phuc-hoi-co-duoc-duy-tri-188261129074705366.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_058_45260c319d.html",
+          "evidenceSha256": "45260c319df478d6dd8720e476396af8eff265c0a7027b305b3e44af470a07a7",
+          "supportingQuote": "Giá vàng trải qua một đợt bán tháo mạnh trước khi phục hồi đáng kể trong tuần giao dịch rút ngắn do kỳ nghỉ Lễ Tạ ơn tại Mỹ."
+        },
+        {
+          "referenceId": "EVT-20261129-042",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/gia-vang-hom-nay-29-11-tru-vung-tren-nguong-3600-usd-ounce-188261129085011612.chn",
+          "canonicalUrl": "https://cafef.vn/gia-vang-hom-nay-29-11-tru-vung-tren-nguong-3600-usd-ounce-188261129085011612.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_045_09a8336f8d.html",
+          "evidenceSha256": "09a8336f8dfd5fc3034352c6510a704c6b9a5c8b6f4436ddd9ba3df535d9a136",
+          "supportingQuote": "Giá vàng thế giới hồi phục mạnh vào phiên cuối tuần nhờ được hỗ trợ bởi hoạt động mua vào khi giá giảm, nhu cầu vàng vật chất tại Trung Quốc cải thiện và đồng USD suy yếu trong một"
+        },
+        {
+          "referenceId": "EVT-20261129-083",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/nghich-canh-xang-dau-mien-tay-tiet-lo-chieu-bai-thoat-chet-188261129075400273.chn",
+          "canonicalUrl": "https://cafef.vn/nghich-canh-xang-dau-mien-tay-tiet-lo-chieu-bai-thoat-chet-188261129075400273.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_086_a6c0538640.html",
+          "evidenceSha256": "a6c053864004802fbf8c2f5d5bdc12c0a76e255a1f2e1683075c5840333a9227",
+          "supportingQuote": "Thống kê của ngành công thương cho thấy, tại Vĩnh Long, trong 10 tháng của năm 2026, có 28 cửa hàng xăng dầu dừng hoạt động."
+        },
+        {
+          "referenceId": "EVT-20261129-021",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://thoibaotaichinhvietnam.vn/gia-vang-hom-nay-ngay-29-11-vang-mieng-vang-nhan-tang-tai-mot-so-thuong-hieu-207695.html",
+          "canonicalUrl": "https://thoibaotaichinhvietnam.vn/gia-vang-hom-nay-ngay-29-11-vang-mieng-vang-nhan-tang-tai-mot-so-thuong-hieu-207695.html",
+          "publisher": "Thời báo Tài chính Việt Nam",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_022_df35c28bb3.html",
+          "evidenceSha256": "df35c28bb33ac4fbd5f1268215c88c6023f2a0407b4cbe3943721002b0ee1ce3",
+          "supportingQuote": "Giá vàng thế giới được niêm yết ở mức 3.655 USD/ounce, không thay đổi so với sáng hôm trước."
+        },
+        {
+          "referenceId": "EVT-20261129-118",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/ngay-29-11-gui-duoi-100-trieu-dong-ky-han-9-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261128230855111.chn",
+          "canonicalUrl": "https://cafef.vn/ngay-29-11-gui-duoi-100-trieu-dong-ky-han-9-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261128230855111.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_121_0b69060982.html",
+          "evidenceSha256": "0b69060982db3a401922994abac04952945e5c34b9244c86b92f66b11155962f",
+          "supportingQuote": "Gửi tại quầy: VPBank có lãi suất cao nhất Theo biểu lãi suất đang áp dụng, VPBank niêm yết lãi suất tiền gửi tại quầy kỳ hạn 9 tháng ở mức 6,3%/năm đối với khoản tiền gửi dưới 1 tỷ"
+        },
+        {
+          "referenceId": "MP-03",
+          "referenceType": "MARKET_PULSE_INDICATOR",
+          "indicatorName": "Lãi suất tiền gửi 12T cao nhất",
+          "currentValue": "7.0",
+          "unit": "%/năm",
+          "observationPeriod": "2026-11-29",
+          "sourceUrl": "https://cafef.vn/agribank-vua-giam-manh-lai-suat-tiet-kiem-co-ky-han-giam-toi-31-diem-188261129095940422.chn",
+          "evidencePath": "",
+          "evidenceSha256": ""
+        }
+      ]
+    }
+  ],
+  "decisionCards": [
+    {
+      "decisionId": "DECISION-01",
+      "decisionTitle": "Mở rộng Chấp nhận Thanh toán cho Du lịch, Khách sạn & Bán lẻ Quốc tế",
+      "title": "Mở rộng Chấp nhận Thanh toán cho Du lịch, Khách sạn & Bán lẻ Quốc tế",
+      "headline": "Mở rộng Chấp nhận Thanh toán cho Du lịch, Khách sạn & Bán lẻ Quốc tế",
+      "decisionCategory": "COMMERCIAL_OPPORTUNITY",
+      "executiveSummary": "Sản lượng khách du lịch quốc tế đạt 19.54 Triệu lượt.",
+      "whatChanged": "Sản lượng khách du lịch quốc tế đạt 19.54 Triệu lượt.",
+      "whyItMatters": "Tác động lan tỏa từ sự chuyển dịch của Du lịch, Khách sạn & Bán lẻ Quốc tế mở ra cơ hội gia tăng doanh số thanh toán số và tối ưu chi phí đối soát.",
+      "supportingThesisIds": [
+        "THESIS-04"
+      ],
+      "supportingThesisId": "THESIS-04",
+      "supportingChainIds": [
+        "CHAIN-01"
+      ],
+      "supportingMacroChainId": "CHAIN-01",
+      "supportingRadarIds": [
+        "RADAR-01"
+      ],
+      "supportingRadarSignalId": "RADAR-01",
+      "relatedRadarIds": [
+        "RADAR-01"
+      ],
+      "supportingEventIds": [
+        "EVT-20261129-062",
+        "EVT-20261129-024",
+        "EVT-20261129-118",
+        "EVT-20261129-095",
+        "EVT-20261129-241",
+        "EVT-20261129-022",
+        "EVT-20261129-018",
+        "EVT-20261129-133",
+        "EVT-20261129-083",
+        "EVT-20261129-019",
+        "EVT-20261129-005",
+        "EVT-20261129-009",
+        "EVT-20261129-055",
+        "EVT-20261129-160",
+        "EVT-20261129-178",
+        "EVT-20261129-002",
+        "EVT-20261129-042",
+        "EVT-20261129-111",
+        "EVT-20261129-063",
+        "EVT-20261129-067",
+        "EVT-20261129-087",
+        "EVT-20261129-030",
+        "EVT-20261129-098",
+        "EVT-20261129-169",
+        "EVT-20261129-008",
+        "EVT-20261129-006",
+        "EVT-20261129-107",
+        "EVT-20261129-120",
+        "EVT-20261129-003",
+        "EVT-20261129-074",
+        "EVT-20261129-188",
+        "EVT-20261129-054",
+        "EVT-20261129-079",
+        "EVT-20261129-021",
+        "EVT-20261129-127",
+        "EVT-20261129-011",
+        "EVT-20261129-076",
+        "EVT-20261129-205"
+      ],
+      "supportingMarketPulseIds": [
+        "MP-07"
+      ],
+      "supportingFacts": [],
+      "supportingFactIds": [],
+      "opportunity": "Triển khai SmartPOS chấp nhận đa thẻ quốc tế kết hợp mã VietQR Global và DCC chuyển đổi ngoại tệ linh hoạt.",
+      "opportunities": [
+        "Triển khai SmartPOS chấp nhận đa thẻ quốc tế kết hợp mã VietQR Global và DCC chuyển đổi ngoại tệ linh hoạt."
+      ],
+      "risk": "Rủi ro thích ứng công nghệ và chi phí lắp đặt thiết bị đầu cuối tại điểm bán.",
+      "risks": [
+        "Rủi ro thích ứng công nghệ và chi phí lắp đặt thiết bị đầu cuối tại điểm bán."
+      ],
+      "recommendedAction": "VALIDATE",
+      "monitoringTriggers": [
+        "Doanh số giao dịch và tốc độ phủ điểm chấp nhận thanh toán tại Du lịch, Khách sạn & Bán lẻ Quốc tế."
+      ],
+      "timeHorizon": "IMMEDIATE_1_2_WEEKS",
+      "confidence": "MEDIUM",
+      "confidenceLevel": "MEDIUM",
+      "limitations": [
+        "Cần đối chiếu số liệu triển khai thực tế và năng lực tích hợp hệ thống của các bên trước khi mở rộng quy mô."
+      ],
+      "evidenceReferences": [
+        {
+          "referenceId": "EVT-20261129-062",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/vua-phat-hanh-160-ty-dong-trai-phieu-lai-suat-12-nam-vesco-doi-mat-ap-luc-tai-chinh-ra-sao-188261129003626144.chn",
+          "canonicalUrl": "https://cafef.vn/vua-phat-hanh-160-ty-dong-trai-phieu-lai-suat-12-nam-vesco-doi-mat-ap-luc-tai-chinh-ra-sao-188261129003626144.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_065_48d4d6114d.html",
+          "evidenceSha256": "48d4d6114d54c36152e334be115fa4b20c3ec46b6ed0166b11c45e1f022094de",
+          "supportingQuote": "CTCP Dịch vụ Điện tử Việt (VESCO) vừa công bố hoàn tất phát hành lô trái phiếu mã VSBL12601 với tổng giá trị 160 tỷ đồng."
+        },
+        {
+          "referenceId": "EVT-20261129-024",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://nguoiquansat.vn/tong-giam-doc-shb-ngo-thu-ha-duoc-un-women-vinh-danh-tai-weps-awards-2026-330595.html",
+          "canonicalUrl": "https://nguoiquansat.vn/tong-giam-doc-shb-ngo-thu-ha-duoc-un-women-vinh-danh-tai-weps-awards-2026-330595.html",
+          "publisher": "Tạp chí Người Quan Sát",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_025_6230faf0f5.html",
+          "evidenceSha256": "6230faf0f5dd1affb06622233bd5084683674ef8b0d4e12912c00da2a951b2d6",
+          "supportingQuote": "WEPs Awards Việt Nam 2026 do UN Women phối hợp với Bộ Ngoại giao và Thương mại Australia (DFAT) tổ chức thông qua Quan hệ Đối tác Mekong - Australia."
+        },
+        {
+          "referenceId": "EVT-20261129-118",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/ngay-29-11-gui-duoi-100-trieu-dong-ky-han-9-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261128230855111.chn",
+          "canonicalUrl": "https://cafef.vn/ngay-29-11-gui-duoi-100-trieu-dong-ky-han-9-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261128230855111.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_121_0b69060982.html",
+          "evidenceSha256": "0b69060982db3a401922994abac04952945e5c34b9244c86b92f66b11155962f",
+          "supportingQuote": "Gửi tại quầy: VPBank có lãi suất cao nhất Theo biểu lãi suất đang áp dụng, VPBank niêm yết lãi suất tiền gửi tại quầy kỳ hạn 9 tháng ở mức 6,3%/năm đối với khoản tiền gửi dưới 1 tỷ"
+        },
+        {
+          "referenceId": "EVT-20261129-095",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/than-trong-phuong-an-doi-ga-ha-noi-va-giap-bat-ve-phu-xuyen-188261129073534687.chn",
+          "canonicalUrl": "https://cafef.vn/than-trong-phuong-an-doi-ga-ha-noi-va-giap-bat-ve-phu-xuyen-188261129073534687.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_098_ead42be5bf.html",
+          "evidenceSha256": "ead42be5bfba5ef34aacabbb3fc1580561b866be477199954cb2dff591c40621",
+          "supportingQuote": "Phương án chuyển hoạt động đón, trả khách tại ga Hà Nội và vận tải hàng hóa tại ga Giáp Bát về ga Phú Xuyên đang được đề xuất."
+        },
+        {
+          "referenceId": "EVT-20261129-241",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/dong-cua-nha-may-trung-quoc-hang-dien-tu-my-tang-gap-doi-quy-mo-o-viet-nam-doanh-thu-tang-hon-100-188261128113919512.chn",
+          "canonicalUrl": "https://cafef.vn/dong-cua-nha-may-trung-quoc-hang-dien-tu-my-tang-gap-doi-quy-mo-o-viet-nam-doanh-thu-tang-hon-100-188261128113919512.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_245_259600daed.html",
+          "evidenceSha256": "259600daedf4ef04aba1590dbe0d02c5eef072057faae0ab564146e0109d2b85",
+          "supportingQuote": "Trong báo cáo thường niên năm tài chính 2026, Key Tronic (Nasdaq: KTCC), doanh nghiệp gia công điện tử của Mỹ, công bố kết quả tái cấu trúc mạng lưới sản xuất toàn cầu với những th"
+        },
+        {
+          "referenceId": "EVT-20261129-022",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://nguoiquansat.vn/so-xay-dung-de-nghi-ha-noi-xem-xet-giao-green-sm-nghien-cuu-du-an-xe-dien-moi-tai-thu-do-330677.html",
+          "canonicalUrl": "https://nguoiquansat.vn/so-xay-dung-de-nghi-ha-noi-xem-xet-giao-green-sm-nghien-cuu-du-an-xe-dien-moi-tai-thu-do-330677.html",
+          "publisher": "Tạp chí Người Quan Sát",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_023_f7c532e46b.html",
+          "evidenceSha256": "f7c532e46bea629a3fd2bd0c4388c6c9765142e97df4b18520020ad722a025dc",
+          "supportingQuote": "Doanh nghiệp dự kiến tự bố trí kinh phí nghiên cứu, xây dựng phương án triển khai mô hình."
+        },
+        {
+          "referenceId": "EVT-20261129-018",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://vietnamnet.vn/gia-xang-dau-hom-nay-29-11-the-gioi-trai-chieu-trong-nuoc-giam-2579877.html",
+          "canonicalUrl": "https://vietnamnet.vn/gia-xang-dau-hom-nay-29-11-the-gioi-trai-chieu-trong-nuoc-giam-2579877.html",
+          "publisher": "Báo VietNamNet",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_019_eea92d9f1e.html",
+          "evidenceSha256": "eea92d9f1eec1ffd5120ca490e44b1f60568297321cff660cd009aa1c0c0c3f2",
+          "supportingQuote": "Giá xăng dầu hôm nay 28/11: Thế giới giảm, xăng trong nước về 19.000 đồng/lít Giá xăng dầu hôm nay (28/11) trên thị trường quốc tế giảm nhẹ."
+        },
+        {
+          "referenceId": "EVT-20261129-133",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://nguoiquansat.vn/ngay-mai-29-11-nha-may-o-to-trung-quoc-dau-tien-tai-viet-nam-chinh-thuc-khanh-thanh-330642.html",
+          "canonicalUrl": "https://nguoiquansat.vn/ngay-mai-29-11-nha-may-o-to-trung-quoc-dau-tien-tai-viet-nam-chinh-thuc-khanh-thanh-330642.html",
+          "publisher": "Tạp chí Người Quan Sát",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_136_d13564f70c.html",
+          "evidenceSha256": "d13564f70cfc1be869b7c91a6f08490caa39e61bc744ecedfb32e52281d80f3d",
+          "supportingQuote": "Ngày 29/11, liên doanh Chery và Geleximco sẽ khánh thành nhà máy ô tô Omoda & Jaecoo vốn đầu tư 319 triệu USD tại Khu công nghiệp Hưng Phú - Tiền Hải, công suất 120.000 xe/năm."
+        },
+        {
+          "referenceId": "EVT-20261129-083",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/nghich-canh-xang-dau-mien-tay-tiet-lo-chieu-bai-thoat-chet-188261129075400273.chn",
+          "canonicalUrl": "https://cafef.vn/nghich-canh-xang-dau-mien-tay-tiet-lo-chieu-bai-thoat-chet-188261129075400273.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_086_a6c0538640.html",
+          "evidenceSha256": "a6c053864004802fbf8c2f5d5bdc12c0a76e255a1f2e1683075c5840333a9227",
+          "supportingQuote": "Thống kê của ngành công thương cho thấy, tại Vĩnh Long, trong 10 tháng của năm 2026, có 28 cửa hàng xăng dầu dừng hoạt động."
+        },
+        {
+          "referenceId": "EVT-20261129-019",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://baodautu.vn/mo-rong-kenh-dan-von-cho-muc-tieu-tang-truong-hai-con-so-d750140.html",
+          "canonicalUrl": "https://baodautu.vn/mo-rong-kenh-dan-von-cho-muc-tieu-tang-truong-hai-con-so-d750140.html",
+          "publisher": "Báo Đầu tư",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_020_a0ac2947d8.html",
+          "evidenceSha256": "a0ac2947d809527c3373b3ddf74180255096009a47f7a985deb8a7e931e1da44",
+          "supportingQuote": "Tại Diễn đàn Đầu tư tạo tác động - Vietnam Impact Investing Forum 2026 tổ chức ngày 25/11, TS."
+        },
+        {
+          "referenceId": "EVT-20261129-005",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://nguoiquansat.vn/ha-noi-tim-don-bay-moi-cho-tham-vong-grdp-200-ti-usd-vao-nam-2035-330662.html",
+          "canonicalUrl": "https://nguoiquansat.vn/ha-noi-tim-don-bay-moi-cho-tham-vong-grdp-200-ti-usd-vao-nam-2035-330662.html",
+          "publisher": "Tạp chí Người Quan Sát",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_005_c089c5a6fd.html",
+          "evidenceSha256": "c089c5a6fd7e571278879fc594ce354eb7a72d0363b85d1ef1c88e10af118280",
+          "supportingQuote": "Hà Nội kỳ vọng thị trường mua bán, sáp nhập doanh nghiệp (M&A) trở thành kênh hút vốn, công nghệ và nhà đầu tư chiến lược, góp phần hiện thực hóa mục tiêu GRDP 200 tỉ USD vào năm 2"
+        },
+        {
+          "referenceId": "EVT-20261129-009",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/pho-tong-giam-doc-nam-viet-dang-ky-mua-1-trieu-co-phieu-anv-188261129094313399.chn",
+          "canonicalUrl": "https://cafef.vn/pho-tong-giam-doc-nam-viet-dang-ky-mua-1-trieu-co-phieu-anv-188261129094313399.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_009_96b3bbaf1d.html",
+          "evidenceSha256": "96b3bbaf1dcad3f748e494ad616e3a11f26358ac44296cd1ea279bbd964e58c6",
+          "supportingQuote": "Công ty Cổ phần Nam Việt (MCK: ANV, sàn HoSE) vừa công bố văn bản thông báo về giao dịch cổ phiếu của người nội bộ và người có liên quan của người nội bộ."
+        },
+        {
+          "referenceId": "EVT-20261129-055",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/gia-vang-tuan-toi-lieu-da-phuc-hoi-co-duoc-duy-tri-188261129074705366.chn",
+          "canonicalUrl": "https://cafef.vn/gia-vang-tuan-toi-lieu-da-phuc-hoi-co-duoc-duy-tri-188261129074705366.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_058_45260c319d.html",
+          "evidenceSha256": "45260c319df478d6dd8720e476396af8eff265c0a7027b305b3e44af470a07a7",
+          "supportingQuote": "Giá vàng trải qua một đợt bán tháo mạnh trước khi phục hồi đáng kể trong tuần giao dịch rút ngắn do kỳ nghỉ Lễ Tạ ơn tại Mỹ."
+        },
+        {
+          "referenceId": "EVT-20261129-160",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/hon-mot-thap-ky-lam-xe-dua-dien-cua-sinh-vien-indonesia-va-loi-giai-cho-bai-toan-50000-nhan-luc-ban-dan-viet-nam-188261128132203551.chn",
+          "canonicalUrl": "https://cafef.vn/hon-mot-thap-ky-lam-xe-dua-dien-cua-sinh-vien-indonesia-va-loi-giai-cho-bai-toan-50000-nhan-luc-ban-dan-viet-nam-188261128132203551.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_163_38c5eb657b.html",
+          "evidenceSha256": "38c5eb657be62853f1ba04ce6da0856c4af7e32c2374e9b20da08116f818f1ba",
+          "supportingQuote": "Đối với các sinh viên thuộc Arjuna EV Team của Trường Đại học Gadjah Mada (UGM), Indonesia, việc chế tạo một chiếc xe đua điện là trải nghiệm học tập vượt ra ngoài phạm vi giảng đư"
+        },
+        {
+          "referenceId": "EVT-20261129-178",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://thoibaonganhang.vn/fed-se-tang-lai-suat-nhieu-nhu-thi-truong-ky-vong-191375.html",
+          "canonicalUrl": "https://thoibaonganhang.vn/fed-se-tang-lai-suat-nhieu-nhu-thi-truong-ky-vong-191375.html",
+          "publisher": "Thời báo Ngân hàng",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_182_38eaba065d.html",
+          "evidenceSha256": "38eaba065d5599527a62de3af691cb723146457e0e3ad5f654ad1e19e709c5dd",
+          "supportingQuote": "Thị trường kỳ vọng nhiều đợt tăng lãi suất Theo công cụ FedWatch của CME Group tính đến ngày 27/11, các nhà giao dịch hợp đồng tương lai lãi suất Fed đang định giá xác suất tăng lã"
+        },
+        {
+          "referenceId": "EVT-20261129-002",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/agribank-vua-giam-manh-lai-suat-tiet-kiem-co-ky-han-giam-toi-31-diem-188261129095940422.chn",
+          "canonicalUrl": "https://cafef.vn/agribank-vua-giam-manh-lai-suat-tiet-kiem-co-ky-han-giam-toi-31-diem-188261129095940422.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_002_63db79c98c.html",
+          "evidenceSha256": "63db79c98c51598c04fa2600465ad4f67fb6dbc9860b8ae056a15d1779982f24",
+          "supportingQuote": "Theo biểu lãi suất huy động được cập nhật, Ngân hàng Nông nghiệp và Phát triển Nông thôn Việt Nam (Agribank) đã giảm mạnh lãi suất tiền gửi trực tuyến dành cho khách hàng cá nhân."
+        },
+        {
+          "referenceId": "EVT-20261129-042",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/gia-vang-hom-nay-29-11-tru-vung-tren-nguong-3600-usd-ounce-188261129085011612.chn",
+          "canonicalUrl": "https://cafef.vn/gia-vang-hom-nay-29-11-tru-vung-tren-nguong-3600-usd-ounce-188261129085011612.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_045_09a8336f8d.html",
+          "evidenceSha256": "09a8336f8dfd5fc3034352c6510a704c6b9a5c8b6f4436ddd9ba3df535d9a136",
+          "supportingQuote": "Giá vàng thế giới hồi phục mạnh vào phiên cuối tuần nhờ được hỗ trợ bởi hoạt động mua vào khi giá giảm, nhu cầu vàng vật chất tại Trung Quốc cải thiện và đồng USD suy yếu trong một"
+        },
+        {
+          "referenceId": "EVT-20261129-111",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafebiz.vn/bat-ngo-muc-thuong-tet-o-can-tho-176261129061011799.chn",
+          "canonicalUrl": "https://cafebiz.vn/bat-ngo-muc-thuong-tet-o-can-tho-176261129061011799.chn",
+          "publisher": "CafeBiz / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_114_7881d75156.html",
+          "evidenceSha256": "7881d751568292ef4cfff4fdf228c6707c3e2e5f5b005292f930791ac221894a",
+          "supportingQuote": "Cần Thơ vừa có báo cáo tổng hợp về tình hình tiền lương, tiền thưởng và quan hệ lao động tại các doanh nghiệp trên địa bàn, trong đó thông tin về kế hoạch thưởng Tết Dương lịch và"
+        },
+        {
+          "referenceId": "EVT-20261129-063",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/tat-ca-nguoi-dan-chu-y-quy-dinh-quan-trong-se-bi-bai-bo-sau-2-tuan-nua-188261129080251307.chn",
+          "canonicalUrl": "https://cafef.vn/tat-ca-nguoi-dan-chu-y-quy-dinh-quan-trong-se-bi-bai-bo-sau-2-tuan-nua-188261129080251307.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_066_73bf995376.html",
+          "evidenceSha256": "73bf995376b78465d722c84655f8ad9f422df7df29dd01f884f203f545b95363",
+          "supportingQuote": "Bộ Tài chính đã ban hành Thông tư số 158/2026/TT-BTC, chính thức chấm dứt hiệu lực toàn bộ các quy định về chế độ thanh toán tiền nghỉ phép hằng năm tại Thông tư 141/2011/TT-BTC và"
+        },
+        {
+          "referenceId": "EVT-20261129-067",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://nguoiquansat.vn/chuan-bi-cho-loat-du-an-na-duong-nui-hong-khanh-hoa-mo-viet-bac-mvb-trinh-chia-co-phieu-thuong-34-330675.html",
+          "canonicalUrl": "https://nguoiquansat.vn/chuan-bi-cho-loat-du-an-na-duong-nui-hong-khanh-hoa-mo-viet-bac-mvb-trinh-chia-co-phieu-thuong-34-330675.html",
+          "publisher": "Tạp chí Người Quan Sát",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_070_412ac06e0c.html",
+          "evidenceSha256": "412ac06e0ccbd7266966b887403ea8bf8800c6f60426d853088330a7816474a0",
+          "supportingQuote": "Mỏ Việt Bắc (MVB) còn hơn 600 tỷ đồng 'của để dành' là các quỹ và lợi nhuận sau thuế chưa phân phối."
+        },
+        {
+          "referenceId": "EVT-20261129-087",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/ngan-hang-tang-von-don-dau-basel-iii-188261129074523234.chn",
+          "canonicalUrl": "https://cafef.vn/ngan-hang-tang-von-don-dau-basel-iii-188261129074523234.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_090_2bb80b083f.html",
+          "evidenceSha256": "2bb80b083ff1a554b4377f20ed6f498d015991bbb57a4c859511c1c2d7447d9a",
+          "supportingQuote": "“Cuộc đua” nâng vốn điều lệ vượt ngưỡng trăm nghìn tỷ Cuộc đua tăng vốn đang diễn ra sôi động ở nhiều phân khúc ngân hàng, với những đợt triển khai có quy mô hàng chục nghìn tỷ đồn"
+        },
+        {
+          "referenceId": "EVT-20261129-030",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/vietcombank-vietinbank-bidv-agribank-dong-loat-canh-bao-iphone-chua-lam-dieu-nay-co-the-bi-lay-sach-tien-trong-tai-khoan-188261129092154079.chn",
+          "canonicalUrl": "https://cafef.vn/vietcombank-vietinbank-bidv-agribank-dong-loat-canh-bao-iphone-chua-lam-dieu-nay-co-the-bi-lay-sach-tien-trong-tai-khoan-188261129092154079.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_031_448d01f311.html",
+          "evidenceSha256": "448d01f3116cf48a2b011af9d992f74d2d144353c5a2353abdb4555dec970146",
+          "supportingQuote": "Ngày 24/10/2026, VietinBank gửi thông báo khuyến nghị khách hàng dùng iPhone cập nhật iOS."
+        },
+        {
+          "referenceId": "EVT-20261129-098",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://thoibaotaichinhvietnam.vn/prudential-va-truong-dai-hoc-van-lang-hop-tac-nang-cao-nang-luc-nghe-nghiep-va-tai-chinh-cho-nguoi-tre-207690.html",
+          "canonicalUrl": "https://thoibaotaichinhvietnam.vn/prudential-va-truong-dai-hoc-van-lang-hop-tac-nang-cao-nang-luc-nghe-nghiep-va-tai-chinh-cho-nguoi-tre-207690.html",
+          "publisher": "Thời báo Tài chính Việt Nam",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_101_21a4a2019c.html",
+          "evidenceSha256": "21a4a2019c0c214ad843791dfea0e98247268d64451b2f55984d55bc9b5997f6",
+          "supportingQuote": "Bước chuyển từ giảng đường sang môi trường làm việc đòi hỏi sinh viên không chỉ có kiến thức chuyên môn, mà còn cần hiểu về yêu cầu thực tế của doanh nghiệp và những năng lực cần t"
+        },
+        {
+          "referenceId": "EVT-20261129-169",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://vietnamnet.vn/gia-xang-dau-giam-manh-chuyen-phat-nhanh-van-tai-bat-dau-giam-cuoc-2579388.html",
+          "canonicalUrl": "https://vietnamnet.vn/gia-xang-dau-giam-manh-chuyen-phat-nhanh-van-tai-bat-dau-giam-cuoc-2579388.html",
+          "publisher": "Báo VietNamNet",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_172_2f19f6aed2.html",
+          "evidenceSha256": "2f19f6aed2ef5d16ebf84c9bb12344d0dfb3d53d2264df9e8ea1b7e676d070ee",
+          "supportingQuote": "Giá xăng giảm nhiều kỳ, vì sao cước xe khách vẫn chưa hạ?"
+        },
+        {
+          "referenceId": "EVT-20261129-008",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://thitruongtaichinhtiente.vn/tu-ngay-1-12-2026-ngan-hang-co-them-du-dia-tin-dung-nang-chuan-quan-tri-thanh-khoan-87380.html",
+          "canonicalUrl": "https://thitruongtaichinhtiente.vn/tu-ngay-1-12-2026-ngan-hang-co-them-du-dia-tin-dung-nang-chuan-quan-tri-thanh-khoan-87380.html",
+          "publisher": "Tạp chí Thị trường Tài chính Tiền tệ",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_008_e348f2f6b8.html",
+          "evidenceSha256": "e348f2f6b8d4930e69fe331a63f4db96c19210fc21ea274a2423ab5934cc3cbb",
+          "supportingQuote": "Ngày 1/12/2026, Thông tư 50/2026/TT-NHNN sẽ chính thức có hiệu lực. Những thay đổi trong cách xác định LDR, cùng lộ trình áp dụng các tiêu chuẩn quản trị thanh khoản theo Basel III"
+        },
+        {
+          "referenceId": "EVT-20261129-006",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://thoibaonganhang.vn/tuan-giao-dich-giau-cam-xuc-ban-thao-dien-rong-vn-index-danh-roi-gan-35-diem-191394.html",
+          "canonicalUrl": "https://thoibaonganhang.vn/tuan-giao-dich-giau-cam-xuc-ban-thao-dien-rong-vn-index-danh-roi-gan-35-diem-191394.html",
+          "publisher": "Thời báo Ngân hàng",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_006_fe8272f46d.html",
+          "evidenceSha256": "fe8272f46d03de1bf9354b78d3962a13dd2b3c7e7127321185291261bfcdf2b1",
+          "supportingQuote": "Nhóm cổ phiếu trụ cột tạo sức ép lớn lên chỉ số chung, trong khi dòng tiền khối ngoại và tự doanh trở thành điểm tựa tâm lý hiếm hoi trong tuần qua Tuần giao dịch từ ngày 23 - 27/1"
+        },
+        {
+          "referenceId": "EVT-20261129-107",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/openai-kien-nguoc-apple-danh-cap-bi-mat-thuong-mai-188261128142737831.chn",
+          "canonicalUrl": "https://cafef.vn/openai-kien-nguoc-apple-danh-cap-bi-mat-thuong-mai-188261128142737831.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_110_7a808cbb5a.html",
+          "evidenceSha256": "7a808cbb5af71c23f3a34f1e13b9575f8411c76cc43b1665c29cd578fe57619e",
+          "supportingQuote": "Ngày 27/11, OpenAI đệ đơn phản tố lên tòa án liên bang tại California, Mỹ, cáo buộc Apple đánh cắp bí mật thương mại và gây sức ép lên các nhà cung cấp phần cứng nhằm ngăn họ hợp t"
+        },
+        {
+          "referenceId": "EVT-20261129-120",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://nguoiquansat.vn/tra-luong-17-trieu-chua-du-mot-doanh-nghiep-mua-830-xe-vinfast-tang-nguoi-lao-dong-330649.html",
+          "canonicalUrl": "https://nguoiquansat.vn/tra-luong-17-trieu-chua-du-mot-doanh-nghiep-mua-830-xe-vinfast-tang-nguoi-lao-dong-330649.html",
+          "publisher": "Tạp chí Người Quan Sát",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_123_23aeefb612.html",
+          "evidenceSha256": "23aeefb61240c55bfa24e2d82bf4082577a1437b4e55639a6326ac0b6bce2c15",
+          "supportingQuote": "Năm 2025, Đạm Ninh Bình đạt tổng doanh thu 5.113 tỷ đồng, lợi nhuận 91 tỷ đồng."
+        },
+        {
+          "referenceId": "EVT-20261129-003",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://thoibaotaichinhvietnam.vn/viet-nam-chu-dong-kien-tao-dong-luc-moi-cho-hop-tac-tieu-vung-me-kong-mo-rong-207696.html",
+          "canonicalUrl": "https://thoibaotaichinhvietnam.vn/viet-nam-chu-dong-kien-tao-dong-luc-moi-cho-hop-tac-tieu-vung-me-kong-mo-rong-207696.html",
+          "publisher": "Thời báo Tài chính Việt Nam",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_003_7bc89f5f77.html",
+          "evidenceSha256": "7bc89f5f7745649a59534a99521af8ce8d702c9bd153b87c13e8ec61535fb002",
+          "supportingQuote": "Phóng viên: Thưa Thứ trưởng, Việt Nam đăng cai Hội nghị Bộ trưởng GMS lần thứ 28 trong bối cảnh Chương trình hợp tác GMS đã trải qua hơn ba thập kỷ hình thành và phát triển."
+        },
+        {
+          "referenceId": "EVT-20261129-074",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://thoibaonganhang.vn/ke-chuyen-di-san-tai-chung-ket-huong-dan-vien-tai-nang-2026-cua-hoc-vien-ngan-hang-191383.html",
+          "canonicalUrl": "https://thoibaonganhang.vn/ke-chuyen-di-san-tai-chung-ket-huong-dan-vien-tai-nang-2026-cua-hoc-vien-ngan-hang-191383.html",
+          "publisher": "Thời báo Ngân hàng",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_077_2361ec43e8.html",
+          "evidenceSha256": "2361ec43e8b908b09acabff09c0a7089102eaeddbc3f588b270615d684903d0b",
+          "supportingQuote": "Sinh viên Lương Thị Thanh Huyền giới thiệu chủ đề “Hồn then - Âm vang đàn tính” tại vòng chung kết Cuộc thi do Khoa Quản trị kinh doanh, Học viện Ngân hàng tổ chức, với sự đồng hàn"
+        },
+        {
+          "referenceId": "EVT-20261129-188",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/xe-tang-viet-nam-gan-19-tan-co-kha-nang-boi-tren-bien-ung-pho-may-bay-uav-trang-bi-phao-762-mm-dong-co-470-ma-luc-do-nha-may-quoc-phong-doanh-thu-hon-800-ty-phat-trien-188261128181303939.chn",
+          "canonicalUrl": "https://cafef.vn/xe-tang-viet-nam-gan-19-tan-co-kha-nang-boi-tren-bien-ung-pho-may-bay-uav-trang-bi-phao-762-mm-dong-co-470-ma-luc-do-nha-may-quoc-phong-doanh-thu-hon-800-ty-phat-trien-188261128181303939.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_192_bb7aa8e9b3.html",
+          "evidenceSha256": "bb7aa8e9b36d7a687d81768d342309628a892a80c94ac238dd956b7334d329c3",
+          "supportingQuote": "Tại Triển lãm Quốc phòng quốc tế Việt Nam 2026, diễn ra từ ngày 10 đến 13/12 tại sân bay Gia Lâm (Hà Nội), Nhà máy Z125 thuộc Tổng cục Công nghiệp quốc phòng dự kiến trưng bày 10 s"
+        },
+        {
+          "referenceId": "EVT-20261129-054",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/thuc-day-lien-thong-thanh-toan-tai-viet-nam-ket-noi-dong-tien-trong-nuoc-va-quoc-te-188261128204926138.chn",
+          "canonicalUrl": "https://cafef.vn/thuc-day-lien-thong-thanh-toan-tai-viet-nam-ket-noi-dong-tien-trong-nuoc-va-quoc-te-188261128204926138.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_057_30a0fea34f.html",
+          "evidenceSha256": "30a0fea34fcb32b05801452d436abd8097a06e1f0614b613eb87c3fcf1e7ca7f",
+          "supportingQuote": "Mới đâ, Visa, công ty công nghệ thanh toán điện tử hàng đầu thế giới, đã tổ chức Diễn đàn Cấp cao Visa Direct 2026 – Chuyên đề “Dòng chảy Thanh toán: Kết nối Chuyển tiền”, thảo luậ"
+        },
+        {
+          "referenceId": "EVT-20261129-079",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafebiz.vn/van-de-lon-voi-thanh-pho-co-quy-mo-san-xuat-cong-nghiep-33-trieu-ty-dong-chiem-20-xuat-khau-ca-nuoc-176261129062903448.chn",
+          "canonicalUrl": "https://cafebiz.vn/van-de-lon-voi-thanh-pho-co-quy-mo-san-xuat-cong-nghiep-33-trieu-ty-dong-chiem-20-xuat-khau-ca-nuoc-176261129062903448.chn",
+          "publisher": "CafeBiz / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_082_4345fd2239.html",
+          "evidenceSha256": "4345fd2239edef83205e6ff6cc3e6a47cf567f2eadb8ff2e54b77c6a139d7866",
+          "supportingQuote": "Tham gia đoàn có lãnh đạo các đơn vị thuộc Bộ, Tập đoàn Điện lực Việt Nam (EVN) và Công ty Vận hành hệ thống điện và thị trường điện quốc gia (NSMO)."
+        },
+        {
+          "referenceId": "EVT-20261129-021",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://thoibaotaichinhvietnam.vn/gia-vang-hom-nay-ngay-29-11-vang-mieng-vang-nhan-tang-tai-mot-so-thuong-hieu-207695.html",
+          "canonicalUrl": "https://thoibaotaichinhvietnam.vn/gia-vang-hom-nay-ngay-29-11-vang-mieng-vang-nhan-tang-tai-mot-so-thuong-hieu-207695.html",
+          "publisher": "Thời báo Tài chính Việt Nam",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_022_df35c28bb3.html",
+          "evidenceSha256": "df35c28bb33ac4fbd5f1268215c88c6023f2a0407b4cbe3943721002b0ee1ce3",
+          "supportingQuote": "Giá vàng thế giới được niêm yết ở mức 3.655 USD/ounce, không thay đổi so với sáng hôm trước."
+        },
+        {
+          "referenceId": "EVT-20261129-127",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/doanh-nghiep-fdi-va-doanh-nghiep-trong-nuoc-can-hinh-thanh-co-che-ket-noi-thuc-chat-188261129072533234.chn",
+          "canonicalUrl": "https://cafef.vn/doanh-nghiep-fdi-va-doanh-nghiep-trong-nuoc-can-hinh-thanh-co-che-ket-noi-thuc-chat-188261129072533234.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_130_5a75b52d3a.html",
+          "evidenceSha256": "5a75b52d3a52a2a76656c52f32d750fbd2518e9a1d5d18bd514b776e83c2607d",
+          "supportingQuote": "Điểm nghẽn từ thị trường và khoảng cách kết nối Dư địa kết nối giữa doanh nghiệp FDI với doanh nghiệp nhỏ và vừa tại Hà Nội còn rất lớn."
+        },
+        {
+          "referenceId": "EVT-20261129-011",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/ngay-thang-sau-lien-danh-deo-ca-du-kien-mo-cua-trai-phia-dong-ham-xuyen-nui-thuoc-du-an-24000-ty-dong-quyet-dao-thong-trong-thang-5-2027-188261129083755849.chn",
+          "canonicalUrl": "https://cafef.vn/ngay-thang-sau-lien-danh-deo-ca-du-kien-mo-cua-trai-phia-dong-ham-xuyen-nui-thuoc-du-an-24000-ty-dong-quyet-dao-thong-trong-thang-5-2027-188261129083755849.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_011_e47db94624.html",
+          "evidenceSha256": "e47db9462423dec3f2b1eebc2bdae756cb0976ee33bc2abf748db4891083bfad",
+          "supportingQuote": "Chiều 27/11, Chủ tịch HĐQT Tập đoàn Đèo Cả Hồ Minh Hoàng dẫn đầu đoàn công tác kiểm tra gói thầu XL01 thuộc dự án cao tốc Vinh – Thanh Thủy (Nghệ An)."
+        },
+        {
+          "referenceId": "EVT-20261129-076",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://vietnamnet.vn/lai-suat-cho-vay-ngan-hang-ngoai-noi-thap-hon-huy-dong-noi-vuot-12-nam-2579544.html",
+          "canonicalUrl": "https://vietnamnet.vn/lai-suat-cho-vay-ngan-hang-ngoai-noi-thap-hon-huy-dong-noi-vuot-12-nam-2579544.html",
+          "publisher": "Báo VietNamNet",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_079_0719b14a13.html",
+          "evidenceSha256": "0719b14a13e125e4db57f2e2b575f66f27c2f41bffd1235bb6cb3317d7cd7587",
+          "supportingQuote": "Ngân hàng này áp lãi suất cho vay thấp hơn cả lãi suất huy động Tuân Nguyễn Xem các bài viết của tác giả Sao chép liên kết 29/11/2026 07:05 (GMT+07:00)"
+        },
+        {
+          "referenceId": "EVT-20261129-205",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://thoibaonganhang.vn/vifc-da-nang-trao-chung-nhan-cho-11-thanh-vien-moi-voi-tong-von-dieu-le-dang-ky-gan-35-trieu-do-la-my-191374.html",
+          "canonicalUrl": "https://thoibaonganhang.vn/vifc-da-nang-trao-chung-nhan-cho-11-thanh-vien-moi-voi-tong-von-dieu-le-dang-ky-gan-35-trieu-do-la-my-191374.html",
+          "publisher": "Thời báo Ngân hàng",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_209_d0ad7e0dc9.html",
+          "evidenceSha256": "d0ad7e0dc901f0e3828d6039e4e8c7cf4e537386e145662cf822e5fcbb110e6d",
+          "supportingQuote": "Tham dự buổi lễ có đồng chí Phạm Đức Ấn, Ủy viên Ban Chấp hành Trung ương Đảng, Thống đốc ngân hàng Nhà nước Việt Nam, Phó Chủ tịch Hội đồng điều hành Trung tâm tài chính quốc tế t"
+        },
+        {
+          "referenceId": "MP-07",
+          "referenceType": "MARKET_PULSE_INDICATOR",
+          "indicatorName": "Khách quốc tế đến Việt Nam",
+          "currentValue": "19.54",
+          "unit": "Triệu lượt",
+          "observationPeriod": "2026-11-29",
+          "sourceUrl": "https://baodautu.vn/du-lich-viet-voi-bai-toan-thu-hut-khach-quoc-te-trong-chang-nuoc-rut-d744639.html",
+          "evidencePath": "",
+          "evidenceSha256": ""
+        }
+      ]
+    },
+    {
+      "decisionId": "DECISION-02",
+      "decisionTitle": "Theo dõi Tác động Thanh khoản từ Kênh Ngoại hối & Lãi suất Huy động",
+      "title": "Theo dõi Tác động Thanh khoản từ Kênh Ngoại hối & Lãi suất Huy động",
+      "headline": "Theo dõi Tác động Thanh khoản từ Kênh Ngoại hối & Lãi suất Huy động",
+      "decisionCategory": "MONITORING_REQUIRED",
+      "executiveSummary": "Ngân hàng, Tín dụng & Lãi suất: Nền tảng định giá thương hiệu và chất lượng vốn vững chắc từ 'Ngân hàng này áp lãi suất cho vay thấp hơn cả lãi suất huy động' tạo trợ lực quan trọng giúp các tổ chức tín dụng tối ưu hóa chi phí vốn (COF), củng cố tỷ lệ CASA và giữ ổn định biên lãi ròng NIM.",
+      "whatChanged": "Ngân hàng, Tín dụng & Lãi suất: Nền tảng định giá thương hiệu và chất lượng vốn vững chắc từ 'Ngân hàng này áp lãi suất cho vay thấp hơn cả lãi suất huy động' tạo trợ lực quan trọng giúp các tổ chức tín dụng tối ưu hóa chi phí vốn (COF), củng cố tỷ lệ CASA và giữ ổn định biên lãi ròng NIM.",
+      "whyItMatters": "Chi phí vốn ngân hàng ảnh hưởng trực tiếp đến biên lợi nhuận tài trợ vốn của doanh nghiệp và người tiêu dùng.",
+      "supportingThesisIds": [
+        "THESIS-01"
+      ],
+      "supportingThesisId": "THESIS-01",
+      "supportingChainIds": [
+        "CHAIN-01"
+      ],
+      "supportingMacroChainId": "CHAIN-01",
+      "supportingRadarIds": [
+        "RADAR-03"
+      ],
+      "supportingRadarSignalId": "RADAR-03",
+      "relatedRadarIds": [
+        "RADAR-03"
+      ],
+      "supportingEventIds": [
+        "EVT-20261129-076",
+        "EVT-20261129-118",
+        "EVT-20261129-008",
+        "EVT-20261129-002",
+        "EVT-20261129-062",
+        "EVT-20261129-030",
+        "EVT-20261129-087",
+        "EVT-20261129-178",
+        "EVT-20261129-074",
+        "EVT-20261129-054",
+        "EVT-20261129-024",
+        "EVT-20261129-019",
+        "EVT-20261129-055",
+        "EVT-20261129-042",
+        "EVT-20261129-009",
+        "EVT-20261129-006",
+        "EVT-20261129-067",
+        "EVT-20261129-127",
+        "EVT-20261129-083",
+        "EVT-20261129-120",
+        "EVT-20261129-005",
+        "EVT-20261129-011",
+        "EVT-20261129-095",
+        "EVT-20261129-111",
+        "EVT-20261129-205",
+        "EVT-20261129-133",
+        "EVT-20261129-021",
+        "EVT-20261129-241",
+        "EVT-20261129-079",
+        "EVT-20261129-188",
+        "EVT-20261129-117",
+        "EVT-20261129-107",
+        "EVT-20261129-160",
+        "EVT-20261129-003",
+        "EVT-20261129-022",
+        "EVT-20261129-063",
+        "EVT-20261129-169",
+        "EVT-20261129-018",
+        "EVT-20261129-098"
+      ],
+      "supportingMarketPulseIds": [
+        "MP-03"
+      ],
+      "supportingFacts": [
+        "6,3%/năm",
+        "1 tỷ đồng",
+        "85%"
+      ],
+      "supportingFactIds": [
+        "6,3%/năm",
+        "1 tỷ đồng",
+        "85%"
+      ],
+      "opportunity": "Thúc đẩy giải pháp trả góp 0% để giảm áp lực chi trả một lần cho người tiêu dùng.",
+      "opportunities": [
+        "Thúc đẩy giải pháp trả góp 0% để giảm áp lực chi trả một lần cho người tiêu dùng."
+      ],
+      "risk": "Biến động lãi suất liên ngân hàng và thanh khoản hệ thống.",
+      "risks": [
+        "Biến động lãi suất liên ngân hàng và thanh khoản hệ thống."
+      ],
+      "recommendedAction": "MONITOR",
+      "monitoringTriggers": [
+        "Biểu lãi suất huy động tại các NHTM và số liệu can thiệp thị trường của NHNN."
+      ],
+      "timeHorizon": "IMMEDIATE_1_2_WEEKS",
+      "confidence": "HIGH",
+      "confidenceLevel": "HIGH",
+      "limitations": [
+        "Cần đối chiếu số liệu triển khai thực tế và năng lực tích hợp hệ thống của các bên trước khi mở rộng quy mô."
+      ],
+      "evidenceReferences": [
+        {
+          "referenceId": "EVT-20261129-076",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://vietnamnet.vn/lai-suat-cho-vay-ngan-hang-ngoai-noi-thap-hon-huy-dong-noi-vuot-12-nam-2579544.html",
+          "canonicalUrl": "https://vietnamnet.vn/lai-suat-cho-vay-ngan-hang-ngoai-noi-thap-hon-huy-dong-noi-vuot-12-nam-2579544.html",
+          "publisher": "Báo VietNamNet",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_079_0719b14a13.html",
+          "evidenceSha256": "0719b14a13e125e4db57f2e2b575f66f27c2f41bffd1235bb6cb3317d7cd7587",
+          "supportingQuote": "Ngân hàng này áp lãi suất cho vay thấp hơn cả lãi suất huy động Tuân Nguyễn Xem các bài viết của tác giả Sao chép liên kết 29/11/2026 07:05 (GMT+07:00)"
+        },
+        {
+          "referenceId": "EVT-20261129-118",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/ngay-29-11-gui-duoi-100-trieu-dong-ky-han-9-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261128230855111.chn",
+          "canonicalUrl": "https://cafef.vn/ngay-29-11-gui-duoi-100-trieu-dong-ky-han-9-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261128230855111.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_121_0b69060982.html",
+          "evidenceSha256": "0b69060982db3a401922994abac04952945e5c34b9244c86b92f66b11155962f",
+          "supportingQuote": "Gửi tại quầy: VPBank có lãi suất cao nhất Theo biểu lãi suất đang áp dụng, VPBank niêm yết lãi suất tiền gửi tại quầy kỳ hạn 9 tháng ở mức 6,3%/năm đối với khoản tiền gửi dưới 1 tỷ"
+        },
+        {
+          "referenceId": "EVT-20261129-008",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://thitruongtaichinhtiente.vn/tu-ngay-1-12-2026-ngan-hang-co-them-du-dia-tin-dung-nang-chuan-quan-tri-thanh-khoan-87380.html",
+          "canonicalUrl": "https://thitruongtaichinhtiente.vn/tu-ngay-1-12-2026-ngan-hang-co-them-du-dia-tin-dung-nang-chuan-quan-tri-thanh-khoan-87380.html",
+          "publisher": "Tạp chí Thị trường Tài chính Tiền tệ",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_008_e348f2f6b8.html",
+          "evidenceSha256": "e348f2f6b8d4930e69fe331a63f4db96c19210fc21ea274a2423ab5934cc3cbb",
+          "supportingQuote": "Ngày 1/12/2026, Thông tư 50/2026/TT-NHNN sẽ chính thức có hiệu lực. Những thay đổi trong cách xác định LDR, cùng lộ trình áp dụng các tiêu chuẩn quản trị thanh khoản theo Basel III"
+        },
+        {
+          "referenceId": "EVT-20261129-002",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/agribank-vua-giam-manh-lai-suat-tiet-kiem-co-ky-han-giam-toi-31-diem-188261129095940422.chn",
+          "canonicalUrl": "https://cafef.vn/agribank-vua-giam-manh-lai-suat-tiet-kiem-co-ky-han-giam-toi-31-diem-188261129095940422.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_002_63db79c98c.html",
+          "evidenceSha256": "63db79c98c51598c04fa2600465ad4f67fb6dbc9860b8ae056a15d1779982f24",
+          "supportingQuote": "Theo biểu lãi suất huy động được cập nhật, Ngân hàng Nông nghiệp và Phát triển Nông thôn Việt Nam (Agribank) đã giảm mạnh lãi suất tiền gửi trực tuyến dành cho khách hàng cá nhân."
+        },
+        {
+          "referenceId": "EVT-20261129-062",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/vua-phat-hanh-160-ty-dong-trai-phieu-lai-suat-12-nam-vesco-doi-mat-ap-luc-tai-chinh-ra-sao-188261129003626144.chn",
+          "canonicalUrl": "https://cafef.vn/vua-phat-hanh-160-ty-dong-trai-phieu-lai-suat-12-nam-vesco-doi-mat-ap-luc-tai-chinh-ra-sao-188261129003626144.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_065_48d4d6114d.html",
+          "evidenceSha256": "48d4d6114d54c36152e334be115fa4b20c3ec46b6ed0166b11c45e1f022094de",
+          "supportingQuote": "CTCP Dịch vụ Điện tử Việt (VESCO) vừa công bố hoàn tất phát hành lô trái phiếu mã VSBL12601 với tổng giá trị 160 tỷ đồng."
+        },
+        {
+          "referenceId": "EVT-20261129-030",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/vietcombank-vietinbank-bidv-agribank-dong-loat-canh-bao-iphone-chua-lam-dieu-nay-co-the-bi-lay-sach-tien-trong-tai-khoan-188261129092154079.chn",
+          "canonicalUrl": "https://cafef.vn/vietcombank-vietinbank-bidv-agribank-dong-loat-canh-bao-iphone-chua-lam-dieu-nay-co-the-bi-lay-sach-tien-trong-tai-khoan-188261129092154079.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_031_448d01f311.html",
+          "evidenceSha256": "448d01f3116cf48a2b011af9d992f74d2d144353c5a2353abdb4555dec970146",
+          "supportingQuote": "Ngày 24/10/2026, VietinBank gửi thông báo khuyến nghị khách hàng dùng iPhone cập nhật iOS."
+        },
+        {
+          "referenceId": "EVT-20261129-087",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/ngan-hang-tang-von-don-dau-basel-iii-188261129074523234.chn",
+          "canonicalUrl": "https://cafef.vn/ngan-hang-tang-von-don-dau-basel-iii-188261129074523234.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_090_2bb80b083f.html",
+          "evidenceSha256": "2bb80b083ff1a554b4377f20ed6f498d015991bbb57a4c859511c1c2d7447d9a",
+          "supportingQuote": "“Cuộc đua” nâng vốn điều lệ vượt ngưỡng trăm nghìn tỷ Cuộc đua tăng vốn đang diễn ra sôi động ở nhiều phân khúc ngân hàng, với những đợt triển khai có quy mô hàng chục nghìn tỷ đồn"
+        },
+        {
+          "referenceId": "EVT-20261129-178",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://thoibaonganhang.vn/fed-se-tang-lai-suat-nhieu-nhu-thi-truong-ky-vong-191375.html",
+          "canonicalUrl": "https://thoibaonganhang.vn/fed-se-tang-lai-suat-nhieu-nhu-thi-truong-ky-vong-191375.html",
+          "publisher": "Thời báo Ngân hàng",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_182_38eaba065d.html",
+          "evidenceSha256": "38eaba065d5599527a62de3af691cb723146457e0e3ad5f654ad1e19e709c5dd",
+          "supportingQuote": "Thị trường kỳ vọng nhiều đợt tăng lãi suất Theo công cụ FedWatch của CME Group tính đến ngày 27/11, các nhà giao dịch hợp đồng tương lai lãi suất Fed đang định giá xác suất tăng lã"
+        },
+        {
+          "referenceId": "EVT-20261129-074",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://thoibaonganhang.vn/ke-chuyen-di-san-tai-chung-ket-huong-dan-vien-tai-nang-2026-cua-hoc-vien-ngan-hang-191383.html",
+          "canonicalUrl": "https://thoibaonganhang.vn/ke-chuyen-di-san-tai-chung-ket-huong-dan-vien-tai-nang-2026-cua-hoc-vien-ngan-hang-191383.html",
+          "publisher": "Thời báo Ngân hàng",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_077_2361ec43e8.html",
+          "evidenceSha256": "2361ec43e8b908b09acabff09c0a7089102eaeddbc3f588b270615d684903d0b",
+          "supportingQuote": "Sinh viên Lương Thị Thanh Huyền giới thiệu chủ đề “Hồn then - Âm vang đàn tính” tại vòng chung kết Cuộc thi do Khoa Quản trị kinh doanh, Học viện Ngân hàng tổ chức, với sự đồng hàn"
+        },
+        {
+          "referenceId": "EVT-20261129-054",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/thuc-day-lien-thong-thanh-toan-tai-viet-nam-ket-noi-dong-tien-trong-nuoc-va-quoc-te-188261128204926138.chn",
+          "canonicalUrl": "https://cafef.vn/thuc-day-lien-thong-thanh-toan-tai-viet-nam-ket-noi-dong-tien-trong-nuoc-va-quoc-te-188261128204926138.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_057_30a0fea34f.html",
+          "evidenceSha256": "30a0fea34fcb32b05801452d436abd8097a06e1f0614b613eb87c3fcf1e7ca7f",
+          "supportingQuote": "Mới đâ, Visa, công ty công nghệ thanh toán điện tử hàng đầu thế giới, đã tổ chức Diễn đàn Cấp cao Visa Direct 2026 – Chuyên đề “Dòng chảy Thanh toán: Kết nối Chuyển tiền”, thảo luậ"
+        },
+        {
+          "referenceId": "EVT-20261129-024",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://nguoiquansat.vn/tong-giam-doc-shb-ngo-thu-ha-duoc-un-women-vinh-danh-tai-weps-awards-2026-330595.html",
+          "canonicalUrl": "https://nguoiquansat.vn/tong-giam-doc-shb-ngo-thu-ha-duoc-un-women-vinh-danh-tai-weps-awards-2026-330595.html",
+          "publisher": "Tạp chí Người Quan Sát",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_025_6230faf0f5.html",
+          "evidenceSha256": "6230faf0f5dd1affb06622233bd5084683674ef8b0d4e12912c00da2a951b2d6",
+          "supportingQuote": "WEPs Awards Việt Nam 2026 do UN Women phối hợp với Bộ Ngoại giao và Thương mại Australia (DFAT) tổ chức thông qua Quan hệ Đối tác Mekong - Australia."
+        },
+        {
+          "referenceId": "EVT-20261129-019",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://baodautu.vn/mo-rong-kenh-dan-von-cho-muc-tieu-tang-truong-hai-con-so-d750140.html",
+          "canonicalUrl": "https://baodautu.vn/mo-rong-kenh-dan-von-cho-muc-tieu-tang-truong-hai-con-so-d750140.html",
+          "publisher": "Báo Đầu tư",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_020_a0ac2947d8.html",
+          "evidenceSha256": "a0ac2947d809527c3373b3ddf74180255096009a47f7a985deb8a7e931e1da44",
+          "supportingQuote": "Tại Diễn đàn Đầu tư tạo tác động - Vietnam Impact Investing Forum 2026 tổ chức ngày 25/11, TS."
+        },
+        {
+          "referenceId": "EVT-20261129-055",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/gia-vang-tuan-toi-lieu-da-phuc-hoi-co-duoc-duy-tri-188261129074705366.chn",
+          "canonicalUrl": "https://cafef.vn/gia-vang-tuan-toi-lieu-da-phuc-hoi-co-duoc-duy-tri-188261129074705366.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_058_45260c319d.html",
+          "evidenceSha256": "45260c319df478d6dd8720e476396af8eff265c0a7027b305b3e44af470a07a7",
+          "supportingQuote": "Giá vàng trải qua một đợt bán tháo mạnh trước khi phục hồi đáng kể trong tuần giao dịch rút ngắn do kỳ nghỉ Lễ Tạ ơn tại Mỹ."
+        },
+        {
+          "referenceId": "EVT-20261129-042",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/gia-vang-hom-nay-29-11-tru-vung-tren-nguong-3600-usd-ounce-188261129085011612.chn",
+          "canonicalUrl": "https://cafef.vn/gia-vang-hom-nay-29-11-tru-vung-tren-nguong-3600-usd-ounce-188261129085011612.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_045_09a8336f8d.html",
+          "evidenceSha256": "09a8336f8dfd5fc3034352c6510a704c6b9a5c8b6f4436ddd9ba3df535d9a136",
+          "supportingQuote": "Giá vàng thế giới hồi phục mạnh vào phiên cuối tuần nhờ được hỗ trợ bởi hoạt động mua vào khi giá giảm, nhu cầu vàng vật chất tại Trung Quốc cải thiện và đồng USD suy yếu trong một"
+        },
+        {
+          "referenceId": "EVT-20261129-009",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/pho-tong-giam-doc-nam-viet-dang-ky-mua-1-trieu-co-phieu-anv-188261129094313399.chn",
+          "canonicalUrl": "https://cafef.vn/pho-tong-giam-doc-nam-viet-dang-ky-mua-1-trieu-co-phieu-anv-188261129094313399.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_009_96b3bbaf1d.html",
+          "evidenceSha256": "96b3bbaf1dcad3f748e494ad616e3a11f26358ac44296cd1ea279bbd964e58c6",
+          "supportingQuote": "Công ty Cổ phần Nam Việt (MCK: ANV, sàn HoSE) vừa công bố văn bản thông báo về giao dịch cổ phiếu của người nội bộ và người có liên quan của người nội bộ."
+        },
+        {
+          "referenceId": "EVT-20261129-006",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://thoibaonganhang.vn/tuan-giao-dich-giau-cam-xuc-ban-thao-dien-rong-vn-index-danh-roi-gan-35-diem-191394.html",
+          "canonicalUrl": "https://thoibaonganhang.vn/tuan-giao-dich-giau-cam-xuc-ban-thao-dien-rong-vn-index-danh-roi-gan-35-diem-191394.html",
+          "publisher": "Thời báo Ngân hàng",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_006_fe8272f46d.html",
+          "evidenceSha256": "fe8272f46d03de1bf9354b78d3962a13dd2b3c7e7127321185291261bfcdf2b1",
+          "supportingQuote": "Nhóm cổ phiếu trụ cột tạo sức ép lớn lên chỉ số chung, trong khi dòng tiền khối ngoại và tự doanh trở thành điểm tựa tâm lý hiếm hoi trong tuần qua Tuần giao dịch từ ngày 23 - 27/1"
+        },
+        {
+          "referenceId": "EVT-20261129-067",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://nguoiquansat.vn/chuan-bi-cho-loat-du-an-na-duong-nui-hong-khanh-hoa-mo-viet-bac-mvb-trinh-chia-co-phieu-thuong-34-330675.html",
+          "canonicalUrl": "https://nguoiquansat.vn/chuan-bi-cho-loat-du-an-na-duong-nui-hong-khanh-hoa-mo-viet-bac-mvb-trinh-chia-co-phieu-thuong-34-330675.html",
+          "publisher": "Tạp chí Người Quan Sát",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_070_412ac06e0c.html",
+          "evidenceSha256": "412ac06e0ccbd7266966b887403ea8bf8800c6f60426d853088330a7816474a0",
+          "supportingQuote": "Mỏ Việt Bắc (MVB) còn hơn 600 tỷ đồng 'của để dành' là các quỹ và lợi nhuận sau thuế chưa phân phối."
+        },
+        {
+          "referenceId": "EVT-20261129-127",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/doanh-nghiep-fdi-va-doanh-nghiep-trong-nuoc-can-hinh-thanh-co-che-ket-noi-thuc-chat-188261129072533234.chn",
+          "canonicalUrl": "https://cafef.vn/doanh-nghiep-fdi-va-doanh-nghiep-trong-nuoc-can-hinh-thanh-co-che-ket-noi-thuc-chat-188261129072533234.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_130_5a75b52d3a.html",
+          "evidenceSha256": "5a75b52d3a52a2a76656c52f32d750fbd2518e9a1d5d18bd514b776e83c2607d",
+          "supportingQuote": "Điểm nghẽn từ thị trường và khoảng cách kết nối Dư địa kết nối giữa doanh nghiệp FDI với doanh nghiệp nhỏ và vừa tại Hà Nội còn rất lớn."
+        },
+        {
+          "referenceId": "EVT-20261129-083",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/nghich-canh-xang-dau-mien-tay-tiet-lo-chieu-bai-thoat-chet-188261129075400273.chn",
+          "canonicalUrl": "https://cafef.vn/nghich-canh-xang-dau-mien-tay-tiet-lo-chieu-bai-thoat-chet-188261129075400273.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_086_a6c0538640.html",
+          "evidenceSha256": "a6c053864004802fbf8c2f5d5bdc12c0a76e255a1f2e1683075c5840333a9227",
+          "supportingQuote": "Thống kê của ngành công thương cho thấy, tại Vĩnh Long, trong 10 tháng của năm 2026, có 28 cửa hàng xăng dầu dừng hoạt động."
+        },
+        {
+          "referenceId": "EVT-20261129-120",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://nguoiquansat.vn/tra-luong-17-trieu-chua-du-mot-doanh-nghiep-mua-830-xe-vinfast-tang-nguoi-lao-dong-330649.html",
+          "canonicalUrl": "https://nguoiquansat.vn/tra-luong-17-trieu-chua-du-mot-doanh-nghiep-mua-830-xe-vinfast-tang-nguoi-lao-dong-330649.html",
+          "publisher": "Tạp chí Người Quan Sát",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_123_23aeefb612.html",
+          "evidenceSha256": "23aeefb61240c55bfa24e2d82bf4082577a1437b4e55639a6326ac0b6bce2c15",
+          "supportingQuote": "Năm 2025, Đạm Ninh Bình đạt tổng doanh thu 5.113 tỷ đồng, lợi nhuận 91 tỷ đồng."
+        },
+        {
+          "referenceId": "EVT-20261129-005",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://nguoiquansat.vn/ha-noi-tim-don-bay-moi-cho-tham-vong-grdp-200-ti-usd-vao-nam-2035-330662.html",
+          "canonicalUrl": "https://nguoiquansat.vn/ha-noi-tim-don-bay-moi-cho-tham-vong-grdp-200-ti-usd-vao-nam-2035-330662.html",
+          "publisher": "Tạp chí Người Quan Sát",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_005_c089c5a6fd.html",
+          "evidenceSha256": "c089c5a6fd7e571278879fc594ce354eb7a72d0363b85d1ef1c88e10af118280",
+          "supportingQuote": "Hà Nội kỳ vọng thị trường mua bán, sáp nhập doanh nghiệp (M&A) trở thành kênh hút vốn, công nghệ và nhà đầu tư chiến lược, góp phần hiện thực hóa mục tiêu GRDP 200 tỉ USD vào năm 2"
+        },
+        {
+          "referenceId": "EVT-20261129-011",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/ngay-thang-sau-lien-danh-deo-ca-du-kien-mo-cua-trai-phia-dong-ham-xuyen-nui-thuoc-du-an-24000-ty-dong-quyet-dao-thong-trong-thang-5-2027-188261129083755849.chn",
+          "canonicalUrl": "https://cafef.vn/ngay-thang-sau-lien-danh-deo-ca-du-kien-mo-cua-trai-phia-dong-ham-xuyen-nui-thuoc-du-an-24000-ty-dong-quyet-dao-thong-trong-thang-5-2027-188261129083755849.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_011_e47db94624.html",
+          "evidenceSha256": "e47db9462423dec3f2b1eebc2bdae756cb0976ee33bc2abf748db4891083bfad",
+          "supportingQuote": "Chiều 27/11, Chủ tịch HĐQT Tập đoàn Đèo Cả Hồ Minh Hoàng dẫn đầu đoàn công tác kiểm tra gói thầu XL01 thuộc dự án cao tốc Vinh – Thanh Thủy (Nghệ An)."
+        },
+        {
+          "referenceId": "EVT-20261129-095",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/than-trong-phuong-an-doi-ga-ha-noi-va-giap-bat-ve-phu-xuyen-188261129073534687.chn",
+          "canonicalUrl": "https://cafef.vn/than-trong-phuong-an-doi-ga-ha-noi-va-giap-bat-ve-phu-xuyen-188261129073534687.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_098_ead42be5bf.html",
+          "evidenceSha256": "ead42be5bfba5ef34aacabbb3fc1580561b866be477199954cb2dff591c40621",
+          "supportingQuote": "Phương án chuyển hoạt động đón, trả khách tại ga Hà Nội và vận tải hàng hóa tại ga Giáp Bát về ga Phú Xuyên đang được đề xuất."
+        },
+        {
+          "referenceId": "EVT-20261129-111",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafebiz.vn/bat-ngo-muc-thuong-tet-o-can-tho-176261129061011799.chn",
+          "canonicalUrl": "https://cafebiz.vn/bat-ngo-muc-thuong-tet-o-can-tho-176261129061011799.chn",
+          "publisher": "CafeBiz / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_114_7881d75156.html",
+          "evidenceSha256": "7881d751568292ef4cfff4fdf228c6707c3e2e5f5b005292f930791ac221894a",
+          "supportingQuote": "Cần Thơ vừa có báo cáo tổng hợp về tình hình tiền lương, tiền thưởng và quan hệ lao động tại các doanh nghiệp trên địa bàn, trong đó thông tin về kế hoạch thưởng Tết Dương lịch và"
+        },
+        {
+          "referenceId": "EVT-20261129-205",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://thoibaonganhang.vn/vifc-da-nang-trao-chung-nhan-cho-11-thanh-vien-moi-voi-tong-von-dieu-le-dang-ky-gan-35-trieu-do-la-my-191374.html",
+          "canonicalUrl": "https://thoibaonganhang.vn/vifc-da-nang-trao-chung-nhan-cho-11-thanh-vien-moi-voi-tong-von-dieu-le-dang-ky-gan-35-trieu-do-la-my-191374.html",
+          "publisher": "Thời báo Ngân hàng",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_209_d0ad7e0dc9.html",
+          "evidenceSha256": "d0ad7e0dc901f0e3828d6039e4e8c7cf4e537386e145662cf822e5fcbb110e6d",
+          "supportingQuote": "Tham dự buổi lễ có đồng chí Phạm Đức Ấn, Ủy viên Ban Chấp hành Trung ương Đảng, Thống đốc ngân hàng Nhà nước Việt Nam, Phó Chủ tịch Hội đồng điều hành Trung tâm tài chính quốc tế t"
+        },
+        {
+          "referenceId": "EVT-20261129-133",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://nguoiquansat.vn/ngay-mai-29-11-nha-may-o-to-trung-quoc-dau-tien-tai-viet-nam-chinh-thuc-khanh-thanh-330642.html",
+          "canonicalUrl": "https://nguoiquansat.vn/ngay-mai-29-11-nha-may-o-to-trung-quoc-dau-tien-tai-viet-nam-chinh-thuc-khanh-thanh-330642.html",
+          "publisher": "Tạp chí Người Quan Sát",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_136_d13564f70c.html",
+          "evidenceSha256": "d13564f70cfc1be869b7c91a6f08490caa39e61bc744ecedfb32e52281d80f3d",
+          "supportingQuote": "Ngày 29/11, liên doanh Chery và Geleximco sẽ khánh thành nhà máy ô tô Omoda & Jaecoo vốn đầu tư 319 triệu USD tại Khu công nghiệp Hưng Phú - Tiền Hải, công suất 120.000 xe/năm."
+        },
+        {
+          "referenceId": "EVT-20261129-021",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://thoibaotaichinhvietnam.vn/gia-vang-hom-nay-ngay-29-11-vang-mieng-vang-nhan-tang-tai-mot-so-thuong-hieu-207695.html",
+          "canonicalUrl": "https://thoibaotaichinhvietnam.vn/gia-vang-hom-nay-ngay-29-11-vang-mieng-vang-nhan-tang-tai-mot-so-thuong-hieu-207695.html",
+          "publisher": "Thời báo Tài chính Việt Nam",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_022_df35c28bb3.html",
+          "evidenceSha256": "df35c28bb33ac4fbd5f1268215c88c6023f2a0407b4cbe3943721002b0ee1ce3",
+          "supportingQuote": "Giá vàng thế giới được niêm yết ở mức 3.655 USD/ounce, không thay đổi so với sáng hôm trước."
+        },
+        {
+          "referenceId": "EVT-20261129-241",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/dong-cua-nha-may-trung-quoc-hang-dien-tu-my-tang-gap-doi-quy-mo-o-viet-nam-doanh-thu-tang-hon-100-188261128113919512.chn",
+          "canonicalUrl": "https://cafef.vn/dong-cua-nha-may-trung-quoc-hang-dien-tu-my-tang-gap-doi-quy-mo-o-viet-nam-doanh-thu-tang-hon-100-188261128113919512.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_245_259600daed.html",
+          "evidenceSha256": "259600daedf4ef04aba1590dbe0d02c5eef072057faae0ab564146e0109d2b85",
+          "supportingQuote": "Trong báo cáo thường niên năm tài chính 2026, Key Tronic (Nasdaq: KTCC), doanh nghiệp gia công điện tử của Mỹ, công bố kết quả tái cấu trúc mạng lưới sản xuất toàn cầu với những th"
+        },
+        {
+          "referenceId": "EVT-20261129-079",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafebiz.vn/van-de-lon-voi-thanh-pho-co-quy-mo-san-xuat-cong-nghiep-33-trieu-ty-dong-chiem-20-xuat-khau-ca-nuoc-176261129062903448.chn",
+          "canonicalUrl": "https://cafebiz.vn/van-de-lon-voi-thanh-pho-co-quy-mo-san-xuat-cong-nghiep-33-trieu-ty-dong-chiem-20-xuat-khau-ca-nuoc-176261129062903448.chn",
+          "publisher": "CafeBiz / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_082_4345fd2239.html",
+          "evidenceSha256": "4345fd2239edef83205e6ff6cc3e6a47cf567f2eadb8ff2e54b77c6a139d7866",
+          "supportingQuote": "Tham gia đoàn có lãnh đạo các đơn vị thuộc Bộ, Tập đoàn Điện lực Việt Nam (EVN) và Công ty Vận hành hệ thống điện và thị trường điện quốc gia (NSMO)."
+        },
+        {
+          "referenceId": "EVT-20261129-188",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/xe-tang-viet-nam-gan-19-tan-co-kha-nang-boi-tren-bien-ung-pho-may-bay-uav-trang-bi-phao-762-mm-dong-co-470-ma-luc-do-nha-may-quoc-phong-doanh-thu-hon-800-ty-phat-trien-188261128181303939.chn",
+          "canonicalUrl": "https://cafef.vn/xe-tang-viet-nam-gan-19-tan-co-kha-nang-boi-tren-bien-ung-pho-may-bay-uav-trang-bi-phao-762-mm-dong-co-470-ma-luc-do-nha-may-quoc-phong-doanh-thu-hon-800-ty-phat-trien-188261128181303939.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_192_bb7aa8e9b3.html",
+          "evidenceSha256": "bb7aa8e9b36d7a687d81768d342309628a892a80c94ac238dd956b7334d329c3",
+          "supportingQuote": "Tại Triển lãm Quốc phòng quốc tế Việt Nam 2026, diễn ra từ ngày 10 đến 13/12 tại sân bay Gia Lâm (Hà Nội), Nhà máy Z125 thuộc Tổng cục Công nghiệp quốc phòng dự kiến trưng bày 10 s"
+        },
+        {
+          "referenceId": "EVT-20261129-117",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://baodautu.vn/seabank-thong-bao-moi-thau-d749799.html",
+          "canonicalUrl": "https://baodautu.vn/seabank-thong-bao-moi-thau-d749799.html",
+          "publisher": "Báo Đầu tư",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_120_4aec9ecdbd.html",
+          "evidenceSha256": "4aec9ecdbd7a74b036bf7f2517a42eccd6d5504e4f02fc71d27ebd7580bc11ba",
+          "supportingQuote": "Xây dựng hệ thống Chatbot AI trên website SeABank Mã số gói thầu: SB-IT-2026-CHATBOT AI Thời hạn nộp thầu: Trước 17h ngày 11 tháng 12 năm 2026."
+        },
+        {
+          "referenceId": "EVT-20261129-107",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/openai-kien-nguoc-apple-danh-cap-bi-mat-thuong-mai-188261128142737831.chn",
+          "canonicalUrl": "https://cafef.vn/openai-kien-nguoc-apple-danh-cap-bi-mat-thuong-mai-188261128142737831.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_110_7a808cbb5a.html",
+          "evidenceSha256": "7a808cbb5af71c23f3a34f1e13b9575f8411c76cc43b1665c29cd578fe57619e",
+          "supportingQuote": "Ngày 27/11, OpenAI đệ đơn phản tố lên tòa án liên bang tại California, Mỹ, cáo buộc Apple đánh cắp bí mật thương mại và gây sức ép lên các nhà cung cấp phần cứng nhằm ngăn họ hợp t"
+        },
+        {
+          "referenceId": "EVT-20261129-160",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/hon-mot-thap-ky-lam-xe-dua-dien-cua-sinh-vien-indonesia-va-loi-giai-cho-bai-toan-50000-nhan-luc-ban-dan-viet-nam-188261128132203551.chn",
+          "canonicalUrl": "https://cafef.vn/hon-mot-thap-ky-lam-xe-dua-dien-cua-sinh-vien-indonesia-va-loi-giai-cho-bai-toan-50000-nhan-luc-ban-dan-viet-nam-188261128132203551.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_163_38c5eb657b.html",
+          "evidenceSha256": "38c5eb657be62853f1ba04ce6da0856c4af7e32c2374e9b20da08116f818f1ba",
+          "supportingQuote": "Đối với các sinh viên thuộc Arjuna EV Team của Trường Đại học Gadjah Mada (UGM), Indonesia, việc chế tạo một chiếc xe đua điện là trải nghiệm học tập vượt ra ngoài phạm vi giảng đư"
+        },
+        {
+          "referenceId": "EVT-20261129-003",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://thoibaotaichinhvietnam.vn/viet-nam-chu-dong-kien-tao-dong-luc-moi-cho-hop-tac-tieu-vung-me-kong-mo-rong-207696.html",
+          "canonicalUrl": "https://thoibaotaichinhvietnam.vn/viet-nam-chu-dong-kien-tao-dong-luc-moi-cho-hop-tac-tieu-vung-me-kong-mo-rong-207696.html",
+          "publisher": "Thời báo Tài chính Việt Nam",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_003_7bc89f5f77.html",
+          "evidenceSha256": "7bc89f5f7745649a59534a99521af8ce8d702c9bd153b87c13e8ec61535fb002",
+          "supportingQuote": "Phóng viên: Thưa Thứ trưởng, Việt Nam đăng cai Hội nghị Bộ trưởng GMS lần thứ 28 trong bối cảnh Chương trình hợp tác GMS đã trải qua hơn ba thập kỷ hình thành và phát triển."
+        },
+        {
+          "referenceId": "EVT-20261129-022",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://nguoiquansat.vn/so-xay-dung-de-nghi-ha-noi-xem-xet-giao-green-sm-nghien-cuu-du-an-xe-dien-moi-tai-thu-do-330677.html",
+          "canonicalUrl": "https://nguoiquansat.vn/so-xay-dung-de-nghi-ha-noi-xem-xet-giao-green-sm-nghien-cuu-du-an-xe-dien-moi-tai-thu-do-330677.html",
+          "publisher": "Tạp chí Người Quan Sát",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_023_f7c532e46b.html",
+          "evidenceSha256": "f7c532e46bea629a3fd2bd0c4388c6c9765142e97df4b18520020ad722a025dc",
+          "supportingQuote": "Doanh nghiệp dự kiến tự bố trí kinh phí nghiên cứu, xây dựng phương án triển khai mô hình."
+        },
+        {
+          "referenceId": "EVT-20261129-063",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/tat-ca-nguoi-dan-chu-y-quy-dinh-quan-trong-se-bi-bai-bo-sau-2-tuan-nua-188261129080251307.chn",
+          "canonicalUrl": "https://cafef.vn/tat-ca-nguoi-dan-chu-y-quy-dinh-quan-trong-se-bi-bai-bo-sau-2-tuan-nua-188261129080251307.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_066_73bf995376.html",
+          "evidenceSha256": "73bf995376b78465d722c84655f8ad9f422df7df29dd01f884f203f545b95363",
+          "supportingQuote": "Bộ Tài chính đã ban hành Thông tư số 158/2026/TT-BTC, chính thức chấm dứt hiệu lực toàn bộ các quy định về chế độ thanh toán tiền nghỉ phép hằng năm tại Thông tư 141/2011/TT-BTC và"
+        },
+        {
+          "referenceId": "EVT-20261129-169",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://vietnamnet.vn/gia-xang-dau-giam-manh-chuyen-phat-nhanh-van-tai-bat-dau-giam-cuoc-2579388.html",
+          "canonicalUrl": "https://vietnamnet.vn/gia-xang-dau-giam-manh-chuyen-phat-nhanh-van-tai-bat-dau-giam-cuoc-2579388.html",
+          "publisher": "Báo VietNamNet",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_172_2f19f6aed2.html",
+          "evidenceSha256": "2f19f6aed2ef5d16ebf84c9bb12344d0dfb3d53d2264df9e8ea1b7e676d070ee",
+          "supportingQuote": "Giá xăng giảm nhiều kỳ, vì sao cước xe khách vẫn chưa hạ?"
+        },
+        {
+          "referenceId": "EVT-20261129-018",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://vietnamnet.vn/gia-xang-dau-hom-nay-29-11-the-gioi-trai-chieu-trong-nuoc-giam-2579877.html",
+          "canonicalUrl": "https://vietnamnet.vn/gia-xang-dau-hom-nay-29-11-the-gioi-trai-chieu-trong-nuoc-giam-2579877.html",
+          "publisher": "Báo VietNamNet",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_019_eea92d9f1e.html",
+          "evidenceSha256": "eea92d9f1eec1ffd5120ca490e44b1f60568297321cff660cd009aa1c0c0c3f2",
+          "supportingQuote": "Giá xăng dầu hôm nay 28/11: Thế giới giảm, xăng trong nước về 19.000 đồng/lít Giá xăng dầu hôm nay (28/11) trên thị trường quốc tế giảm nhẹ."
+        },
+        {
+          "referenceId": "EVT-20261129-098",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://thoibaotaichinhvietnam.vn/prudential-va-truong-dai-hoc-van-lang-hop-tac-nang-cao-nang-luc-nghe-nghiep-va-tai-chinh-cho-nguoi-tre-207690.html",
+          "canonicalUrl": "https://thoibaotaichinhvietnam.vn/prudential-va-truong-dai-hoc-van-lang-hop-tac-nang-cao-nang-luc-nghe-nghiep-va-tai-chinh-cho-nguoi-tre-207690.html",
+          "publisher": "Thời báo Tài chính Việt Nam",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_101_21a4a2019c.html",
+          "evidenceSha256": "21a4a2019c0c214ad843791dfea0e98247268d64451b2f55984d55bc9b5997f6",
+          "supportingQuote": "Bước chuyển từ giảng đường sang môi trường làm việc đòi hỏi sinh viên không chỉ có kiến thức chuyên môn, mà còn cần hiểu về yêu cầu thực tế của doanh nghiệp và những năng lực cần t"
+        },
+        {
+          "referenceId": "MP-03",
+          "referenceType": "MARKET_PULSE_INDICATOR",
+          "indicatorName": "Lãi suất tiền gửi 12T cao nhất",
+          "currentValue": "7.0",
+          "unit": "%/năm",
+          "observationPeriod": "2026-11-29",
+          "sourceUrl": "https://cafef.vn/agribank-vua-giam-manh-lai-suat-tiet-kiem-co-ky-han-giam-toi-31-diem-188261129095940422.chn",
+          "evidencePath": "",
+          "evidenceSha256": ""
+        }
+      ]
+    },
+    {
+      "decisionId": "DECISION-03",
+      "decisionTitle": "Chiến lược Giải pháp Thanh toán Chuyên sâu cho Bán lẻ Giá trị cao, Điện máy & Xe điện",
+      "title": "Chiến lược Giải pháp Thanh toán Chuyên sâu cho Bán lẻ Giá trị cao, Điện máy & Xe điện",
+      "headline": "Chiến lược Giải pháp Thanh toán Chuyên sâu cho Bán lẻ Giá trị cao, Điện máy & Xe điện",
+      "decisionCategory": "STRATEGIC_SIGNAL",
+      "executiveSummary": "Mặt bằng lãi suất tiền gửi 12 tháng 7.0%/năm và chi phí vốn thúc đẩy nhu cầu phân bổ chi tiêu trả góp.",
+      "whatChanged": "Mặt bằng lãi suất tiền gửi 12 tháng 7.0%/năm và chi phí vốn thúc đẩy nhu cầu phân bổ chi tiêu trả góp.",
+      "whyItMatters": "Đón đầu xu hướng chuyển dịch thanh toán số và chuẩn hóa tuân thủ dòng tiền.",
+      "supportingThesisIds": [
+        "THESIS-02"
+      ],
+      "supportingThesisId": "THESIS-02",
+      "supportingChainIds": [
+        "CHAIN-02"
+      ],
+      "supportingMacroChainId": "CHAIN-02",
+      "supportingRadarIds": [
+        "RADAR-02"
+      ],
+      "supportingRadarSignalId": "RADAR-02",
+      "relatedRadarIds": [
+        "RADAR-02"
+      ],
+      "supportingEventIds": [
+        "EVT-20261129-002",
+        "EVT-20261129-055",
+        "EVT-20261129-042",
+        "EVT-20261129-083",
+        "EVT-20261129-021",
+        "EVT-20261129-118"
+      ],
+      "supportingMarketPulseIds": [
+        "MP-03"
+      ],
+      "supportingFacts": [],
+      "supportingFactIds": [],
+      "opportunity": "Dịch vụ Trả góp 0% qua thẻ tín dụng liên kết đa ngân hàng trên thiết bị SmartPOS và cổng thanh toán trực tuyến.",
+      "opportunities": [
+        "Dịch vụ Trả góp 0% qua thẻ tín dụng liên kết đa ngân hàng trên thiết bị SmartPOS và cổng thanh toán trực tuyến."
+      ],
+      "risk": "Thời gian thích ứng quy trình nghiệp vụ và chi phí đầu tư ban đầu.",
+      "risks": [
+        "Thời gian thích ứng quy trình nghiệp vụ và chi phí đầu tư ban đầu."
+      ],
+      "recommendedAction": "VALIDATE",
+      "monitoringTriggers": [
+        "Văn bản hướng dẫn thi hành và tốc độ tiếp nhận giải pháp của thị trường."
+      ],
+      "timeHorizon": "IMMEDIATE_1_2_WEEKS",
+      "confidence": "MEDIUM",
+      "confidenceLevel": "MEDIUM",
+      "limitations": [
+        "Cần đối chiếu số liệu triển khai thực tế và năng lực tích hợp hệ thống của các bên trước khi mở rộng quy mô."
+      ],
+      "evidenceReferences": [
+        {
+          "referenceId": "EVT-20261129-002",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/agribank-vua-giam-manh-lai-suat-tiet-kiem-co-ky-han-giam-toi-31-diem-188261129095940422.chn",
+          "canonicalUrl": "https://cafef.vn/agribank-vua-giam-manh-lai-suat-tiet-kiem-co-ky-han-giam-toi-31-diem-188261129095940422.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_002_63db79c98c.html",
+          "evidenceSha256": "63db79c98c51598c04fa2600465ad4f67fb6dbc9860b8ae056a15d1779982f24",
+          "supportingQuote": "Theo biểu lãi suất huy động được cập nhật, Ngân hàng Nông nghiệp và Phát triển Nông thôn Việt Nam (Agribank) đã giảm mạnh lãi suất tiền gửi trực tuyến dành cho khách hàng cá nhân."
+        },
+        {
+          "referenceId": "EVT-20261129-055",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/gia-vang-tuan-toi-lieu-da-phuc-hoi-co-duoc-duy-tri-188261129074705366.chn",
+          "canonicalUrl": "https://cafef.vn/gia-vang-tuan-toi-lieu-da-phuc-hoi-co-duoc-duy-tri-188261129074705366.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_058_45260c319d.html",
+          "evidenceSha256": "45260c319df478d6dd8720e476396af8eff265c0a7027b305b3e44af470a07a7",
+          "supportingQuote": "Giá vàng trải qua một đợt bán tháo mạnh trước khi phục hồi đáng kể trong tuần giao dịch rút ngắn do kỳ nghỉ Lễ Tạ ơn tại Mỹ."
+        },
+        {
+          "referenceId": "EVT-20261129-042",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/gia-vang-hom-nay-29-11-tru-vung-tren-nguong-3600-usd-ounce-188261129085011612.chn",
+          "canonicalUrl": "https://cafef.vn/gia-vang-hom-nay-29-11-tru-vung-tren-nguong-3600-usd-ounce-188261129085011612.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_045_09a8336f8d.html",
+          "evidenceSha256": "09a8336f8dfd5fc3034352c6510a704c6b9a5c8b6f4436ddd9ba3df535d9a136",
+          "supportingQuote": "Giá vàng thế giới hồi phục mạnh vào phiên cuối tuần nhờ được hỗ trợ bởi hoạt động mua vào khi giá giảm, nhu cầu vàng vật chất tại Trung Quốc cải thiện và đồng USD suy yếu trong một"
+        },
+        {
+          "referenceId": "EVT-20261129-083",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/nghich-canh-xang-dau-mien-tay-tiet-lo-chieu-bai-thoat-chet-188261129075400273.chn",
+          "canonicalUrl": "https://cafef.vn/nghich-canh-xang-dau-mien-tay-tiet-lo-chieu-bai-thoat-chet-188261129075400273.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_086_a6c0538640.html",
+          "evidenceSha256": "a6c053864004802fbf8c2f5d5bdc12c0a76e255a1f2e1683075c5840333a9227",
+          "supportingQuote": "Thống kê của ngành công thương cho thấy, tại Vĩnh Long, trong 10 tháng của năm 2026, có 28 cửa hàng xăng dầu dừng hoạt động."
+        },
+        {
+          "referenceId": "EVT-20261129-021",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://thoibaotaichinhvietnam.vn/gia-vang-hom-nay-ngay-29-11-vang-mieng-vang-nhan-tang-tai-mot-so-thuong-hieu-207695.html",
+          "canonicalUrl": "https://thoibaotaichinhvietnam.vn/gia-vang-hom-nay-ngay-29-11-vang-mieng-vang-nhan-tang-tai-mot-so-thuong-hieu-207695.html",
+          "publisher": "Thời báo Tài chính Việt Nam",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_022_df35c28bb3.html",
+          "evidenceSha256": "df35c28bb33ac4fbd5f1268215c88c6023f2a0407b4cbe3943721002b0ee1ce3",
+          "supportingQuote": "Giá vàng thế giới được niêm yết ở mức 3.655 USD/ounce, không thay đổi so với sáng hôm trước."
+        },
+        {
+          "referenceId": "EVT-20261129-118",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/ngay-29-11-gui-duoi-100-trieu-dong-ky-han-9-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261128230855111.chn",
+          "canonicalUrl": "https://cafef.vn/ngay-29-11-gui-duoi-100-trieu-dong-ky-han-9-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261128230855111.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_121_0b69060982.html",
+          "evidenceSha256": "0b69060982db3a401922994abac04952945e5c34b9244c86b92f66b11155962f",
+          "supportingQuote": "Gửi tại quầy: VPBank có lãi suất cao nhất Theo biểu lãi suất đang áp dụng, VPBank niêm yết lãi suất tiền gửi tại quầy kỳ hạn 9 tháng ở mức 6,3%/năm đối với khoản tiền gửi dưới 1 tỷ"
+        },
+        {
+          "referenceId": "MP-03",
+          "referenceType": "MARKET_PULSE_INDICATOR",
+          "indicatorName": "Lãi suất tiền gửi 12T cao nhất",
+          "currentValue": "7.0",
+          "unit": "%/năm",
+          "observationPeriod": "2026-11-29",
+          "sourceUrl": "https://cafef.vn/agribank-vua-giam-manh-lai-suat-tiet-kiem-co-ky-han-giam-toi-31-diem-188261129095940422.chn",
+          "evidencePath": "",
+          "evidenceSha256": ""
+        }
+      ]
+    }
+  ],
+  "totalDecisionCards": 3,
+  "fiveQuestionsExecutiveSynthesis": {
+    "question1_whatIsMarketChanging": "Thị trường đang chuyển động theo các trục vĩ mô chính: Ngân hàng, Tín dụng & Lãi suất: Nền tảng định giá thương hiệu và chất lượng vốn vững chắc từ 'Ngân hàng này áp lãi suất cho vay thấp hơn cả lãi suất huy động' tạo trợ lực quan trọng giúp các tổ chức tín dụng tối ưu hóa chi phí vốn (COF), củng cố tỷ lệ CASA và giữ ổn định biên lãi ròng NIM. Chính sách Tiền tệ, Tỷ giá & Thị trường Vốn: Định hướng điều hành thanh khoản và can thiệp thị trường mở từ 'Giá vàng hôm nay 29/11: Trụ vững trên ngưỡng 3.600 USD/ounce' nhằm hạ nhiệt áp lực chi phí vốn liên ngân hàng, ổn định tỷ giá và khơi thông dòng tiền trên thị trường tài chính.",
+    "question2_macroImpactOnBanksEnterprisesConsumers": "Ngân hàng duy trì cân đối chi phí huy động và thanh khoản; doanh nghiệp đối mặt với chi phí vốn chọn lọc nhưng hưởng lợi từ dòng tiền thông suốt hơn; người tiêu dùng duy trì tâm lý tích lũy phòng thủ kết hợp tập trung mua sắm có kế hoạch vào các dịp khuyến mại.",
+    "question3_cashlessPaymentOpportunities": "Các cơ hội thương mại nổi bật nhất cho thanh toán không tiền mặt bao gồm: (1) Du lịch, Khách sạn & Bán lẻ Quốc tế: Triển khai SmartPOS chấp nhận đa thẻ quốc tế kết hợp mã VietQR Global và DCC chuyển đổi ngoại tệ linh hoạt.; (2) Bán lẻ Giá trị cao, Điện máy & Xe điện: Dịch vụ Trả góp 0% qua thẻ tín dụng liên kết đa ngân hàng trên thiết bị SmartPOS và cổng thanh toán trực tuyến..",
+    "question4_keyWatchSignals": "Các tín hiệu điều hành và thị trường trọng điểm cần bám sát: Du lịch, Khách sạn & Bán lẻ Quốc tế: theo dõi Sản lượng khách du lịch quốc tế đạt 19.54 Triệu lượt.; Bán lẻ Giá trị cao, Điện máy & Xe điện: theo dõi Mặt bằng lãi suất tiền gửi 12 tháng 7.0%/năm và chi phí vốn thúc đẩy nhu cầu phâ.",
+    "question5_bryanNextActions": "Kế hoạch hành động khuyến nghị cho Bryan: VALIDATE: Mở rộng Chấp nhận Thanh toán cho Du lịch, Khách sạn & Bán lẻ Quốc tế; MONITOR: Theo dõi Tác động Thanh khoản từ Kênh Ngoại hối & Lãi suất Huy động; VALIDATE: Chiến lược Giải pháp Thanh toán Chuyên sâu cho Bán lẻ Giá trị cao, Điện máy & Xe điện."
+  },
+  "modelProviderStatus": "MODEL_PROVIDER_AVAILABLE"
+}

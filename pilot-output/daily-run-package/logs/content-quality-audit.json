@@ -1,15 +1,15 @@
 {
-  "editionId": "ED-20261128-D01",
-  "checkedAt": "2026-11-28T10:07:48.504633",
+  "editionId": "ED-20261129-D01",
+  "checkedAt": "2026-11-29T10:08:48.312257",
   "articlesChecked": 40,
   "expectedArticles": 40,
   "categoryCounts": {
     "Thanh toán": 7,
-    "Ngân hàng": 6,
-    "Thị trường vốn": 7,
+    "Ngân hàng": 7,
+    "Thị trường vốn": 6,
     "Doanh nghiệp": 7,
-    "Kinh tế vĩ mô": 6,
-    "Bán lẻ, D2C và xu hướng tiêu dùng": 7
+    "Kinh tế vĩ mô": 7,
+    "Bán lẻ, D2C và xu hướng tiêu dùng": 6
   },
   "categoryBalanceViolations": [],
   "repeatedSentencesAcrossArticles": [],

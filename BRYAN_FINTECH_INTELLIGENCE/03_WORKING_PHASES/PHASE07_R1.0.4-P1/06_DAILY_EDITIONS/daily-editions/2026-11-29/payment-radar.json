@@ -1,0 +1,644 @@
+{
+  "signals": [
+    {
+      "radarId": "RADAR-01",
+      "opportunityId": "OPP-01",
+      "signalTitle": "Chấp nhận Thanh toán Du lịch & Bán lẻ Quốc tế (VietQR Global & SmartPOS)",
+      "sector": "Du lịch, Khách sạn & Bán lẻ Quốc tế",
+      "paymentDomain": "Du lịch, Khách sạn & Bán lẻ Quốc tế",
+      "targetSegment": "Chuỗi khách sạn, khu nghỉ dưỡng, nhà hàng F&B du lịch, trung tâm mua sắm và spa.",
+      "actualMarketSignal": "Sản lượng khách du lịch quốc tế đạt 19.54 Triệu lượt.",
+      "marketSignal": "Sản lượng khách du lịch quốc tế đạt 19.54 Triệu lượt.",
+      "verifiedMarketSignal": "Sản lượng khách du lịch quốc tế đạt 19.54 Triệu lượt.",
+      "merchantProblem": "(Giả định phân tích) Cần khảo sát kiểm chứng mức độ sẵn sàng và nhu cầu chấp nhận thanh toán số của các tiểu thương du lịch.",
+      "businessProblem": "(Giả định phân tích) Cần khảo sát kiểm chứng mức độ sẵn sàng và nhu cầu chấp nhận thanh toán số của các tiểu thương du lịch.",
+      "paymentImplication": "Triển khai SmartPOS chấp nhận đa thẻ quốc tế kết hợp mã VietQR Global và DCC chuyển đổi ngoại tệ linh hoạt.",
+      "relevantPaymentSolution": "Triển khai SmartPOS chấp nhận đa thẻ quốc tế kết hợp mã VietQR Global và DCC chuyển đổi ngoại tệ linh hoạt.",
+      "relevantSolution": "Triển khai SmartPOS chấp nhận đa thẻ quốc tế kết hợp mã VietQR Global và DCC chuyển đổi ngoại tệ linh hoạt.",
+      "opportunity": "Triển khai SmartPOS chấp nhận đa thẻ quốc tế kết hợp mã VietQR Global và DCC chuyển đổi ngoại tệ linh hoạt.",
+      "targetPartnerType": "Chuỗi khách sạn, khu nghỉ dưỡng, nhà hàng F&B du lịch, trung tâm mua sắm và spa.",
+      "commercialRationale": "Tăng giá trị giỏ hàng trung bình của du khách quốc tế và tối ưu doanh thu phí giao dịch cho đối tác thanh toán.",
+      "payooSolutionRelevance": "Tăng giá trị giỏ hàng trung bình của du khách quốc tế và tối ưu doanh thu phí giao dịch cho đối tác thanh toán.",
+      "payooRelevance": "Tăng giá trị giỏ hàng trung bình của du khách quốc tế và tối ưu doanh thu phí giao dịch cho đối tác thanh toán.",
+      "commercialRelevance": "HIGH",
+      "priority": "P1_HIGH",
+      "opportunityType": "POTENTIAL_OPPORTUNITY",
+      "confidence": "MEDIUM",
+      "confidenceLevel": "MEDIUM",
+      "recommendedNextAction": "VALIDATE khảo sát nhu cầu thanh toán thực tế của các hộ kinh doanh du lịch trước khi đầu tư hạ tầng.",
+      "recommendedMonitoring": [
+        "VALIDATE khảo sát nhu cầu thanh toán thực tế của các hộ kinh doanh du lịch trước khi đầu tư hạ tầng."
+      ],
+      "triggerEventIds": [
+        "EVT-20261129-074"
+      ],
+      "supportingEventIds": [
+        "EVT-20261129-074"
+      ],
+      "supportingFacts": [],
+      "supportingFactIds": [],
+      "supportingMarketPulseIds": [
+        "MP-07"
+      ],
+      "marketDrivers": [
+        "Sản lượng khách du lịch quốc tế đạt 19.54 Triệu lượt.",
+        "Tăng giá trị giỏ hàng trung bình của du khách quốc tế và tối ưu doanh thu phí giao dịch cho đối tác thanh toán."
+      ],
+      "merchantImpact": "(Giả định phân tích) Cần khảo sát kiểm chứng mức độ sẵn sàng và nhu cầu chấp nhận thanh toán số của các tiểu thương du lịch.",
+      "consumerImpact": "Người tiêu dùng tiếp cận phương thức thanh toán an toàn, minh bạch và thuận tiện.",
+      "affectedSegments": [
+        "Du lịch, Khách sạn & Bán lẻ Quốc tế"
+      ],
+      "risk": "Rủi ro thích ứng công nghệ và chi phí triển khai thiết bị ban đầu tại điểm bán.",
+      "riskFactors": [
+        "Rủi ro thích ứng công nghệ và chi phí triển khai thiết bị ban đầu tại điểm bán."
+      ],
+      "counterEvidence": [],
+      "evidenceReferences": [
+        {
+          "referenceId": "EVT-20261129-074",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://thoibaonganhang.vn/ke-chuyen-di-san-tai-chung-ket-huong-dan-vien-tai-nang-2026-cua-hoc-vien-ngan-hang-191383.html",
+          "canonicalUrl": "https://thoibaonganhang.vn/ke-chuyen-di-san-tai-chung-ket-huong-dan-vien-tai-nang-2026-cua-hoc-vien-ngan-hang-191383.html",
+          "publisher": "Thời báo Ngân hàng",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_077_2361ec43e8.html",
+          "evidenceSha256": "2361ec43e8b908b09acabff09c0a7089102eaeddbc3f588b270615d684903d0b",
+          "supportingQuote": "Sinh viên Lương Thị Thanh Huyền giới thiệu chủ đề “Hồn then - Âm vang đàn tính” tại vòng chung kết Cuộc thi do Khoa Quản trị kinh doanh, Học viện Ngân hàng tổ chức, với sự đồng hàn"
+        },
+        {
+          "referenceId": "MP-07",
+          "referenceType": "MARKET_PULSE_INDICATOR",
+          "indicatorName": "Khách quốc tế đến Việt Nam",
+          "currentValue": "19.54",
+          "unit": "Triệu lượt",
+          "observationPeriod": "2026-11-29",
+          "sourceUrl": "https://baodautu.vn/du-lich-viet-voi-bai-toan-thu-hut-khach-quoc-te-trong-chang-nuoc-rut-d744639.html",
+          "evidencePath": "",
+          "evidenceSha256": ""
+        }
+      ]
+    },
+    {
+      "radarId": "RADAR-02",
+      "opportunityId": "OPP-02",
+      "signalTitle": "Dịch vụ Trả góp 0% cho Bán lẻ Giá trị cao & Thiết bị Thông minh",
+      "sector": "Bán lẻ Giá trị cao, Điện máy & Xe điện",
+      "paymentDomain": "Bán lẻ Giá trị cao, Điện máy & Xe điện",
+      "targetSegment": "Chuỗi bán lẻ điện máy, showroom xe máy điện, trường đào tạo và dịch vụ chăm sóc sức khỏe.",
+      "actualMarketSignal": "Mặt bằng lãi suất tiền gửi 12 tháng 7.0%/năm và chi phí vốn thúc đẩy nhu cầu phân bổ chi tiêu trả góp.",
+      "marketSignal": "Mặt bằng lãi suất tiền gửi 12 tháng 7.0%/năm và chi phí vốn thúc đẩy nhu cầu phân bổ chi tiêu trả góp.",
+      "verifiedMarketSignal": "Mặt bằng lãi suất tiền gửi 12 tháng 7.0%/năm và chi phí vốn thúc đẩy nhu cầu phân bổ chi tiêu trả góp.",
+      "merchantProblem": "Khách hàng ngại chi trả các món hàng giá trị lớn một lần trong mùa mua sắm cuối năm.",
+      "businessProblem": "Khách hàng ngại chi trả các món hàng giá trị lớn một lần trong mùa mua sắm cuối năm.",
+      "paymentImplication": "Dịch vụ Trả góp 0% qua thẻ tín dụng liên kết đa ngân hàng trên thiết bị SmartPOS và cổng thanh toán trực tuyến.",
+      "relevantPaymentSolution": "Dịch vụ Trả góp 0% qua thẻ tín dụng liên kết đa ngân hàng trên thiết bị SmartPOS và cổng thanh toán trực tuyến.",
+      "relevantSolution": "Dịch vụ Trả góp 0% qua thẻ tín dụng liên kết đa ngân hàng trên thiết bị SmartPOS và cổng thanh toán trực tuyến.",
+      "opportunity": "Dịch vụ Trả góp 0% qua thẻ tín dụng liên kết đa ngân hàng trên thiết bị SmartPOS và cổng thanh toán trực tuyến.",
+      "targetPartnerType": "Chuỗi bán lẻ điện máy, showroom xe máy điện, trường đào tạo và dịch vụ chăm sóc sức khỏe.",
+      "commercialRationale": "Giúp khách hàng phân bổ dòng tiền hàng tháng mà không mất lãi tiền gửi, nâng cao tỷ lệ chốt đơn cho điểm bán.",
+      "payooSolutionRelevance": "Giúp khách hàng phân bổ dòng tiền hàng tháng mà không mất lãi tiền gửi, nâng cao tỷ lệ chốt đơn cho điểm bán.",
+      "payooRelevance": "Giúp khách hàng phân bổ dòng tiền hàng tháng mà không mất lãi tiền gửi, nâng cao tỷ lệ chốt đơn cho điểm bán.",
+      "commercialRelevance": "HIGH",
+      "priority": "P1_HIGH",
+      "opportunityType": "POTENTIAL_OPPORTUNITY",
+      "confidence": "MEDIUM",
+      "confidenceLevel": "MEDIUM",
+      "recommendedNextAction": "VALIDATE kiểm chứng nhu cầu trả góp tại các chuỗi bán lẻ thiết bị gia dụng và xe điện.",
+      "recommendedMonitoring": [
+        "VALIDATE kiểm chứng nhu cầu trả góp tại các chuỗi bán lẻ thiết bị gia dụng và xe điện."
+      ],
+      "triggerEventIds": [
+        "EVT-20261129-002",
+        "EVT-20261129-055",
+        "EVT-20261129-042",
+        "EVT-20261129-083",
+        "EVT-20261129-021",
+        "EVT-20261129-118"
+      ],
+      "supportingEventIds": [
+        "EVT-20261129-002",
+        "EVT-20261129-055",
+        "EVT-20261129-042",
+        "EVT-20261129-083",
+        "EVT-20261129-021",
+        "EVT-20261129-118"
+      ],
+      "supportingFacts": [],
+      "supportingFactIds": [],
+      "supportingMarketPulseIds": [
+        "MP-03"
+      ],
+      "marketDrivers": [
+        "Mặt bằng lãi suất tiền gửi 12 tháng 7.0%/năm và chi phí vốn thúc đẩy nhu cầu phân bổ chi tiêu trả góp.",
+        "Giúp khách hàng phân bổ dòng tiền hàng tháng mà không mất lãi tiền gửi, nâng cao tỷ lệ chốt đơn cho điểm bán."
+      ],
+      "merchantImpact": "Khách hàng ngại chi trả các món hàng giá trị lớn một lần trong mùa mua sắm cuối năm.",
+      "consumerImpact": "Người tiêu dùng tiếp cận phương thức thanh toán an toàn, minh bạch và thuận tiện.",
+      "affectedSegments": [
+        "Bán lẻ Giá trị cao, Điện máy & Xe điện"
+      ],
+      "risk": "Rủi ro thích ứng công nghệ và chi phí triển khai thiết bị ban đầu tại điểm bán.",
+      "riskFactors": [
+        "Rủi ro thích ứng công nghệ và chi phí triển khai thiết bị ban đầu tại điểm bán."
+      ],
+      "counterEvidence": [],
+      "evidenceReferences": [
+        {
+          "referenceId": "EVT-20261129-002",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/agribank-vua-giam-manh-lai-suat-tiet-kiem-co-ky-han-giam-toi-31-diem-188261129095940422.chn",
+          "canonicalUrl": "https://cafef.vn/agribank-vua-giam-manh-lai-suat-tiet-kiem-co-ky-han-giam-toi-31-diem-188261129095940422.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_002_63db79c98c.html",
+          "evidenceSha256": "63db79c98c51598c04fa2600465ad4f67fb6dbc9860b8ae056a15d1779982f24",
+          "supportingQuote": "Theo biểu lãi suất huy động được cập nhật, Ngân hàng Nông nghiệp và Phát triển Nông thôn Việt Nam (Agribank) đã giảm mạnh lãi suất tiền gửi trực tuyến dành cho khách hàng cá nhân."
+        },
+        {
+          "referenceId": "EVT-20261129-055",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/gia-vang-tuan-toi-lieu-da-phuc-hoi-co-duoc-duy-tri-188261129074705366.chn",
+          "canonicalUrl": "https://cafef.vn/gia-vang-tuan-toi-lieu-da-phuc-hoi-co-duoc-duy-tri-188261129074705366.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_058_45260c319d.html",
+          "evidenceSha256": "45260c319df478d6dd8720e476396af8eff265c0a7027b305b3e44af470a07a7",
+          "supportingQuote": "Giá vàng trải qua một đợt bán tháo mạnh trước khi phục hồi đáng kể trong tuần giao dịch rút ngắn do kỳ nghỉ Lễ Tạ ơn tại Mỹ."
+        },
+        {
+          "referenceId": "EVT-20261129-042",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/gia-vang-hom-nay-29-11-tru-vung-tren-nguong-3600-usd-ounce-188261129085011612.chn",
+          "canonicalUrl": "https://cafef.vn/gia-vang-hom-nay-29-11-tru-vung-tren-nguong-3600-usd-ounce-188261129085011612.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_045_09a8336f8d.html",
+          "evidenceSha256": "09a8336f8dfd5fc3034352c6510a704c6b9a5c8b6f4436ddd9ba3df535d9a136",
+          "supportingQuote": "Giá vàng thế giới hồi phục mạnh vào phiên cuối tuần nhờ được hỗ trợ bởi hoạt động mua vào khi giá giảm, nhu cầu vàng vật chất tại Trung Quốc cải thiện và đồng USD suy yếu trong một"
+        },
+        {
+          "referenceId": "EVT-20261129-083",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/nghich-canh-xang-dau-mien-tay-tiet-lo-chieu-bai-thoat-chet-188261129075400273.chn",
+          "canonicalUrl": "https://cafef.vn/nghich-canh-xang-dau-mien-tay-tiet-lo-chieu-bai-thoat-chet-188261129075400273.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_086_a6c0538640.html",
+          "evidenceSha256": "a6c053864004802fbf8c2f5d5bdc12c0a76e255a1f2e1683075c5840333a9227",
+          "supportingQuote": "Thống kê của ngành công thương cho thấy, tại Vĩnh Long, trong 10 tháng của năm 2026, có 28 cửa hàng xăng dầu dừng hoạt động."
+        },
+        {
+          "referenceId": "EVT-20261129-021",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://thoibaotaichinhvietnam.vn/gia-vang-hom-nay-ngay-29-11-vang-mieng-vang-nhan-tang-tai-mot-so-thuong-hieu-207695.html",
+          "canonicalUrl": "https://thoibaotaichinhvietnam.vn/gia-vang-hom-nay-ngay-29-11-vang-mieng-vang-nhan-tang-tai-mot-so-thuong-hieu-207695.html",
+          "publisher": "Thời báo Tài chính Việt Nam",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_022_df35c28bb3.html",
+          "evidenceSha256": "df35c28bb33ac4fbd5f1268215c88c6023f2a0407b4cbe3943721002b0ee1ce3",
+          "supportingQuote": "Giá vàng thế giới được niêm yết ở mức 3.655 USD/ounce, không thay đổi so với sáng hôm trước."
+        },
+        {
+          "referenceId": "EVT-20261129-118",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/ngay-29-11-gui-duoi-100-trieu-dong-ky-han-9-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261128230855111.chn",
+          "canonicalUrl": "https://cafef.vn/ngay-29-11-gui-duoi-100-trieu-dong-ky-han-9-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261128230855111.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_121_0b69060982.html",
+          "evidenceSha256": "0b69060982db3a401922994abac04952945e5c34b9244c86b92f66b11155962f",
+          "supportingQuote": "Gửi tại quầy: VPBank có lãi suất cao nhất Theo biểu lãi suất đang áp dụng, VPBank niêm yết lãi suất tiền gửi tại quầy kỳ hạn 9 tháng ở mức 6,3%/năm đối với khoản tiền gửi dưới 1 tỷ"
+        },
+        {
+          "referenceId": "MP-03",
+          "referenceType": "MARKET_PULSE_INDICATOR",
+          "indicatorName": "Lãi suất tiền gửi 12T cao nhất",
+          "currentValue": "7.0",
+          "unit": "%/năm",
+          "observationPeriod": "2026-11-29",
+          "sourceUrl": "https://cafef.vn/agribank-vua-giam-manh-lai-suat-tiet-kiem-co-ky-han-giam-toi-31-diem-188261129095940422.chn",
+          "evidencePath": "",
+          "evidenceSha256": ""
+        }
+      ]
+    },
+    {
+      "radarId": "RADAR-03",
+      "opportunityId": "OPP-03",
+      "signalTitle": "Theo dõi Thanh khoản Thị trường Ngoại hối Liên ngân hàng & Hạ tầng Năng lượng",
+      "sector": "Thị trường Ngoại hối Liên ngân hàng & Hạ tầng Năng lượng",
+      "paymentDomain": "Thị trường Ngoại hối Liên ngân hàng & Hạ tầng Năng lượng",
+      "targetSegment": "Không áp dụng đối tác thương mại trung gian thanh toán bán lẻ.",
+      "actualMarketSignal": "Hoạt động điều tiết can thiệp ngoại hối của NHNN và kế hoạch đầu tư lưới điện hạ tầng EVN.",
+      "marketSignal": "Hoạt động điều tiết can thiệp ngoại hối của NHNN và kế hoạch đầu tư lưới điện hạ tầng EVN.",
+      "verifiedMarketSignal": "Hoạt động điều tiết can thiệp ngoại hối của NHNN và kế hoạch đầu tư lưới điện hạ tầng EVN.",
+      "merchantProblem": "Các giao dịch buôn ngoại tệ liên ngân hàng và vốn đầu tư hạ tầng quốc gia không phát sinh giao dịch thanh toán bán lẻ.",
+      "businessProblem": "Các giao dịch buôn ngoại tệ liên ngân hàng và vốn đầu tư hạ tầng quốc gia không phát sinh giao dịch thanh toán bán lẻ.",
+      "paymentImplication": "Không phát triển giải pháp thanh toán bán lẻ; giữ vai trò theo dõi thanh khoản hệ thống.",
+      "relevantPaymentSolution": "Không phát triển giải pháp thanh toán bán lẻ; giữ vai trò theo dõi thanh khoản hệ thống.",
+      "relevantSolution": "Không phát triển giải pháp thanh toán bán lẻ; giữ vai trò theo dõi thanh khoản hệ thống.",
+      "opportunity": "Không phát triển giải pháp thanh toán bán lẻ; giữ vai trò theo dõi thanh khoản hệ thống.",
+      "targetPartnerType": "Không áp dụng đối tác thương mại trung gian thanh toán bán lẻ.",
+      "commercialRationale": "Sàng lọc minh bạch để không lãng phí nguồn lực tiếp thị và kinh doanh vào các sự kiện phi thương mại.",
+      "payooSolutionRelevance": "Sàng lọc minh bạch để không lãng phí nguồn lực tiếp thị và kinh doanh vào các sự kiện phi thương mại.",
+      "payooRelevance": "Sàng lọc minh bạch để không lãng phí nguồn lực tiếp thị và kinh doanh vào các sự kiện phi thương mại.",
+      "commercialRelevance": "NONE",
+      "priority": "P3_MONITOR_ONLY",
+      "opportunityType": "NO_DIRECT_OPPORTUNITY",
+      "confidence": "HIGH",
+      "confidenceLevel": "HIGH",
+      "recommendedNextAction": "MONITOR tiếp tục theo dõi diễn biến thanh khoản tiền đồng để đánh giá mặt bằng lãi suất chung.",
+      "recommendedMonitoring": [
+        "MONITOR tiếp tục theo dõi diễn biến thanh khoản tiền đồng để đánh giá mặt bằng lãi suất chung."
+      ],
+      "triggerEventIds": [
+        "EVT-20261129-062",
+        "EVT-20261129-133"
+      ],
+      "supportingEventIds": [
+        "EVT-20261129-062",
+        "EVT-20261129-133"
+      ],
+      "supportingFacts": [],
+      "supportingFactIds": [],
+      "supportingMarketPulseIds": [
+        "MP-01",
+        "MP-08"
+      ],
+      "marketDrivers": [
+        "Hoạt động điều tiết can thiệp ngoại hối của NHNN và kế hoạch đầu tư lưới điện hạ tầng EVN.",
+        "Sàng lọc minh bạch để không lãng phí nguồn lực tiếp thị và kinh doanh vào các sự kiện phi thương mại."
+      ],
+      "merchantImpact": "Các giao dịch buôn ngoại tệ liên ngân hàng và vốn đầu tư hạ tầng quốc gia không phát sinh giao dịch thanh toán bán lẻ.",
+      "consumerImpact": "Người tiêu dùng tiếp cận phương thức thanh toán an toàn, minh bạch và thuận tiện.",
+      "affectedSegments": [
+        "Thị trường Ngoại hối Liên ngân hàng & Hạ tầng Năng lượng"
+      ],
+      "risk": "Rủi ro thích ứng công nghệ và chi phí triển khai thiết bị ban đầu tại điểm bán.",
+      "riskFactors": [
+        "Rủi ro thích ứng công nghệ và chi phí triển khai thiết bị ban đầu tại điểm bán."
+      ],
+      "counterEvidence": [],
+      "evidenceReferences": [
+        {
+          "referenceId": "EVT-20261129-062",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/vua-phat-hanh-160-ty-dong-trai-phieu-lai-suat-12-nam-vesco-doi-mat-ap-luc-tai-chinh-ra-sao-188261129003626144.chn",
+          "canonicalUrl": "https://cafef.vn/vua-phat-hanh-160-ty-dong-trai-phieu-lai-suat-12-nam-vesco-doi-mat-ap-luc-tai-chinh-ra-sao-188261129003626144.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_065_48d4d6114d.html",
+          "evidenceSha256": "48d4d6114d54c36152e334be115fa4b20c3ec46b6ed0166b11c45e1f022094de",
+          "supportingQuote": "CTCP Dịch vụ Điện tử Việt (VESCO) vừa công bố hoàn tất phát hành lô trái phiếu mã VSBL12601 với tổng giá trị 160 tỷ đồng."
+        },
+        {
+          "referenceId": "EVT-20261129-133",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://nguoiquansat.vn/ngay-mai-29-11-nha-may-o-to-trung-quoc-dau-tien-tai-viet-nam-chinh-thuc-khanh-thanh-330642.html",
+          "canonicalUrl": "https://nguoiquansat.vn/ngay-mai-29-11-nha-may-o-to-trung-quoc-dau-tien-tai-viet-nam-chinh-thuc-khanh-thanh-330642.html",
+          "publisher": "Tạp chí Người Quan Sát",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_136_d13564f70c.html",
+          "evidenceSha256": "d13564f70cfc1be869b7c91a6f08490caa39e61bc744ecedfb32e52281d80f3d",
+          "supportingQuote": "Ngày 29/11, liên doanh Chery và Geleximco sẽ khánh thành nhà máy ô tô Omoda & Jaecoo vốn đầu tư 319 triệu USD tại Khu công nghiệp Hưng Phú - Tiền Hải, công suất 120.000 xe/năm."
+        },
+        {
+          "referenceId": "MP-01",
+          "referenceType": "MARKET_PULSE_INDICATOR",
+          "indicatorName": "Tỷ giá trung tâm USD/VND",
+          "currentValue": "25687",
+          "unit": "VND/USD",
+          "observationPeriod": "2026-11-29",
+          "sourceUrl": "https://vov.vn/thi-truong/ty-gia-usd-hom-nay-2911-ty-gia-trung-tam-o-muc-25687-dongusd-post1354022.vov",
+          "evidencePath": "",
+          "evidenceSha256": ""
+        }
+      ]
+    }
+  ],
+  "radarSignals": [
+    {
+      "radarId": "RADAR-01",
+      "opportunityId": "OPP-01",
+      "signalTitle": "Chấp nhận Thanh toán Du lịch & Bán lẻ Quốc tế (VietQR Global & SmartPOS)",
+      "sector": "Du lịch, Khách sạn & Bán lẻ Quốc tế",
+      "paymentDomain": "Du lịch, Khách sạn & Bán lẻ Quốc tế",
+      "targetSegment": "Chuỗi khách sạn, khu nghỉ dưỡng, nhà hàng F&B du lịch, trung tâm mua sắm và spa.",
+      "actualMarketSignal": "Sản lượng khách du lịch quốc tế đạt 19.54 Triệu lượt.",
+      "marketSignal": "Sản lượng khách du lịch quốc tế đạt 19.54 Triệu lượt.",
+      "verifiedMarketSignal": "Sản lượng khách du lịch quốc tế đạt 19.54 Triệu lượt.",
+      "merchantProblem": "(Giả định phân tích) Cần khảo sát kiểm chứng mức độ sẵn sàng và nhu cầu chấp nhận thanh toán số của các tiểu thương du lịch.",
+      "businessProblem": "(Giả định phân tích) Cần khảo sát kiểm chứng mức độ sẵn sàng và nhu cầu chấp nhận thanh toán số của các tiểu thương du lịch.",
+      "paymentImplication": "Triển khai SmartPOS chấp nhận đa thẻ quốc tế kết hợp mã VietQR Global và DCC chuyển đổi ngoại tệ linh hoạt.",
+      "relevantPaymentSolution": "Triển khai SmartPOS chấp nhận đa thẻ quốc tế kết hợp mã VietQR Global và DCC chuyển đổi ngoại tệ linh hoạt.",
+      "relevantSolution": "Triển khai SmartPOS chấp nhận đa thẻ quốc tế kết hợp mã VietQR Global và DCC chuyển đổi ngoại tệ linh hoạt.",
+      "opportunity": "Triển khai SmartPOS chấp nhận đa thẻ quốc tế kết hợp mã VietQR Global và DCC chuyển đổi ngoại tệ linh hoạt.",
+      "targetPartnerType": "Chuỗi khách sạn, khu nghỉ dưỡng, nhà hàng F&B du lịch, trung tâm mua sắm và spa.",
+      "commercialRationale": "Tăng giá trị giỏ hàng trung bình của du khách quốc tế và tối ưu doanh thu phí giao dịch cho đối tác thanh toán.",
+      "payooSolutionRelevance": "Tăng giá trị giỏ hàng trung bình của du khách quốc tế và tối ưu doanh thu phí giao dịch cho đối tác thanh toán.",
+      "payooRelevance": "Tăng giá trị giỏ hàng trung bình của du khách quốc tế và tối ưu doanh thu phí giao dịch cho đối tác thanh toán.",
+      "commercialRelevance": "HIGH",
+      "priority": "P1_HIGH",
+      "opportunityType": "POTENTIAL_OPPORTUNITY",
+      "confidence": "MEDIUM",
+      "confidenceLevel": "MEDIUM",
+      "recommendedNextAction": "VALIDATE khảo sát nhu cầu thanh toán thực tế của các hộ kinh doanh du lịch trước khi đầu tư hạ tầng.",
+      "recommendedMonitoring": [
+        "VALIDATE khảo sát nhu cầu thanh toán thực tế của các hộ kinh doanh du lịch trước khi đầu tư hạ tầng."
+      ],
+      "triggerEventIds": [
+        "EVT-20261129-074"
+      ],
+      "supportingEventIds": [
+        "EVT-20261129-074"
+      ],
+      "supportingFacts": [],
+      "supportingFactIds": [],
+      "supportingMarketPulseIds": [
+        "MP-07"
+      ],
+      "marketDrivers": [
+        "Sản lượng khách du lịch quốc tế đạt 19.54 Triệu lượt.",
+        "Tăng giá trị giỏ hàng trung bình của du khách quốc tế và tối ưu doanh thu phí giao dịch cho đối tác thanh toán."
+      ],
+      "merchantImpact": "(Giả định phân tích) Cần khảo sát kiểm chứng mức độ sẵn sàng và nhu cầu chấp nhận thanh toán số của các tiểu thương du lịch.",
+      "consumerImpact": "Người tiêu dùng tiếp cận phương thức thanh toán an toàn, minh bạch và thuận tiện.",
+      "affectedSegments": [
+        "Du lịch, Khách sạn & Bán lẻ Quốc tế"
+      ],
+      "risk": "Rủi ro thích ứng công nghệ và chi phí triển khai thiết bị ban đầu tại điểm bán.",
+      "riskFactors": [
+        "Rủi ro thích ứng công nghệ và chi phí triển khai thiết bị ban đầu tại điểm bán."
+      ],
+      "counterEvidence": [],
+      "evidenceReferences": [
+        {
+          "referenceId": "EVT-20261129-074",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://thoibaonganhang.vn/ke-chuyen-di-san-tai-chung-ket-huong-dan-vien-tai-nang-2026-cua-hoc-vien-ngan-hang-191383.html",
+          "canonicalUrl": "https://thoibaonganhang.vn/ke-chuyen-di-san-tai-chung-ket-huong-dan-vien-tai-nang-2026-cua-hoc-vien-ngan-hang-191383.html",
+          "publisher": "Thời báo Ngân hàng",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_077_2361ec43e8.html",
+          "evidenceSha256": "2361ec43e8b908b09acabff09c0a7089102eaeddbc3f588b270615d684903d0b",
+          "supportingQuote": "Sinh viên Lương Thị Thanh Huyền giới thiệu chủ đề “Hồn then - Âm vang đàn tính” tại vòng chung kết Cuộc thi do Khoa Quản trị kinh doanh, Học viện Ngân hàng tổ chức, với sự đồng hàn"
+        },
+        {
+          "referenceId": "MP-07",
+          "referenceType": "MARKET_PULSE_INDICATOR",
+          "indicatorName": "Khách quốc tế đến Việt Nam",
+          "currentValue": "19.54",
+          "unit": "Triệu lượt",
+          "observationPeriod": "2026-11-29",
+          "sourceUrl": "https://baodautu.vn/du-lich-viet-voi-bai-toan-thu-hut-khach-quoc-te-trong-chang-nuoc-rut-d744639.html",
+          "evidencePath": "",
+          "evidenceSha256": ""
+        }
+      ]
+    },
+    {
+      "radarId": "RADAR-02",
+      "opportunityId": "OPP-02",
+      "signalTitle": "Dịch vụ Trả góp 0% cho Bán lẻ Giá trị cao & Thiết bị Thông minh",
+      "sector": "Bán lẻ Giá trị cao, Điện máy & Xe điện",
+      "paymentDomain": "Bán lẻ Giá trị cao, Điện máy & Xe điện",
+      "targetSegment": "Chuỗi bán lẻ điện máy, showroom xe máy điện, trường đào tạo và dịch vụ chăm sóc sức khỏe.",
+      "actualMarketSignal": "Mặt bằng lãi suất tiền gửi 12 tháng 7.0%/năm và chi phí vốn thúc đẩy nhu cầu phân bổ chi tiêu trả góp.",
+      "marketSignal": "Mặt bằng lãi suất tiền gửi 12 tháng 7.0%/năm và chi phí vốn thúc đẩy nhu cầu phân bổ chi tiêu trả góp.",
+      "verifiedMarketSignal": "Mặt bằng lãi suất tiền gửi 12 tháng 7.0%/năm và chi phí vốn thúc đẩy nhu cầu phân bổ chi tiêu trả góp.",
+      "merchantProblem": "Khách hàng ngại chi trả các món hàng giá trị lớn một lần trong mùa mua sắm cuối năm.",
+      "businessProblem": "Khách hàng ngại chi trả các món hàng giá trị lớn một lần trong mùa mua sắm cuối năm.",
+      "paymentImplication": "Dịch vụ Trả góp 0% qua thẻ tín dụng liên kết đa ngân hàng trên thiết bị SmartPOS và cổng thanh toán trực tuyến.",
+      "relevantPaymentSolution": "Dịch vụ Trả góp 0% qua thẻ tín dụng liên kết đa ngân hàng trên thiết bị SmartPOS và cổng thanh toán trực tuyến.",
+      "relevantSolution": "Dịch vụ Trả góp 0% qua thẻ tín dụng liên kết đa ngân hàng trên thiết bị SmartPOS và cổng thanh toán trực tuyến.",
+      "opportunity": "Dịch vụ Trả góp 0% qua thẻ tín dụng liên kết đa ngân hàng trên thiết bị SmartPOS và cổng thanh toán trực tuyến.",
+      "targetPartnerType": "Chuỗi bán lẻ điện máy, showroom xe máy điện, trường đào tạo và dịch vụ chăm sóc sức khỏe.",
+      "commercialRationale": "Giúp khách hàng phân bổ dòng tiền hàng tháng mà không mất lãi tiền gửi, nâng cao tỷ lệ chốt đơn cho điểm bán.",
+      "payooSolutionRelevance": "Giúp khách hàng phân bổ dòng tiền hàng tháng mà không mất lãi tiền gửi, nâng cao tỷ lệ chốt đơn cho điểm bán.",
+      "payooRelevance": "Giúp khách hàng phân bổ dòng tiền hàng tháng mà không mất lãi tiền gửi, nâng cao tỷ lệ chốt đơn cho điểm bán.",
+      "commercialRelevance": "HIGH",
+      "priority": "P1_HIGH",
+      "opportunityType": "POTENTIAL_OPPORTUNITY",
+      "confidence": "MEDIUM",
+      "confidenceLevel": "MEDIUM",
+      "recommendedNextAction": "VALIDATE kiểm chứng nhu cầu trả góp tại các chuỗi bán lẻ thiết bị gia dụng và xe điện.",
+      "recommendedMonitoring": [
+        "VALIDATE kiểm chứng nhu cầu trả góp tại các chuỗi bán lẻ thiết bị gia dụng và xe điện."
+      ],
+      "triggerEventIds": [
+        "EVT-20261129-002",
+        "EVT-20261129-055",
+        "EVT-20261129-042",
+        "EVT-20261129-083",
+        "EVT-20261129-021",
+        "EVT-20261129-118"
+      ],
+      "supportingEventIds": [
+        "EVT-20261129-002",
+        "EVT-20261129-055",
+        "EVT-20261129-042",
+        "EVT-20261129-083",
+        "EVT-20261129-021",
+        "EVT-20261129-118"
+      ],
+      "supportingFacts": [],
+      "supportingFactIds": [],
+      "supportingMarketPulseIds": [
+        "MP-03"
+      ],
+      "marketDrivers": [
+        "Mặt bằng lãi suất tiền gửi 12 tháng 7.0%/năm và chi phí vốn thúc đẩy nhu cầu phân bổ chi tiêu trả góp.",
+        "Giúp khách hàng phân bổ dòng tiền hàng tháng mà không mất lãi tiền gửi, nâng cao tỷ lệ chốt đơn cho điểm bán."
+      ],
+      "merchantImpact": "Khách hàng ngại chi trả các món hàng giá trị lớn một lần trong mùa mua sắm cuối năm.",
+      "consumerImpact": "Người tiêu dùng tiếp cận phương thức thanh toán an toàn, minh bạch và thuận tiện.",
+      "affectedSegments": [
+        "Bán lẻ Giá trị cao, Điện máy & Xe điện"
+      ],
+      "risk": "Rủi ro thích ứng công nghệ và chi phí triển khai thiết bị ban đầu tại điểm bán.",
+      "riskFactors": [
+        "Rủi ro thích ứng công nghệ và chi phí triển khai thiết bị ban đầu tại điểm bán."
+      ],
+      "counterEvidence": [],
+      "evidenceReferences": [
+        {
+          "referenceId": "EVT-20261129-002",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/agribank-vua-giam-manh-lai-suat-tiet-kiem-co-ky-han-giam-toi-31-diem-188261129095940422.chn",
+          "canonicalUrl": "https://cafef.vn/agribank-vua-giam-manh-lai-suat-tiet-kiem-co-ky-han-giam-toi-31-diem-188261129095940422.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_002_63db79c98c.html",
+          "evidenceSha256": "63db79c98c51598c04fa2600465ad4f67fb6dbc9860b8ae056a15d1779982f24",
+          "supportingQuote": "Theo biểu lãi suất huy động được cập nhật, Ngân hàng Nông nghiệp và Phát triển Nông thôn Việt Nam (Agribank) đã giảm mạnh lãi suất tiền gửi trực tuyến dành cho khách hàng cá nhân."
+        },
+        {
+          "referenceId": "EVT-20261129-055",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/gia-vang-tuan-toi-lieu-da-phuc-hoi-co-duoc-duy-tri-188261129074705366.chn",
+          "canonicalUrl": "https://cafef.vn/gia-vang-tuan-toi-lieu-da-phuc-hoi-co-duoc-duy-tri-188261129074705366.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_058_45260c319d.html",
+          "evidenceSha256": "45260c319df478d6dd8720e476396af8eff265c0a7027b305b3e44af470a07a7",
+          "supportingQuote": "Giá vàng trải qua một đợt bán tháo mạnh trước khi phục hồi đáng kể trong tuần giao dịch rút ngắn do kỳ nghỉ Lễ Tạ ơn tại Mỹ."
+        },
+        {
+          "referenceId": "EVT-20261129-042",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/gia-vang-hom-nay-29-11-tru-vung-tren-nguong-3600-usd-ounce-188261129085011612.chn",
+          "canonicalUrl": "https://cafef.vn/gia-vang-hom-nay-29-11-tru-vung-tren-nguong-3600-usd-ounce-188261129085011612.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_045_09a8336f8d.html",
+          "evidenceSha256": "09a8336f8dfd5fc3034352c6510a704c6b9a5c8b6f4436ddd9ba3df535d9a136",
+          "supportingQuote": "Giá vàng thế giới hồi phục mạnh vào phiên cuối tuần nhờ được hỗ trợ bởi hoạt động mua vào khi giá giảm, nhu cầu vàng vật chất tại Trung Quốc cải thiện và đồng USD suy yếu trong một"
+        },
+        {
+          "referenceId": "EVT-20261129-083",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/nghich-canh-xang-dau-mien-tay-tiet-lo-chieu-bai-thoat-chet-188261129075400273.chn",
+          "canonicalUrl": "https://cafef.vn/nghich-canh-xang-dau-mien-tay-tiet-lo-chieu-bai-thoat-chet-188261129075400273.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_086_a6c0538640.html",
+          "evidenceSha256": "a6c053864004802fbf8c2f5d5bdc12c0a76e255a1f2e1683075c5840333a9227",
+          "supportingQuote": "Thống kê của ngành công thương cho thấy, tại Vĩnh Long, trong 10 tháng của năm 2026, có 28 cửa hàng xăng dầu dừng hoạt động."
+        },
+        {
+          "referenceId": "EVT-20261129-021",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://thoibaotaichinhvietnam.vn/gia-vang-hom-nay-ngay-29-11-vang-mieng-vang-nhan-tang-tai-mot-so-thuong-hieu-207695.html",
+          "canonicalUrl": "https://thoibaotaichinhvietnam.vn/gia-vang-hom-nay-ngay-29-11-vang-mieng-vang-nhan-tang-tai-mot-so-thuong-hieu-207695.html",
+          "publisher": "Thời báo Tài chính Việt Nam",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_022_df35c28bb3.html",
+          "evidenceSha256": "df35c28bb33ac4fbd5f1268215c88c6023f2a0407b4cbe3943721002b0ee1ce3",
+          "supportingQuote": "Giá vàng thế giới được niêm yết ở mức 3.655 USD/ounce, không thay đổi so với sáng hôm trước."
+        },
+        {
+          "referenceId": "EVT-20261129-118",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/ngay-29-11-gui-duoi-100-trieu-dong-ky-han-9-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261128230855111.chn",
+          "canonicalUrl": "https://cafef.vn/ngay-29-11-gui-duoi-100-trieu-dong-ky-han-9-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261128230855111.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_121_0b69060982.html",
+          "evidenceSha256": "0b69060982db3a401922994abac04952945e5c34b9244c86b92f66b11155962f",
+          "supportingQuote": "Gửi tại quầy: VPBank có lãi suất cao nhất Theo biểu lãi suất đang áp dụng, VPBank niêm yết lãi suất tiền gửi tại quầy kỳ hạn 9 tháng ở mức 6,3%/năm đối với khoản tiền gửi dưới 1 tỷ"
+        },
+        {
+          "referenceId": "MP-03",
+          "referenceType": "MARKET_PULSE_INDICATOR",
+          "indicatorName": "Lãi suất tiền gửi 12T cao nhất",
+          "currentValue": "7.0",
+          "unit": "%/năm",
+          "observationPeriod": "2026-11-29",
+          "sourceUrl": "https://cafef.vn/agribank-vua-giam-manh-lai-suat-tiet-kiem-co-ky-han-giam-toi-31-diem-188261129095940422.chn",
+          "evidencePath": "",
+          "evidenceSha256": ""
+        }
+      ]
+    },
+    {
+      "radarId": "RADAR-03",
+      "opportunityId": "OPP-03",
+      "signalTitle": "Theo dõi Thanh khoản Thị trường Ngoại hối Liên ngân hàng & Hạ tầng Năng lượng",
+      "sector": "Thị trường Ngoại hối Liên ngân hàng & Hạ tầng Năng lượng",
+      "paymentDomain": "Thị trường Ngoại hối Liên ngân hàng & Hạ tầng Năng lượng",
+      "targetSegment": "Không áp dụng đối tác thương mại trung gian thanh toán bán lẻ.",
+      "actualMarketSignal": "Hoạt động điều tiết can thiệp ngoại hối của NHNN và kế hoạch đầu tư lưới điện hạ tầng EVN.",
+      "marketSignal": "Hoạt động điều tiết can thiệp ngoại hối của NHNN và kế hoạch đầu tư lưới điện hạ tầng EVN.",
+      "verifiedMarketSignal": "Hoạt động điều tiết can thiệp ngoại hối của NHNN và kế hoạch đầu tư lưới điện hạ tầng EVN.",
+      "merchantProblem": "Các giao dịch buôn ngoại tệ liên ngân hàng và vốn đầu tư hạ tầng quốc gia không phát sinh giao dịch thanh toán bán lẻ.",
+      "businessProblem": "Các giao dịch buôn ngoại tệ liên ngân hàng và vốn đầu tư hạ tầng quốc gia không phát sinh giao dịch thanh toán bán lẻ.",
+      "paymentImplication": "Không phát triển giải pháp thanh toán bán lẻ; giữ vai trò theo dõi thanh khoản hệ thống.",
+      "relevantPaymentSolution": "Không phát triển giải pháp thanh toán bán lẻ; giữ vai trò theo dõi thanh khoản hệ thống.",
+      "relevantSolution": "Không phát triển giải pháp thanh toán bán lẻ; giữ vai trò theo dõi thanh khoản hệ thống.",
+      "opportunity": "Không phát triển giải pháp thanh toán bán lẻ; giữ vai trò theo dõi thanh khoản hệ thống.",
+      "targetPartnerType": "Không áp dụng đối tác thương mại trung gian thanh toán bán lẻ.",
+      "commercialRationale": "Sàng lọc minh bạch để không lãng phí nguồn lực tiếp thị và kinh doanh vào các sự kiện phi thương mại.",
+      "payooSolutionRelevance": "Sàng lọc minh bạch để không lãng phí nguồn lực tiếp thị và kinh doanh vào các sự kiện phi thương mại.",
+      "payooRelevance": "Sàng lọc minh bạch để không lãng phí nguồn lực tiếp thị và kinh doanh vào các sự kiện phi thương mại.",
+      "commercialRelevance": "NONE",
+      "priority": "P3_MONITOR_ONLY",
+      "opportunityType": "NO_DIRECT_OPPORTUNITY",
+      "confidence": "HIGH",
+      "confidenceLevel": "HIGH",
+      "recommendedNextAction": "MONITOR tiếp tục theo dõi diễn biến thanh khoản tiền đồng để đánh giá mặt bằng lãi suất chung.",
+      "recommendedMonitoring": [
+        "MONITOR tiếp tục theo dõi diễn biến thanh khoản tiền đồng để đánh giá mặt bằng lãi suất chung."
+      ],
+      "triggerEventIds": [
+        "EVT-20261129-062",
+        "EVT-20261129-133"
+      ],
+      "supportingEventIds": [
+        "EVT-20261129-062",
+        "EVT-20261129-133"
+      ],
+      "supportingFacts": [],
+      "supportingFactIds": [],
+      "supportingMarketPulseIds": [
+        "MP-01",
+        "MP-08"
+      ],
+      "marketDrivers": [
+        "Hoạt động điều tiết can thiệp ngoại hối của NHNN và kế hoạch đầu tư lưới điện hạ tầng EVN.",
+        "Sàng lọc minh bạch để không lãng phí nguồn lực tiếp thị và kinh doanh vào các sự kiện phi thương mại."
+      ],
+      "merchantImpact": "Các giao dịch buôn ngoại tệ liên ngân hàng và vốn đầu tư hạ tầng quốc gia không phát sinh giao dịch thanh toán bán lẻ.",
+      "consumerImpact": "Người tiêu dùng tiếp cận phương thức thanh toán an toàn, minh bạch và thuận tiện.",
+      "affectedSegments": [
+        "Thị trường Ngoại hối Liên ngân hàng & Hạ tầng Năng lượng"
+      ],
+      "risk": "Rủi ro thích ứng công nghệ và chi phí triển khai thiết bị ban đầu tại điểm bán.",
+      "riskFactors": [
+        "Rủi ro thích ứng công nghệ và chi phí triển khai thiết bị ban đầu tại điểm bán."
+      ],
+      "counterEvidence": [],
+      "evidenceReferences": [
+        {
+          "referenceId": "EVT-20261129-062",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://cafef.vn/vua-phat-hanh-160-ty-dong-trai-phieu-lai-suat-12-nam-vesco-doi-mat-ap-luc-tai-chinh-ra-sao-188261129003626144.chn",
+          "canonicalUrl": "https://cafef.vn/vua-phat-hanh-160-ty-dong-trai-phieu-lai-suat-12-nam-vesco-doi-mat-ap-luc-tai-chinh-ra-sao-188261129003626144.chn",
+          "publisher": "CafeF / VCCorp",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_065_48d4d6114d.html",
+          "evidenceSha256": "48d4d6114d54c36152e334be115fa4b20c3ec46b6ed0166b11c45e1f022094de",
+          "supportingQuote": "CTCP Dịch vụ Điện tử Việt (VESCO) vừa công bố hoàn tất phát hành lô trái phiếu mã VSBL12601 với tổng giá trị 160 tỷ đồng."
+        },
+        {
+          "referenceId": "EVT-20261129-133",
+          "referenceType": "NEWS_EVENT",
+          "sourceUrl": "https://nguoiquansat.vn/ngay-mai-29-11-nha-may-o-to-trung-quoc-dau-tien-tai-viet-nam-chinh-thuc-khanh-thanh-330642.html",
+          "canonicalUrl": "https://nguoiquansat.vn/ngay-mai-29-11-nha-may-o-to-trung-quoc-dau-tien-tai-viet-nam-chinh-thuc-khanh-thanh-330642.html",
+          "publisher": "Tạp chí Người Quan Sát",
+          "publishedAt": "",
+          "evidencePath": "raw_evidence_store/snapshot_live_136_d13564f70c.html",
+          "evidenceSha256": "d13564f70cfc1be869b7c91a6f08490caa39e61bc744ecedfb32e52281d80f3d",
+          "supportingQuote": "Ngày 29/11, liên doanh Chery và Geleximco sẽ khánh thành nhà máy ô tô Omoda & Jaecoo vốn đầu tư 319 triệu USD tại Khu công nghiệp Hưng Phú - Tiền Hải, công suất 120.000 xe/năm."
+        },
+        {
+          "referenceId": "MP-01",
+          "referenceType": "MARKET_PULSE_INDICATOR",
+          "indicatorName": "Tỷ giá trung tâm USD/VND",
+          "currentValue": "25687",
+          "unit": "VND/USD",
+          "observationPeriod": "2026-11-29",
+          "sourceUrl": "https://vov.vn/thi-truong/ty-gia-usd-hom-nay-2911-ty-gia-trung-tam-o-muc-25687-dongusd-post1354022.vov",
+          "evidencePath": "",
+          "evidenceSha256": ""
+        }
+      ]
+    }
+  ],
+  "totalSignals": 3,
+  "verifiedOrEmergingOpportunitiesCount": 0,
+  "potentialOpportunitiesCount": 2,
+  "noDirectOpportunityCount": 1,
+  "commercialCoverage": "PRIORITY_PAYMENT_SECTORS_EVALUATED",
+  "modelProviderStatus": "MODEL_PROVIDER_AVAILABLE"
+}
