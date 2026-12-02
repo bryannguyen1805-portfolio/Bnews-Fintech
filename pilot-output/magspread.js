@@ -479,7 +479,7 @@
       const existingCoverImg = coverCol.querySelector('.v4-cover-img');
       const existingEditionId = coverCol.getAttribute('data-edition-id') || '';
       const existingEid = coverCol.querySelector('[data-open-event], [data-open-cover]')?.getAttribute('data-open-event') || '';
-      const targetEditionId = String(d.editionId || '');
+      const targetEditionId = String(state.data?.editionId || '');
       if (!(existingCoverImg && existingEditionId === targetEditionId && (!existingEid || existingEid === leadItem.eventId))) {
         const coverTitle = cs.editorialHeadline || leadItem.headline || leadItem.title;
         const coverSapo = cs.editorialSubheadline || leadItem.summary || cs.dek || '';
