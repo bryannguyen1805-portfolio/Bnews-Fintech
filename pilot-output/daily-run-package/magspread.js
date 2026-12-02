@@ -165,7 +165,7 @@
       });
     }
     try {
-      const resp = await fetch(`${ROOT_ASSET_BASE}edition-data.json`, { cache: 'default' });
+      const resp = await fetch(`${ROOT_ASSET_BASE}edition-data.json`, { cache: 'no-cache' });
       if (resp.ok) {
         return await resp.json();
       }
@@ -473,38 +473,46 @@
       `;
     }
 
-    // Cột giữa (50%): Bài đinh trang nhất (không ghi đè nếu đã SSR đúng eventId để giữ nguyên LCP & CLS = 0)
+    // Cột giữa (50%): Bài đinh trang nhất (chỉ giữ SSR khi khớp cả editionId lẫn eventId)
     const coverCol = $('#v4CoverCol');
     if (coverCol && leadItem) {
       const existingCoverImg = coverCol.querySelector('.v4-cover-img');
-      const existingEid = coverCol.querySelector('[data-open-event]')?.getAttribute('data-open-event');
-      if (!(existingCoverImg && existingEid === leadItem.eventId)) {
+      const existingEditionId = coverCol.getAttribute('data-edition-id') || '';
+      const existingEid = coverCol.querySelector('[data-open-event], [data-open-cover]')?.getAttribute('data-open-event') || '';
+      const targetEditionId = String(d.editionId || '');
+      if (!(existingCoverImg && existingEditionId === targetEditionId && (!existingEid || existingEid === leadItem.eventId))) {
         const coverTitle = cs.editorialHeadline || leadItem.headline || leadItem.title;
         const coverSapo = cs.editorialSubheadline || leadItem.summary || cs.dek || '';
         const coverImg = leadItem.imageUrl || cs.imageUrl;
-        const heroSrc = `${ROOT_ASSET_BASE}cover-hero.jpg`;
+        const heroSrc = `${ROOT_ASSET_BASE}cover-hero.jpg?v=${encodeURIComponent(targetEditionId || Date.now())}`;
         const categoryTxt = catLabel(leadItem.category || 'Ngân hàng');
         const srcTxt = sourceLabel(leadItem);
         const timeTxt = extractDateTimeReadable(leadItem);
 
+        coverCol.setAttribute('data-edition-id', targetEditionId);
         coverCol.innerHTML = `
           <article class="v4-cover-card">
-            <button type="button" class="v4-cover-img-btn" data-open-event="${esc(leadItem.eventId)}" aria-label="Đọc bài đinh: ${esc(coverTitle)}">
+            <button type="button" class="v4-cover-img-btn" data-open-cover="true" aria-label="Đọc bài đinh: ${esc(coverTitle)}">
               <img src="${esc(heroSrc)}" alt="${esc(coverTitle)}" class="v4-cover-img" loading="eager" fetchpriority="high" decoding="sync" width="680" height="383" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='${esc(coverImg || V4_FALLBACK_IMG)}'">
             </button>
             <div class="v4-cover-kicker">
               <span class="v4-crimson-tag">${esc(categoryTxt)} · Tiêu điểm</span>
             </div>
-            <h1 class="v4-cover-headline" data-open-event="${esc(leadItem.eventId)}">${esc(coverTitle)}</h1>
+            <h1 class="v4-cover-headline" data-open-cover="true">${esc(coverTitle)}</h1>
             <p class="v4-cover-sapo">${esc(coverSapo)}</p>
             <div class="v4-article-meta">
               <span>${esc(srcTxt)}</span>
               <span aria-hidden="true">·</span>
               <span class="v4-mono-time">${esc(timeTxt)}</span>
-              <button type="button" class="v4-read-inline-btn" data-open-event="${esc(leadItem.eventId)}">Đọc phân tích chi tiết &rarr;</button>
+              <button type="button" class="v4-read-inline-btn" data-open-cover="true">Đọc phân tích chi tiết &rarr;</button>
             </div>
           </article>
         `;
+      } else {
+        coverCol.querySelectorAll('[data-open-event]').forEach((el) => {
+          el.removeAttribute('data-open-event');
+          el.setAttribute('data-open-cover', 'true');
+        });
       }
     }
 
@@ -1431,9 +1439,68 @@
     deactivateTrap(drawer, restoreFocus);
   }
 
+  function openCoverStoryDrawer() {
+    const d = state.data || {};
+    const cs = d.editorialSections?.sec02_coverStory || {};
+    const leadId = cs.leadArticle?.eventId || cs.leadEventId || 'EVT-01';
+    const item = state.newsById[leadId] || cs.leadArticle || (d.eligibleNewsList || [])[0];
+    if (!item) return;
+
+    const title = cs.editorialHeadline || item.headline || item.title;
+    const sapo = cs.executiveSummary || cs.editorialSubheadline || cs.dek || item.summary || '';
+    const heroSrc = `${ROOT_ASSET_BASE}cover-hero.jpg?v=${encodeURIComponent(d.editionId || '')}`;
+    const quote = cs.supportingQuote || cs.editorialPullQuote || item.supportingQuote || '';
+
+    const blocks = [
+      { label: '00 · Tóm tắt điều hành phiên', text: sapo },
+      { label: '01 · Bối cảnh & Động thái chính', text: item.briefingContext || item.sectionB_context },
+      { label: '02 · Dữ kiện & Con số trọng tâm', text: item.briefingFacts || item.sectionA_whatHappened },
+      { label: '03 · Tác động thị trường', text: item.briefingPerspective || item.sectionC_whyItMatters },
+      { label: '04 · Hệ lụy & Góc nhìn doanh nghiệp', text: item.briefingImplication || item.sectionD_macroMicro },
+      { label: '05 · Liên hệ hạ tầng Fintech & Thanh toán', text: item.fintechRelevance || item.sectionE_fintechLens },
+      { label: '06 · Khuyến nghị hành động', text: item.sectionG_practicalTakeaway }
+    ].filter((b) => b.text && String(b.text).trim().length > 0);
+
+    const html = `
+      <span class="v4-crimson-tag">${esc(catLabel(item.category))} · Tiêu điểm phiên</span>
+      <h2 class="v4-drawer-title" id="v4DrawerTitle">${esc(title)}</h2>
+      <div class="v4-drawer-meta">
+        <span>Bài dẫn dắt: <strong>${esc(sourceLabel(item))}</strong> (${esc(item.eventId)})</span>
+        <span aria-hidden="true"> · </span>
+        <span class="v4-mono-time">${esc(extractDateTimeReadable(item))}</span>
+      </div>
+      ${imgTag(heroSrc, title, 'v4-drawer-img')}
+      ${quote ? `<blockquote class="v4-drawer-quote">“${esc(quote)}”</blockquote>` : ''}
+      ${blocks
+        .map(
+          (b) => `
+        <div class="v4-drawer-block">
+          <div class="v4-drawer-block-label">${esc(b.label)}</div>
+          <p class="v4-drawer-block-text">${esc(b.text)}</p>
+        </div>
+      `
+        )
+        .join('')}
+      <div class="v4-drawer-actions">
+        ${
+          item.sourceUrl
+            ? `<a href="${esc(item.sourceUrl)}" target="_blank" rel="noopener noreferrer" class="v4-btn-navy">Đọc bài gốc (${esc(sourceLabel(item))}) &nearr;</a>`
+            : ''
+        }
+        <button type="button" class="v4-read-inline-btn" data-open-event="${esc(item.eventId)}">Xem riêng bài ${esc(item.eventId)} &rarr;</button>
+      </div>
+    `;
+    openDrawer(`TIÊU ĐIỂM · ${d.editionNumber || 'Ấn bản mới'}`, html);
+  }
+
   function openArticleDrawer(eventId) {
     const item = state.newsById[eventId];
     if (!item) return;
+
+    const list = state.data?.eligibleNewsList || [];
+    const curIdx = list.findIndex((n) => n.eventId === eventId);
+    const prevItem = curIdx > 0 ? list[curIdx - 1] : null;
+    const nextItem = curIdx >= 0 && curIdx < list.length - 1 ? list[curIdx + 1] : null;
 
     const blocks = [
       { label: '01 · Bối cảnh & Động thái chính', text: item.briefingContext || item.sectionB_context },
@@ -1470,6 +1537,10 @@
             ? `<a href="${esc(item.sourceUrl)}" target="_blank" rel="noopener noreferrer" class="v4-btn-navy">Đọc bài gốc (${esc(sourceLabel(item))}) &nearr;</a>`
             : ''
         }
+        <div class="v4-drawer-nav-pair" style="display:flex;gap:12px;margin-top:8px;">
+          ${prevItem ? `<button type="button" class="v4-read-inline-btn" data-open-event="${esc(prevItem.eventId)}">&larr; ${esc(prevItem.eventId)}</button>` : ''}
+          ${nextItem ? `<button type="button" class="v4-read-inline-btn" data-open-event="${esc(nextItem.eventId)}">${esc(nextItem.eventId)} &rarr;</button>` : ''}
+        </div>
       </div>
     `;
     openDrawer(`${item.eventId} · Tóm tắt phân tích`, html);
@@ -2002,6 +2073,13 @@
 
   function bindGlobalEvents() {
     document.addEventListener('click', (e) => {
+      const coverTrigger = e.target.closest('[data-open-cover]');
+      if (coverTrigger) {
+        e.preventDefault();
+        openCoverStoryDrawer();
+        return;
+      }
+
       const eventTrigger = e.target.closest('[data-open-event]');
       if (eventTrigger) {
         e.preventDefault();

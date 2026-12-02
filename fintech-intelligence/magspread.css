@@ -3504,3 +3504,17 @@ html[data-theme="dark"] .v4-top-utility {
     width: 38%;
   }
 }
+
+@media (max-width: 760px) {
+  .v4-search-input,
+  .v4-nav-search-input,
+  .v4-nl-input,
+  input[type="search"],
+  input[type="email"] {
+    font-size: 16px !important;
+  }
+  .v4-drawer-close {
+    min-width: 44px;
+    min-height: 44px;
+  }
+}
