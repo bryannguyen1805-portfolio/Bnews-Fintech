@@ -135,7 +135,7 @@
   }
 
   function imgTag(src, alt, cls, isLcp = false) {
-    const safeSrc = src && /^https?:|^data:|^\./.test(src) ? src : V4_FALLBACK_IMG;
+    const safeSrc = src && /^https?:|^data:|^[./]/.test(src) ? src : V4_FALLBACK_IMG;
     const loadingAttr = isLcp ? 'loading="eager" fetchpriority="high" decoding="sync" width="800" height="450"' : 'loading="lazy" decoding="async"';
     return `<img src="${esc(safeSrc)}" alt="${esc(alt)}" class="${cls}" ${loadingAttr} referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='${V4_FALLBACK_IMG}'">`;
   }
