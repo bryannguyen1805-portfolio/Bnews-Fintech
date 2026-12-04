@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
 ensure_unique_images.py
-Ensures 40/40 unique, clean, HTTP-200 imageUrls across edition-data.json
-using Wikimedia Commons API fallback when duplicates or missing URLs are found.
+Ensures 40/40 unique, clean, copyright-safe, HTTP-200 imageUrls across edition-data.json
+using fine-grained topic matching + Wikimedia Commons API + 3-edition history deduplication.
 """
 import json
 import os
@@ -10,13 +10,23 @@ import urllib.parse
 import urllib.request
 
 TOPIC_QUERIES = [
-    (["xuất khẩu", "thủy sản", "cảng", "logistics", "container", "tàu"], "container port cargo ship"),
-    (["ai", "chip", "bán dẫn", "dữ liệu", "công nghệ", "ảo hóa", "phần mềm"], "artificial intelligence data center"),
-    (["tỷ giá", "usd", "nhnn", "omo", "ngoại tệ", "hoán đổi", "tiền tệ"], "central bank finance"),
-    (["vn-index", "chứng khoán", "cổ phiếu", "niêm yết", "trái phiếu", "phái sinh"], "stock exchange trading"),
-    (["xe điện", "ô tô", "vinfast", "cao tốc", "vành đai", "hạ tầng"], "electric vehicle highway bridge"),
-    (["bán lẻ", "tiêu dùng", "xăng", "vàng", "ocop"], "retail market commerce"),
-    (["ngân hàng", "lãi suất", "tín dụng", "cho vay"], "modern bank building"),
+    (["vàng", "gold", "trang sức", "kim loại quý"], "gold bullion bars finance"),
+    (["xăng", "dầu", "brent", "wti", "năng lượng"], "oil refinery energy"),
+    (["chip", "bán dẫn", "semiconductor", "semiexpo", "wafer"], "semiconductor microchip cleanroom"),
+    (["ai", "trí tuệ nhân tạo", "dữ liệu", "ảo hóa", "kvm", "an ninh mạng"], "artificial intelligence data center"),
+    (["xe điện", "ô tô", "vinfast", "ev", "aves"], "electric vehicle charging car"),
+    (["vành đai", "cao tốc", "cầu", "hạ tầng", "bt", "giao thông"], "highway bridge infrastructure"),
+    (["thủy sản", "cảng", "container", "xuất khẩu", "logistics", "tàu"], "container port cargo ship"),
+    (["tỷ giá", "usd", "nhnn", "omo", "ngoại tệ", "hoán đổi", "fed", "dxy"], "central bank currency finance"),
+    (["vn-index", "chứng khoán", "cổ phiếu", "niêm yết", "vnx", "phái sinh", "tự doanh"], "stock exchange trading"),
+    (["trái phiếu", "huy động vốn", "shs"], "financial chart corporate bond"),
+    (["mua nhà", "bất động sản", "nhà ở", "căn hộ"], "modern apartment architecture"),
+    (["lãi suất", "huy động", "cho vay", "tín dụng", "ngân hàng", "hdbank", "sacombank", "ocb", "seabank", "mbb"], "modern bank building"),
+    (["tài sản số", "mini app", "thanh toán số", "fintech", "ví điện tử"], "mobile payment smartphone"),
+    (["tín chỉ carbon", "xanh", "năng lượng tái tạo", "bền vững"], "solar wind green energy"),
+    (["du lịch", "khách quốc tế", "hàng không", "sân bay"], "international airport travel"),
+    (["ocop", "nông sản", "cà phê", "hồ tiêu", "lúa gạo"], "agriculture coffee harvest"),
+    (["bán lẻ", "tiêu dùng", "siêu thị", "thương mại điện tử"], "supermarket retail commerce"),
 ]
 
 EDITION_PATHS = [
@@ -24,6 +34,7 @@ EDITION_PATHS = [
     "/Users/quangtri/Documents/Bnews-Fintech/pilot-output/daily-run-package/edition-data.json",
     "/Users/quangtri/Documents/Bnews-Fintech/pilot-output/edition-data.json",
 ]
+HISTORY_FILE = "/Users/quangtri/Documents/Bnews-Fintech/pilot-output/daily-run-package/used_images_history.json"
 
 
 def pick_query(item):
@@ -34,7 +45,7 @@ def pick_query(item):
     return "financial business economy"
 
 
-def fetch_wikimedia_candidates(query, limit=12):
+def fetch_wikimedia_candidates(query, limit=15):
     url = (
         "https://commons.wikimedia.org/w/api.php?action=query&generator=search"
         f"&gsrsearch={urllib.parse.quote(query)}&gsrnamespace=6&gsrlimit={limit}"
@@ -53,12 +64,33 @@ def fetch_wikimedia_candidates(query, limit=12):
     return out
 
 
-def deduplicate_edition(path):
+def load_history():
+    if not os.path.exists(HISTORY_FILE):
+        return {}
+    try:
+        with open(HISTORY_FILE, "r", encoding="utf-8") as f:
+            return json.load(f)
+    except Exception:
+        return {}
+
+
+def save_history(ed_id, urls):
+    hist = load_history()
+    hist[ed_id] = list(urls)
+    # Keep only the 3 most recent editions
+    keys = list(hist.keys())[-3:]
+    trimmed = {k: hist[k] for k in keys}
+    with open(HISTORY_FILE, "w", encoding="utf-8") as f:
+        json.dump(trimmed, f, ensure_ascii=False, indent=2)
+
+
+def deduplicate_edition(path, recent_other_urls):
     if not os.path.exists(path):
         return None
     with open(path, "r", encoding="utf-8") as f:
         data = json.load(f)
 
+    ed_id = data.get("editionId", "UNKNOWN")
     items = data.get("eligibleNewsList", [])
     used = set()
     replaced = 0
@@ -66,7 +98,7 @@ def deduplicate_edition(path):
     for item in items:
         img = (item.get("imageUrl") or "").strip()
         base = img.split("?")[0]
-        if img and base not in used:
+        if img and base not in used and base not in recent_other_urls:
             used.add(base)
             continue
 
@@ -74,17 +106,19 @@ def deduplicate_edition(path):
         candidates = fetch_wikimedia_candidates(query)
         chosen = None
         for cand in candidates:
-            if cand not in used:
+            if cand not in used and cand not in recent_other_urls:
                 chosen = cand
                 break
         if not chosen:
-            for cand in fetch_wikimedia_candidates("financial business city skyline", limit=20):
-                if cand not in used:
+            for cand in fetch_wikimedia_candidates("financial business city skyline", limit=25):
+                if cand not in used and cand not in recent_other_urls:
                     chosen = cand
                     break
+        if not chosen and img and base not in used:
+            chosen = img
         if chosen:
             item["imageUrl"] = chosen
-            used.add(chosen)
+            used.add(chosen.split("?")[0])
             replaced += 1
 
     with open(path, "w", encoding="utf-8") as f:
@@ -94,12 +128,28 @@ def deduplicate_edition(path):
         with open(js_path, "w", encoding="utf-8") as f:
             f.write("window.__BNEWS_EDITION_DATA__ = " + json.dumps(data, ensure_ascii=False) + ";\n")
 
-    return len(used), len(items), replaced
+    return ed_id, len(used), len(items), replaced, used
 
 
 if __name__ == "__main__":
+    hist = load_history()
+    primary_ed_id = None
+    primary_used = set()
     for p in EDITION_PATHS:
-        res = deduplicate_edition(p)
+        if os.path.exists(p):
+            with open(p, "r", encoding="utf-8") as f:
+                primary_ed_id = json.load(f).get("editionId", "UNKNOWN")
+            break
+    recent_other = set()
+    for k, urls in hist.items():
+        if k != primary_ed_id:
+            recent_other.update(urls)
+
+    for p in EDITION_PATHS:
+        res = deduplicate_edition(p, recent_other)
         if res:
-            uniq, total, rep = res
+            ed_id, uniq, total, rep, used = res
+            primary_used = used
             print(f"{p}: {uniq}/{total} unique (replaced {rep})")
+    if primary_ed_id and primary_used:
+        save_history(primary_ed_id, primary_used)
