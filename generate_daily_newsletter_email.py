@@ -432,6 +432,9 @@ def build_newsletter_html(data: dict) -> str:
               <div style="margin-top: 10px; font-size: 10px; color: #9CA3AF;">
                 © 2026 Bryan Nguyen FinTech Intelligence. Tổng hợp từ nguồn báo chí chính thống Việt Nam &amp; quốc tế.
               </div>
+              <div style="margin-top: 8px; padding-top: 8px; border-top: 1px solid #E5E7EB; font-size: 10px; color: #9CA3AF; line-height: 1.45;">
+                <strong>Tuyên bố miễn trừ trách nhiệm:</strong> Bản tin phục vụ mục đích nghiên cứu vĩ mô, hạ tầng thanh toán số và thông tin doanh nghiệp; không cấu thành lời khuyên đầu tư tài chính hay khuyến nghị giao dịch chứng khoán.
+              </div>
             </td>
           </tr>
 
