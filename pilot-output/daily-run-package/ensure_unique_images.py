@@ -29,12 +29,15 @@ TOPIC_QUERIES = [
     (["bán lẻ", "tiêu dùng", "siêu thị", "thương mại điện tử"], "supermarket retail commerce"),
 ]
 
+_PKG_DIR = os.path.dirname(os.path.abspath(__file__))
+_ROOT_DIR = os.path.abspath(os.path.join(_PKG_DIR, "..", ".."))
+
 EDITION_PATHS = [
-    "/Users/quangtri/Documents/Bnews-Fintech/fintech-intelligence/edition-data.json",
-    "/Users/quangtri/Documents/Bnews-Fintech/pilot-output/daily-run-package/edition-data.json",
-    "/Users/quangtri/Documents/Bnews-Fintech/pilot-output/edition-data.json",
+    os.path.join(_ROOT_DIR, "fintech-intelligence", "edition-data.json"),
+    os.path.join(_PKG_DIR, "edition-data.json"),
+    os.path.join(_ROOT_DIR, "pilot-output", "edition-data.json"),
 ]
-HISTORY_FILE = "/Users/quangtri/Documents/Bnews-Fintech/pilot-output/daily-run-package/used_images_history.json"
+HISTORY_FILE = os.path.join(_PKG_DIR, "used_images_history.json")
 
 
 def pick_query(item):
