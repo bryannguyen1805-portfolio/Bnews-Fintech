@@ -271,6 +271,10 @@ def main():
     if os.path.exists(nl_script):
         subprocess.run([sys.executable, nl_script], check=True)
 
+    # Auto-sync EVIDENCE_INDEX.json & logs/content-quality-audit.json
+    import sync_edition_audit
+    sync_edition_audit.sync_all(ROOT_DIR)
+
     print(f"🎉 Completed Cloud Daily Edition {ed_num_str} ({ed_id})!")
 
 
