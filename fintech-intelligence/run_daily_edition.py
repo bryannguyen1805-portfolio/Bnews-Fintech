@@ -269,6 +269,11 @@ def main():
                     shutil.copy2(src, dst)
             print(f"   - Đã lưu bản local staging tại: {target_dir}")
 
+    # Auto-sync EVIDENCE_INDEX.json & logs/content-quality-audit.json
+    sync_audit_script = os.path.join(workspace_root, "pilot-output/daily-run-package/sync_edition_audit.py")
+    if os.path.exists(sync_audit_script):
+        subprocess.run([sys.executable, sync_audit_script], cwd=workspace_root, check=True)
+
     # Step 4 [Production Safety Gate]: Auto Git Push DISABLED by default
     print("\n📌 [BƯỚC 4/4 - RELEASE GOVERNANCE GATE] Kiểm tra quyền phát hành Production...")
     if not git_push_allowed:
