@@ -1,0 +1,369 @@
+=== ARTICLE 21 ===
+CAT: MACRO_MONETARY | PUB: Thời báo Tài chính Việt Nam | TS: 2026-12-15T08:46:45+07:00
+ORIG_HL: Tỷ giá USD hôm nay 15/12: DXY tiến sát ngưỡng 106 điểm, kỳ vọng ECB tăng lãi suất khó nâng đỡ đồng Euro
+URL: https://thoibaotaichinhvietnam.vn/ty-gia-usd-hom-nay-15-12-dxy-tien-sat-nguong-106-diem-ky-vong-ecb-tang-lai-suat-kho-nang-do-dong-euro-208513.html
+SUMMARY: Sáng 15/12, tỷ giá trung tâm giảm 3 đồng, xuống 25.701 đồng, USD ngân hàng và tự do cùng giảm. Chỉ số DXY tăng 0,41% lên 105,96 điểm. Triển vọng Fed tiếp tục thắt chặt chính sách tiền tệ gây áp lực lên đồng Euro, khiến đồng tiền này đối mặt nguy cơ giảm tháng thứ tư liên tiếp, bất chấp kỳ vọng ECB tăng lãi suất.
+BODY (2500 chars):
+Thời báo Tài chính Việt Nam trên (TBTCO) - Sáng 15/12, tỷ giá trung tâm giảm 3 đồng, xuống 25.701 đồng, USD ngân hàng và tự do cùng giảm. Chỉ số DXY tăng 0,41% lên 105,96 điểm. Triển vọng Fed tiếp tục thắt chặt chính sách tiền tệ gây áp lực lên đồng Euro, khiến đồng tiền này đối mặt nguy cơ giảm tháng thứ tư liên tiếp, bất chấp kỳ vọng ECB tăng lãi suất. a a Sao chép liên kết --> --> Thị trường trong nước Sáng 15/12, tỷ giá trung tâm do Ngân hàng Nhà nước công bố ở mức 25.701 đồng, giảm 3 đồng so với phiên trước và vẫn neo vùng cao. Tỷ giá tham khảo tại Cục Quản lý ngoại hối cũng điều chỉnh tương ứng.
+Với biên độ 5%, tỷ giá USD tại các ngân hàng thương mại được phép giao dịch trong khoảng 24.415,95 - 26.986,05 VND/USD.
+Trên thị trường tự do, tỷ giá USD giao dịch quanh 26.200 - 26.250 VND/USD, giảm 120 đồng chiều mua và 110 đồng chiều bán so với lần điều chỉnh gần nhất.
+Khảo sát sáng 15/12 cho thấy, tỷ giá các ngoại tệ chủ chốt tại các ngân hàng thương mại đồng loạt giảm, trong đó đồng bảng Anh ghi nhận mức giảm mạnh nhất.
+Cụ thể, tỷ giá USD tại Vietcombank mua vào - bán ra ở mức 25.770 - 26.180 VND/USD, cùng giảm 60 đồng ở cả hai chiều. Tại BIDV, tỷ giá USD mua vào - bán ra ở mức 25.810 - 26.190 VND/USD, cùng giảm 40 đồng ở cả hai chiều.
+Diễn biến tỷ giá USD, EUR, GBP, JPY, CNY tại Vietcombank , BIDV sáng ngày 15/12 như sau:
+Biến động tỷ giá ngoại tệ so với phiên trước. Đồ họa: Ánh Tuyết.
+Trên thị trường quốc tế, chỉ số DXY - thước đo sức mạnh đồng USD so với rổ 6 đồng tiền chủ chốt (EUR, JPY, GBP, CAD, SEK, CHF) - tăng đáng kể 0,41% lên 105,96 điểm.
+Chỉ số DXY nhanh chóng lấy lại đà tăng sau phiên điều chỉnh giảm cuối tuần trước, vươn lên mức cao nhất trong 21 tháng và tiến sát ngưỡng 106 điểm quan trọng.
+Thị trường đang chờ đợi loạt dữ liệu kinh tế Mỹ, bao gồm báo cáo việc làm hàng tuần của ADP, chỉ số giá sản xuất (PPI), chỉ số sản xuất Empire State của bang New York, dữ liệu dòng vốn quốc tế (TIC) và báo cáo hàng tuần về dự trữ dầu thô của Viện Dầu khí Mỹ (API).
+Bên cạnh đó, phát biểu của các quan chức Cục Dự trữ Liên bang Mỹ (Fed) Michelle Bowman và John Williams cũng sẽ được giới đầu tư đặc biệt quan tâm.
+Các chuyên gia của ngân hàng Deutsche Bank (Đức) dự báo Fed sẽ tiếp tục tăng lãi suất thêm tổng cộng 50 điểm cơ bản vào đầu năm 2027, thông qua hai đợt tăng, mỗi đợt 25 điểm cơ bản vào tháng 1 và tháng 3.
+Triển vọng kinh tế Mỹ khả quan tiếp tục củng cố khả năng Fed thắt chặt chính sách tiền tệ, trong khi lạm phát theo chỉ số giá chi tiêu tiêu dùng c
+
+=== ARTICLE 22 ===
+CAT: MACRO_MONETARY | PUB: Tạp chí Người Quan Sát | TS: 2026-12-15T00:01:01+07:00
+ORIG_HL: Thiết lập kỷ lục chưa từng có trong lịch sử, một lĩnh vực của Việt Nam đạt mốc 564,7 tỷ USD sau 11 tháng
+URL: https://nguoiquansat.vn/thiet-lap-ky-luc-chua-tung-co-trong-lich-su-mot-linh-vuc-cua-viet-nam-dat-moc-564-7-ty-usd-sau-11-thang-333422.html
+SUMMARY: Trong 11 tháng năm 2026, kim ngạch xuất khẩu hàng hóa của Việt Nam đạt 564,7 tỷ USD, lập kỷ lục lịch sử; Bắc Ninh, TP.HCM và Phú Thọ dẫn đầu cả nước.
+BODY (2500 chars):
+Trong 11 tháng năm 2026, kim ngạch xuất khẩu hàng hóa của Việt Nam đạt 564,7 tỷ USD, lập kỷ lục lịch sử; Bắc Ninh, TP.HCM và Phú Thọ dẫn đầu cả nước.
+Theo thống kê của Cục Hải quan, tổng kim ngạch xuất nhập khẩu hàng hóa của Việt Nam trong 11 tháng năm 2026 đạt trên 1.137 tỷ USD, tăng 35,2% so với cùng kỳ năm 2025. Con số này đã vượt khoảng 207 tỷ USD so với quy mô 930 tỷ USD của cả năm 2025, cho thấy hoạt động thương mại hàng hóa tiếp tục tăng trưởng mạnh.
+Đáng chú ý, ba địa phương có quy mô xuất nhập khẩu lớn nhất cả nước gồm Bắc Ninh, TP.HCM và Phú Thọ đạt tổng kim ngạch trên 600 tỷ USD, chiếm gần 53% tổng kim ngạch xuất nhập khẩu của cả nước trong 11 tháng.
+Trong đó, Bắc Ninh tiếp tục giữ vị trí dẫn đầu với 231,34 tỷ USD. Địa phương này ghi nhận kim ngạch xuất khẩu 114,46 tỷ USD và nhập khẩu 116,88 tỷ USD.
+Đứng thứ hai là TP.HCM với tổng kim ngạch xuất nhập khẩu đạt 195,33 tỷ USD, bao gồm 92,98 tỷ USD xuất khẩu và 102,35 tỷ USD nhập khẩu. Phú Thọ xếp thứ ba với 173,8 tỷ USD, trong đó xuất khẩu đạt 86,27 tỷ USD và nhập khẩu đạt 87,60 tỷ USD.
+Một điểm đáng chú ý là cả ba địa phương dẫn đầu đều ghi nhận nhập siêu trong 11 tháng năm nay. Cụ thể, Bắc Ninh nhập siêu 2,42 tỷ USD, TP.HCM nhập siêu 9,37 tỷ USD và Phú Thọ nhập siêu 1,34 tỷ USD. Trong nhóm này, TP.HCM có mức nhập siêu lớn nhất.
+Không chỉ nổi bật về quy mô xuất nhập khẩu, Phú Thọ còn gây chú ý với tốc độ tăng trưởng xuất khẩu vượt trội, qua đó tạo ra sự thay đổi đáng kể trên bảng xếp hạng các địa phương có kim ngạch xuất khẩu lớn nhất cả nước.
+Như vậy, 5 địa phương dẫn đầu gồm Bắc Ninh, TP.HCM, Phú Thọ, Hải Phòng và Thái Nguyên đạt tổng kim ngạch xuất khẩu gần 378,1 tỷ USD, chiếm khoảng 67% tổng kim ngạch xuất khẩu hàng hóa của cả nước trong 11 tháng năm 2026.
+Xét trên quy mô xuất nhập khẩu, sau ba địa phương dẫn đầu, Hải Phòng đạt 93,42 tỷ USD, Hà Nội đạt 80,43 tỷ USD, Ninh Bình đạt 64,48 tỷ USD, Thái Nguyên đạt 61,2 tỷ USD và Đồng Nai đạt 57,98 tỷ USD. Tây Ninh cũng ghi nhận tổng kim ngạch xuất nhập khẩu 33,08 tỷ USD.
+Đáng chú ý, Hà Nội ghi nhận mức nhập siêu 39,25 tỷ USD, cao nhất trong nhóm các địa phương được thống kê.
+Ở nhóm địa phương có tổng kim ngạch xuất nhập khẩu trên 10 tỷ USD, Hưng Yên đạt 18,79 tỷ USD, Quảng Ninh đạt 14,57 tỷ USD, Đồng Tháp đạt 14,21 tỷ USD và Nghệ An đạt 10,68 tỷ USD.
+Trong khi đó, một số địa phương có quy mô xuất nhập khẩu dưới 10 tỷ USD gồm Đà Nẵng đạt 9,07 tỷ USD, Lâm Đồng đạt 4,9 tỷ USD, Gia Lai đạt 4,5 tỷ USD, Đắk Lắk đạt 4,3 tỷ USD và Khánh Hòa đạt 3,9 tỷ USD.
+
+=== ARTICLE 23 ===
+CAT: MACRO_MONETARY | PUB: CafeBiz / VCCorp | TS: 2026-12-15T09:29:00+07:00
+ORIG_HL: 20 địa phương tăng trưởng 2 con số năm 2026: Nơi nào cao nhất?
+URL: https://cafebiz.vn/20-dia-phuong-tang-truong-2-con-so-nam-2026-noi-nao-cao-nhat-176261215084947637.chn
+SUMMARY: Theo ước tính của Cục Thống kê (Bộ Tài chính), cả nước có 20/34 tỉnh, thành phố đạt mức tăng trưởng GRDP hai con số (từ 10% trở lên) cho cả năm 2026.
+BODY (2361 chars):
+Theo ước tính của Cục Thống kê (Bộ Tài chính), cả nước có 20/34 tỉnh, thành phố đạt mức tăng trưởng GRDP hai con số (từ 10% trở lên) cho cả năm 2026.
+Trong đó, Quảng Ninh giữ vị trí dẫn đầu với mức tăng trưởng 13,19%. Xếp thứ hai là Bắc Ninh với 12,67%, tiếp theo là Hải Phòng đạt 12,48%. Hà Tĩnh đứng thứ tư với 11,79%, Hưng Yên xếp thứ năm với 11,56%.
+Quảng Ninh dẫn đầu về tăng trưởng 2 con số năm 2026 với 13,19%.
+Các vị trí tiếp theo trong top 10 là Ninh Bình (11,40%), Khánh Hòa (11,30%), Đà Nẵng (11,29%), Đồng Nai (11,13%) và Thái Nguyên (11,12%).
+Như vậy, đáng chú ý là hai đầu tàu kinh tế là Hà Nội và TP.HCM đều có màn nước rút ấn tượng để vượt ngưỡng 10%. Nếu như trong 9 tháng đầu năm, tăng trưởng của Hà Nội và TP.HCM đều nằm dưới ngưỡng 10% (lần lượt đạt 8,85% và 9,06%), thì sang quý IV, TP. Hà Nội bứt phá lên vị trí thứ 3 cả nước với mức tăng ước đạt 13,65%, kéo tăng trưởng cả năm lên 10,26% (xếp thứ 14/34). Tương tự, TP.HCM ước tăng 12,12% trong quý IV đưa mức tăng cả năm cán mốc 10,12% (xếp thứ 16/34).
+Ở nhóm 14 địa phương tăng trưởng dưới hai con số, nhiều tỉnh cũng ghi nhận nhịp cải thiện tích cực trong quý 4/2026 để đạt mức tăng cả năm trên 9% như Lào Cai (9,80%), Quảng Trị (9,52%), Lâm Đồng (9,39%), Gia Lai (9,30%), Quảng Ngãi (9,18%) và TP. Cần Thơ (9,01%). Sơn La là địa phương có mức tăng trưởng cả năm thấp nhất cả nước với 7,17%, dù quý IV đã tăng tốc lên 10,82%.
+Tính riêng quý IV/2026, Quảng Ninh cũng dẫn đầu cả nước về tốc độ phát triển GRDP, ước đạt 15,07%. Đứng thứ hai là Đà Nẵng với 13,93%, tiếp đến là Hà Nội đạt 13,65%, Đồng Nai đạt 13,57% và Bắc Ninh đạt 13,53%.
+Các địa phương tiếp theo trong top 10 gồm Huế (13,39%), Thanh Hóa (13,32%), Hải Phòng (12,95%), Quảng Trị (12,84%) và Hưng Yên (12,36%).
+Đáng chú ý, Hà Nội và Đà Nẵng có tốc độ tăng trưởng quý IV cao, lần lượt đạt 13,65% và 13,93%, nhưng mức tăng trưởng cả năm chỉ đạt 10,26% và 11,29%.
+Trong khi đó, Hà Tĩnh có mức tăng trưởng quý IV là 10,20% nhưng tốc độ tăng trưởng cả năm đạt 11,79%, đứng thứ tư toàn quốc.
+Theo nhận định của các chuyên gia, động lực tăng trưởng ở nhiều địa phương không chỉ đến từ việc mở rộng sản xuất mà còn từ các dự án mới, sự gia tăng công suất, thu hút đầu tư và khả năng kết nối thị trường. Trong đó, công nghiệp chế biến, chế tạo tiếp tục giữ vai trò quan trọng, bên cạnh đầu tư hạ tầng, thương mại, du lịch và dịch vụ.
+
+=== ARTICLE 24 ===
+CAT: MACRO_MONETARY | PUB: CafeBiz / VCCorp | TS: 2026-12-15T09:18:00+07:00
+ORIG_HL: Doanh nghiệp đông công nhân nhất TPHCM thưởng Tết ra sao?
+URL: https://cafebiz.vn/doanh-nghiep-dong-cong-nhan-nhat-tphcm-thuong-tet-ra-sao-176261215085228562.chn
+SUMMARY: Công ty PouYuen Việt Nam dành 1.000 tỷ đồng thưởng Tết Đinh Mùi 2027 cho hơn 40.000 công nhân. Nhiều doanh nghiệp khác tại TPHCM cũng dành hàng tỷ đồng để thưởng Tết cho người lao động. Ngoài ra doanh nghiệp còn hỗ trợ chi phí đi lại, tăng lương đầu năm...
+BODY (2500 chars):
+Công ty PouYuen Việt Nam dành 1.000 tỷ đồng thưởng Tết Đinh Mùi 2027 cho hơn 40.000 công nhân. Nhiều doanh nghiệp khác tại TPHCM cũng dành hàng tỷ đồng để thưởng Tết cho người lao động. Ngoài ra doanh nghiệp còn hỗ trợ chi phí đi lại, tăng lương đầu năm...
+PouYuen là công ty chuyên gia công giày xuất khẩu, hiện có hơn 41.000 lao động. Trong giai đoạn phát triển, công ty này được ghi nhận có tới 100.000 công nhân.
+Ngày 14/12, trao đổi với PV Tiền Phong, ông Củ Phát Nghiệp - Chủ tịch Công đoàn Công ty TNHH PouYuen Việt Nam - cho biết, doanh nghiệp đã sớm công bố kế hoạch thưởng Tết và các chính sách chăm lo người lao động dịp Tết Nguyên đán 2027.
+Theo đó, PouYuen dự kiến chi khoảng 1.000 tỷ đồng thưởng Tết cho công nhân, người lao động. Mức thưởng được chia thành 8 bậc, căn cứ vào thời gian làm việc thực tế tại công ty. Người làm việc chưa đủ một năm được tính thưởng theo tỷ lệ số tháng làm việc; từ đủ một năm đến dưới hai năm được thưởng một tháng lương.
+Công nhân PouYuen được thưởng Tết cao nhất là 2,2 tháng lương.
+Với người lao động có thâm niên từ 2 năm đến dưới 3 năm, mức thưởng là 1,2 tháng lương; từ 3 năm đến dưới 5 năm là 1,4 tháng lương; từ 5 năm đến dưới 7 năm là 1,6 tháng lương. Những người gắn bó từ 7 năm đến dưới 10 năm được thưởng 1,9 tháng lương; từ 10 năm đến dưới 12 năm nhận 2,1 tháng lương. Mức cao nhất 2,2 tháng lương dành cho công nhân có thâm niên từ đủ 12 năm trở lên.
+Công ty Nidec Việt Nam dành hàng tỷ đồng thưởng Tết công nhân.
+Tại Công ty TNHH Nidec Việt Nam (Khu Công nghệ cao TPHCM), mức thưởng Tết của công nhân được tính bằng 1,1 tháng lương. Nhân viên thời vụ được hỗ trợ 1 triệu đồng/người. Công ty Nidec Việt Nam có khoảng 20.000 lao động trên cả nước, riêng tại TPHCM có hơn 3.500 cán bộ, người lao động.
+Ngoài ra, Nidec Việt Nam còn thưởng thêm 300.000 đồng/ngày đối với người lao động đi làm trong những ngày nghỉ Tết. Công ty còn tổ chức tiệc tất niên, tặng quà và xe đưa đón công nhân về quê cũng nằm trong kế hoạch.
+Trong khi đó, Công ty TNHH Việt Nam Samho (xã Bình Mỹ) đã công bố kế hoạch thưởng Tết 2027 từ giữa tháng 11. Công ty dự kiến tặng quà Tết cho hơn 8.300 người lao động vào ngày 16 tháng Chạp. Người làm việc đủ một năm được thưởng một tháng lương cơ bản và phụ cấp đặc biệt; người làm việc dưới một năm được tính thưởng theo số tháng làm việc thực tế.
+Công ty TNHH Kỹ nghệ cửa Ý Á Châu sẽ chi tiền thưởng Tết từ 8,5-16,5 triệu đồng/công nhân, cùng phần quà tết trị giá 700.000 đồng. Mỗi công nhân còn được hỗ trợ 500.000 đồng 
+
+=== ARTICLE 25 ===
+CAT: MACRO_MONETARY | PUB: CafeBiz / VCCorp | TS: 2026-12-15T08:29:00+07:00
+ORIG_HL: EVN còn hơn 17.500 tỷ chưa tính vào giá điện, người dân có phải trả thêm?
+URL: https://cafebiz.vn/evn-con-hon-17500-ty-chua-tinh-vao-gia-dien-nguoi-dan-co-phai-tra-them-176261215065012737.chn
+SUMMARY: Luật Điện lực sửa đổi cho phép phân bổ các khoản chi phí hợp lý, hợp lệ chưa được bù đắp đầy đủ vào giá bán lẻ điện bình quân. Đối chiếu với thực tế hiện nay, Tập đoàn Điện lực Việt Nam (EVN) còn hơn 17.500 tỷ đồng chưa hạch toán vào giá thành điện. Liệu người dân có phải trả thêm tiền điện để bù đắp khoản chi phí này?
+BODY (2500 chars):
+Luật Điện lực sửa đổi cho phép phân bổ các khoản chi phí hợp lý, hợp lệ chưa được bù đắp đầy đủ vào giá bán lẻ điện bình quân. Đối chiếu với thực tế hiện nay, Tập đoàn Điện lực Việt Nam (EVN) còn hơn 17.500 tỷ đồng chưa hạch toán vào giá thành điện. Liệu người dân có phải trả thêm tiền điện để bù đắp khoản chi phí này?
+Thủ tướng vừa giao Bộ Công Thương chủ trì xây dựng 7 văn bản hướng dẫn thi hành Luật Điện lực sửa đổi. Trong đó, nội dung về phân bổ chi phí vào giá bán lẻ điện bình quân được giao cụ thể hóa tại nghị định về giá điện và các lĩnh vực liên quan, trình Chính phủ trước ngày 20/3/2027.
+Một trong những điểm mới của Luật Điện lực sửa đổi vừa được Quốc hội thông qua là Nhà nước có cơ chế bù đắp chi phí hợp lý trong trường hợp giá bán điện chưa kịp điều chỉnh.
+Cùng với đó, Điều 52 sửa đổi quy định giá bán lẻ điện phải phản ánh và điều chỉnh kịp thời theo biến động thực tế của các thông số đầu vào, bảo đảm bù đắp chi phí hợp lý, hợp lệ, bao gồm cả việc phân bổ những khoản chi phí chưa được tính toán, bù đắp trong giá bán lẻ điện bình quân.
+Đặc biệt, luật yêu cầu các khoản chi phí chưa được tính toán, bù đắp phải được kiểm toán độc lập. Các quy định này có hiệu lực từ ngày 1/6/2027.
+Việc phân bổ các khoản chi phí chưa được bù đắp vào giá điện từng gây nhiều tranh luận khi Bộ Công Thương đề xuất cơ chế xử lý khoản lỗ lũy kế gần 45.000 tỷ đồng của EVN.
+Còn 17.506,6 tỷ đồng chi phí chưa hạch toán vào giá thành sản xuất, kinh doanh điện. Ảnh: EVNCPC.
+Theo Bộ Công Thương, nguyên nhân là năm 2022 và 2023, giá than, khí và nhiều nhiên liệu đầu vào tăng mạnh trong khi giá bán điện chưa được điều chỉnh tương ứng.
+Sau khi ghi nhận lợi nhuận đột biến trong năm 2025 và lãi thêm hơn 8.600 tỷ đồng trong nửa đầu năm nay, EVN đã xóa hết khoản lỗ lũy kế. Tuy nhiên, EVN cho biết, tính đến hết năm 2025, còn 17.506,6 tỷ đồng chi phí chưa được hạch toán vào giá thành, bao gồm chênh lệch tỷ giá chưa được ghi nhận và thanh toán cho các nhà máy điện từ năm 2021 đến 2025.
+Chênh lệch tỷ giá là một trong những khoản chi phí được Chính phủ cho phép phân bổ vào giá bán lẻ điện bình quân.
+Theo Nghị định 72 năm 2025, được sửa đổi, bổ sung bởi Nghị định 278 năm 2026, các khoản này bao gồm chênh lệch tỷ giá chưa được phân bổ và chênh lệch tỷ giá chưa được ghi nhận.
+Khi lập phương án giá điện, EVN phải thuyết minh số dư chi phí dự kiến phân bổ trong năm, đồng thời đánh giá tác động đến khách hàng.
+Chuyên gia năng lượng Nguyễn Huy Hoạch cho rằng, chênh lệch tỷ giá là chi phí tương đối 
+
+=== ARTICLE 26 ===
+CAT: RETAIL_CONSUMER | PUB: Báo VietNamNet | TS: 2026-12-15T05:50:00+07:00
+ORIG_HL: Việt Nam chi hơn 1 tỷ USD nhập khẩu rau quả từ Mỹ
+URL: https://vietnamnet.vn/viet-nam-lan-dau-chi-hon-1-ty-usd-nhap-khau-rau-qua-tu-my-2585009.html
+SUMMARY: Trong 11 tháng năm 2026, Việt Nam nhập khẩu hơn 1 tỷ USD rau quả từ Mỹ, tăng gần 72% so với cùng kỳ năm ngoái. Đây là mức cao kỷ lục trong lịch sử nhập khẩu rau quả từ thị trường này.
+BODY (1935 chars):
+Trong 11 tháng năm 2026, Việt Nam nhập khẩu hơn 1 tỷ USD rau quả từ Mỹ, tăng gần 72% so với cùng kỳ năm ngoái. Đây là mức cao kỷ lục trong lịch sử nhập khẩu rau quả từ thị trường này.
+Theo số liệu thống kê của Cục Hải quan, trong 11 tháng năm 2026, kim ngạch nhập khẩu rau quả của Việt Nam từ Mỹ đạt 1,02 tỷ USD, tăng mạnh so với mức 593,5 triệu USD của cùng kỳ năm ngoái.
+Đáng chú ý, dù chưa kết thúc năm 2026, số tiền nước ta chi mua rau quả từ thị trường Mỹ đã vượt gần 120 triệu USD so với cả năm 2025, chính thức xác lập kỷ lục mới.
+Những năm gần đây, kim ngạch nhập khẩu rau quả từ thị trường này liên tục tăng mạnh. Nếu năm 2024, Việt Nam chi gần 544 triệu USD nhập khẩu rau quả từ Mỹ thì sang năm 2025, con số này tăng lên 900,5 triệu USD, tương đương mức tăng gần 66%.
+Trái cây nhập khẩu được bày bán nhiều trong các siêu thị. Ảnh: Nam Khánh Đến nay, chỉ sau hai năm, kim ngạch nhập khẩu mặt hàng này từ Mỹ đã tăng gần gấp đôi, lần đầu tiên vượt mốc 1 tỷ USD.
+Trong 11 tháng năm nay, cả nước chi 3,33 tỷ USD nhập khẩu rau quả các loại. Như vậy, riêng nguồn cung từ Mỹ chiếm khoảng 30,7%, tương đương gần 1/3 tổng kim ngạch nhập khẩu của cả nước.
+Rau quả cũng là một trong 5 nhóm hàng có kim ngạch nhập khẩu từ Mỹ vượt con số 1 tỷ USD/mỗi mặt hàng trong 11 tháng năm 2026.
+Ở chiều xuất khẩu, Mỹ là một trong những thị trường tiêu thụ rau quả của Việt Nam với kim ngạch xuất khẩu đạt 618,8 triệu USD trong 11 tháng qua.
+Tính chung cả hai chiều xuất nhập khẩu, thương mại rau quả giữa Việt Nam và Mỹ đạt gần 1,64 tỷ USD. Trong đó, nước ta nhập siêu khoảng 401 triệu USD, với kim ngạch nhập khẩu cao gấp gần 1,65 lần kim ngạch xuất khẩu.
+Đáng chú ý, mức tăng nhập khẩu từ Mỹ không chỉ thể hiện ở tổng kim ngạch mà còn cho thấy thị trường này ngày càng chiếm tỷ trọng lớn trong nguồn cung rau quả cho Việt Nam. Trong 11 tháng năm 2026, Mỹ là thị trường cung cấp rau quả lớn thứ hai cho Việt Nam, sau Trung Quốc, với tỷ trọng 30,7%.
+
+=== ARTICLE 27 ===
+CAT: RETAIL_CONSUMER | PUB: Thời báo Ngân hàng | TS: 2026-12-15T08:10:39+07:00
+ORIG_HL: Giá vàng thế giới liên tục 'điệp khúc' tăng, giảm
+URL: https://thoibaonganhang.vn/gia-vang-the-gioi-lien-tuc-diep-khuc-tang-giam-192157.html
+SUMMARY: Tính đến 7h30 sáng nay (15/12), giá vàng giao ngay tăng 11,675 USD, giao dịch ở 3.677,655 USD/oz; trong khi giá vàng tương lai tháng 2 tăng 8,02 USD lên 3.697,62 USD/oz.
+BODY (2500 chars):
+Giá vàng thế giới mất mốc 3.700 USD/oz trước sức ép từ đồng USD Giá vàng tuần tới: Kỳ vọng phục hồi đan xen với sức ép từ triển vọng lãi suất Giá vàng thế giới lấy lại đà tăng sau tuần giao dịch đầy biến động
+Giá vàng giảm khoảng 2% trong phiên giao dịch ngày thứ Hai (14/12) khi đồng USD mạnh gây sức ép lên kim loại quý, trong khi lo ngại lạm phát do giá năng lượng tăng củng cố kỳ vọng Cục Dự trữ Liên bang Mỹ (Fed) sẽ duy trì lãi suất ở mức cao.
+Tính đến cuối phiên hôm qua, giá vàng giao ngay giảm 1,8%, xuống 3.663,18 USD/oz, sau khi có thời điểm giảm 2% trong phiên. Trước đó, kim loại quý này đã chạm mức thấp nhất trong một tuần vào phiên giao dịch ngày thứ Sáu. Giá vàng tương lai tháng 2 chốt phiên giảm 1,4%, xuống 3.689,60 USD/oz.
+Như vậy, có thể thấy giá vàng trong vòng 1 tuần qua liên tục theo 'điệp khúc' tăng, giảm.
+Ngày 7/12, giá vàng ở mức 3.786,51 USD/oz, kim loại quý có nhịp bứt phá lên đỉnh 3.853,87 USD/oz trong phiên thứ Tư (9/12) trước khi đảo chiều lao dốc mạnh sau khi Cục Dự trữ Liên bang Mỹ (Fed) nâng lãi suất thêm 0,25 điểm phần trăm lên biên độ 4,00% - 4,25% và phát tín hiệu thắt chặt thêm ít nhất hai lần nữa trong năm 2027. Áp lực bán tăng vọt sau báo cáo lạm phát Mỹ tháng 11 (CPI toàn phần ở mức 3,7%, CPI lõi tăng lên 2,9%) cùng chỉ số USD Index vượt mốc 105 điểm tiến sát đỉnh 21 tháng, đẩy giá vàng rơi xuống đáy tuần 3.640,90 USD/oz trong phiên thứ Sáu (11/12). Đầu tuần mới (14/12), giá vàng giao ngay tăng 14,550 USD, giao dịch ở 3.746,605USD/oz.
+Ông Peter Grant, Phó Chủ tịch kiêm chiến lược gia cấp cao về kim loại tại Zaner Metals, cho biết: “Chỉ số USD thiết lập mức cao mới trong hơn 20 tháng, cùng với kỳ vọng Fed tiếp tục duy trì lập trường thắt chặt chính sách tiền tệ khi thị trường đang định giá khả năng có thêm ít nhất hai đợt nâng lãi suất trong năm 2027. Tất cả những yếu tố này đang tạo sức ép đáng kể lên giá vàng ngay từ đầu tuần”.
+Đồng USD duy trì gần mức cao nhất trong 21 tháng, khiến vàng trở nên đắt đỏ hơn đối với người mua nắm giữ các đồng tiền khác. Trong khi đó, giá dầu tăng hơn 1% khi các cuộc tấn công mới tại Trung Đông làm gia tăng lo ngại của giới đầu tư.
+Giá năng lượng tăng có thể làm trầm trọng thêm áp lực lạm phát khi các doanh nghiệp chuyển phần chi phí gia tăng sang người tiêu dùng, qua đó củng cố kỳ vọng Fed sẽ duy trì lãi suất ở mức cao trong thời gian dài hơn.
+Fed đã nâng lãi suất vào ngày thứ Tư tuần trước và phát tín hiệu tiếp tục thắt chặt chính sách tiền tệ trong năm tới. Theo công cụ FedWatch của CME, t
+
+=== ARTICLE 28 ===
+CAT: RETAIL_CONSUMER | PUB: Thời báo Ngân hàng | TS: 2026-12-15T09:33:09+07:00
+ORIG_HL: Nâng tầm thương hiệu cà phê: Phải bắt đầu từ vùng nguyên liệu
+URL: https://thoibaonganhang.vn/nang-tam-thuong-hieu-ca-phe-phai-bat-dau-tu-vung-nguyen-lieu-192165.html
+SUMMARY: Dù kim ngạch xuất khẩu cà phê Việt Nam đã chạm mốc kỷ lục 8,5 tỷ USD trong niên vụ 2025-2026, tỷ trọng cà phê nhân thô vẫn áp đảo khiến giá trị gia tăng dễ tổn thương trước biến động giá toàn cầu. Bài toán xây dựng thương hiệu và nâng tầm giá trị không th
+BODY (2500 chars):
+Cần giải bài toán chuyên nghiệp hóa vùng nguyên liệu theo hướng liên kết chuỗi giá trị. Ảnh: Anh Đức
+Nghịch lý sản lượng lớn và áp lực nâng giá trị
+Việt Nam tiếp tục khẳng định vị thế cường quốc xuất khẩu cà phê, đặc biệt ở phân khúc Robusta khi chiếm hơn 90% tổng sản lượng cả nước. Theo số liệu tổng kết niên vụ 2025–2026 của Hiệp hội Cà phê - Ca cao Việt Nam (VICOFA), sản lượng cà phê cả nước ước đạt gần 1,9 triệu tấn, đưa kim ngạch xuất khẩu chạm mốc kỷ lục khoảng 8,5 tỷ USD. Tuy nhiên, bóc tách cơ cấu xuất khẩu cho thấy một thực tế đáng suy ngẫm: cà phê nhân thô vẫn chiếm tới khoảng 1,65 triệu tấn (tương đương gần 7 tỷ USD), trong khi tỷ lệ sản lượng đưa vào chế biến sâu mới dừng ở mức khoảng 15%.
+Hệ quả của sự phụ thuộc vào xuất khẩu thô thể hiện rõ trong bức tranh 11 tháng năm 2026: dù khối lượng xuất khẩu tăng tới 18,3% so với cùng kỳ (đạt khoảng 1,7 triệu tấn), kim ngạch thu về lại giảm 5,4% (còn 7,54 tỷ USD) do giá cà phê nhân thế giới điều chỉnh. Lợi thế dẫn đầu về sản lượng rõ ràng chưa đồng nghĩa với quyền chi phối giá trị trong chuỗi cung ứng toàn cầu. Khi hạt cà phê Việt Nam phần lớn vẫn xuất đi dưới dạng nguyên liệu đầu vào cho các tập đoàn rang xay quốc tế, dư địa giá trị gia tăng từ chế biến sâu và thương hiệu vẫn đang bị bỏ ngỏ.
+Một trong những nguyên nhân cốt lõi nằm ở cách tiếp cận vùng nguyên liệu. Nếu vùng trồng chỉ được coi là nơi cung cấp sản lượng thô với phương thức canh tác manh mún, doanh nghiệp rất khó tạo ra sự khác biệt về hương vị và câu chuyện sản phẩm. Ngược lại, khi vùng nguyên liệu được tổ chức bài bản, gắn với tiêu chuẩn canh tác bền vững, quy trình thu hái đồng đều và truy xuất nguồn gốc minh bạch, đây sẽ trở thành nền tảng cốt lõi để định vị các dòng sản phẩm có giá trị cao hơn.
+Ông Lê Minh Cường, CEO Công ty TNHH Thương mại và Dịch vụ HSDC cho biết, phát triển hệ thống phân phối là một mắt xích quan trọng để nâng tầm giá trị cà phê. Tuy nhiên, thực tế hiện nay cho thấy nhiều doanh nghiệp tham gia chuỗi phân phối, đặc biệt ở mảng dịch vụ ăn uống (F&B), thường đặt nặng bài toán hiệu quả kinh doanh ngắn hạn hơn là đầu tư truyền tải những giá trị đặc trưng của hạt cà phê.
+Nhận định này chỉ ra một điểm nghẽn lớn trong tư duy làm thương hiệu. Cà phê không đơn thuần là một loại hàng hóa tiêu dùng, mà là kết tinh của điều kiện thổ nhưỡng, khí hậu, giống cây trồng và kỹ thuật sơ chế. Một ly cà phê tại điểm bán F&B sẽ mang lại trải nghiệm và mức định giá hoàn toàn khác nếu người tiêu dùng được biết rõ nguồn gốc hạt cà phê từ vù
+
+=== ARTICLE 29 ===
+CAT: RETAIL_CONSUMER | PUB: Báo VietNamNet | TS: 2026-12-15T09:26:00+07:00
+ORIG_HL: Bộ Công Thương muốn chấm dứt Quỹ bình ổn giá xăng dầu
+URL: https://vietnamnet.vn/bo-cong-thuong-muon-cham-dut-quy-binh-on-gia-xang-dau-2585255.html
+SUMMARY: Bộ Công Thương vừa đề xuất chấm dứt việc trích lập, chi sử dụng Quỹ bình ổn giá xăng dầu. Các doanh nghiệp phải chuyển nộp số dư quỹ, thực hiện kiểm toán và quyết toán theo thời hạn quy định.
+BODY (2500 chars):
+Bộ Công Thương vừa đề xuất chấm dứt việc trích lập, chi sử dụng Quỹ bình ổn giá xăng dầu. Các doanh nghiệp phải chuyển nộp số dư quỹ, thực hiện kiểm toán và quyết toán theo thời hạn quy định.
+Nội dung trên được nêu tại dự thảo lần thứ 16 (ngày 8/12) Nghị định về kinh doanh xăng dầu đang được Bộ Công Thương lấy ý kiến góp ý.
+Cụ thể, ở điều khoản chuyển tiếp, cơ quan soạn thảo của Bộ Công Thương đề xuất chấm dứt việc trích lập, chi sử dụng Quỹ bình ổn giá (BOG) xăng dầu để bình ổn giá kể từ ngày nghị định được ban hành, trừ trường hợp trích lập quỹ để hoàn trả ngân sách nhà nước.
+Việc quản lý số dư quỹ, đối chiếu, kiểm toán, quyết toán và xử lý các nghĩa vụ tài chính phát sinh trước thời điểm nghị định có hiệu lực vẫn phải tiếp tục thực hiện.
+So với dự thảo lần thứ 15 (ngày 28/10), phương án mới đã thay đổi thời điểm chấm dứt trích lập, chi sử dụng quỹ (trừ nguồn chi tạm ứng cho quỹ từ nguồn tăng thu ngân sách trung ương năm 2025 theo Nghị quyết 69 ngày 27/3/2026). Thay vì ấn định từ ngày 1/1/2027, dự thảo lần thứ 16 đề xuất áp dụng từ thời điểm nghị định mới được ban hành.
+Đối với nguồn quỹ trích lập từ giá bán xăng dầu, dự thảo nêu rõ thương nhân đầu mối đang hoạt động phải chốt số dư tính đến hết ngày liền kề trước ngày nghị định có hiệu lực. Trong vòng 30 ngày kể từ ngày nghị định có hiệu lực, doanh nghiệp phải chuyển nộp toàn bộ số dư dương vào tài khoản do Bộ Tài chính mở tại Kho bạc Nhà nước.
+Bộ Công Thương đề xuất chấm dứt việc trích lập, chi sử dụng Quỹ bình ổn giá (BOG) xăng dầu. Chậm nhất 9 tháng kể từ ngày nghị định có hiệu lực, doanh nghiệp có số dư dương hoặc âm phải thực hiện kiểm toán độc lập chuyên đề về Quỹ BOG xăng dầu kể từ khi phát sinh đến hết ngày liền kề trước ngày nghị định có hiệu lực, gửi báo cáo về Bộ Tài chính và Bộ Công Thương.
+Đối với nguồn Quỹ được tạm ứng từ ngân sách nhà nước theo Nghị quyết 69, thời hạn chuyển nộp và kiểm toán được đề xuất ngắn hơn.
+Theo đó, trong vòng 10 ngày kể từ ngày nghị định có hiệu lực, các doanh nghiệp đầu mối đang hoạt động phải chuyển nộp toàn bộ số dư nguồn Quỹ này đang lưu giữ tại tài khoản phong tỏa về tài khoản quản lý kinh phí tạm ứng do Bộ Công Thương quản lý.
+Doanh nghiệp có số dư dương hoặc âm phải thực hiện kiểm toán độc lập chuyên đề về Quỹ bình ổn giá xăng dầu tạm ứng từ nguồn ngân sách nhà nước và gửi báo cáo về hai bộ chậm nhất 3 tháng kể từ ngày nghị định có hiệu lực.
+Với doanh nghiệp đã bị thu hồi giấy phép kinh doanh xuất khẩu, nhập khẩu xăng dầu hoặc giấy xác nhận đủ điều kiện làm
+
+=== ARTICLE 30 ===
+CAT: RETAIL_CONSUMER | PUB: Báo VietNamNet | TS: 2026-12-15T08:53:00+07:00
+ORIG_HL: Giá xăng dầu hôm nay 15/12: Thế giới tăng, trong nước sắp điều chỉnh
+URL: https://vietnamnet.vn/gia-xang-dau-hom-nay-15-12-the-gioi-tang-trong-nuoc-dieu-chinh-2585278.html
+SUMMARY: Giá xăng dầu hôm nay (15/12) trên thị trường thế giới nhích nhẹ từ mức thấp nhất 4 tháng. Trong nước, giá xăng dầu sắp được điều chỉnh.
+BODY (2500 chars):
+Giá xăng dầu hôm nay (15/12) trên thị trường thế giới nhích nhẹ từ mức thấp nhất 4 tháng. Trong nước, giá xăng dầu sắp được điều chỉnh.
+Giá dầu quốc tế trong phiên giao dịch đầu tuần (14/12) được điều chỉnh nhích nhẹ.
+Chốt phiên giao dịch 14/12, theo Reuters, giá dầu Brent tăng 0,01%, lên mức 84,78 USD/thùng. Còn giá dầu tăng 0,32%, kết phiên ở mức 77,52 USD/thùng.
+Đầu phiên giao dịch hôm nay (15/12), giá dầu WTI đảo chiều đi xuống.
+Theo dữ liệu từ Oilprice, vào lúc 7h08' ngày 15/12 (giờ Việt Nam), giá dầu Brent vẫn được niêm yết ở mức 84,78 USD/thùng. Trong khi đó, giá dầu WTI được điều chỉnh xuống mức 77,25 USD/thùng, giảm 0,35% so với phiên liền trước.
+Giá của cả hai loại dầu chuẩn này đều giảm xuống mức thấp nhất kể từ tháng 8 trong phiên giao dịch cuối cùng của tuần trước.
+Thị trường dầu thô đang chịu tác động đồng thời từ nguy cơ gián đoạn nguồn cung, diễn biến địa chính trị và triển vọng tiêu thụ năng lượng toàn cầu.
+Nguy cơ gián đoạn nguồn cung tại Trung Đông đang hỗ trợ giá dầu. Báo cáo của Tổ chức Các nước xuất khẩu dầu mỏ (OPEC) công bố vào ngày 14/12 cho hay, Saudi Arabia, quốc gia xuất khẩu dầu lớn nhất thế giới, đã cắt giảm sản lượng hơn 10% trong tháng 11, trong bối cảnh các cuộc tấn công dữ dội nhằm vào tàu chở dầu quanh eo biển Hormuz tiếp tục diễn ra.
+Giá xăng dầu trong nước sắp được điều chỉnh. Ảnh: Tuấn Hùng Cũng trong ngày 14/12, hải quân Iran cho biết 5 tàu chở dầu đã bốc cháy tại khu vực này. Truyền thông nhà nước Iran đưa tin nước này cáo buộc các vụ việc trên có liên quan đến thủy lôi.
+Ông Dennis Kissler, Phó Chủ tịch cấp cao phụ trách giao dịch tại BOK Financial, cho rằng, giá dầu đang phục hồi một phần sau đợt giảm mạnh trong tuần trước. Tin tức về các cuộc tấn công nhằm vào cơ sở hạ tầng tại Saudi Arabia và một căn cứ không quân ở Kuwait cùng những diễn biến tại eo biển Hormuz, tiếp tục làm gia tăng lo ngại về an ninh nguồn cung.
+Theo Reuters, giới đầu tư đang theo dõi các động thái ngoại giao của Mỹ và những diễn biến chính trị tại Israel, trong bối cảnh kỳ vọng các bên có thể tìm kiếm giải pháp chấm dứt xung đột tại Trung Đông.
+Ngày 11/12, Tổng thống Mỹ Donald Trump cho biết, ông mong muốn đạt được các thỏa thuận nhằm chấm dứt xung đột giữa Mỹ và Iran, cũng như cuộc xung đột giữa Nga và Ukraine.
+Trước đó, ngày 10/12, tại Israel, cựu Tổng Tham mưu trưởng quân đội Gadi Eisenkot đã thay thế ông Benjamin Netanyahu đảm nhận vị trí Thủ tướng.
+Theo các nhà phân tích, phong cách lãnh đạo ôn hòa và thận trọng hơn của ông Gadi Eisenkot 
+
+=== ARTICLE 31 ===
+CAT: FINTECH_PAYMENT | PUB: CafeF / VCCorp | TS: 2026-12-14T17:10:00+07:00
+ORIG_HL: Để doanh nghiệp Việt không còn “mắc kẹt” ở những công đoạn giá trị thấp trong dự án tự động hóa: ViCore và lời giải làm chủ công nghệ AI trong nhà máy
+URL: https://cafef.vn/de-doanh-nghiep-viet-khong-con-mac-ket-o-nhung-cong-doan-gia-tri-thap-trong-du-an-tu-dong-hoa-vicore-va-loi-giai-lam-chu-cong-nghe-ai-trong-nha-may-188261214171054753.chn
+SUMMARY: 6 năm làm việc tại ABB Robotics Việt Nam, trực tiếp phụ trách kinh doanh mảng Robotics & Automation và có cơ hội tiếp xúc với nhiều nhà máy, ông Võ Khôi nhận ra một nghịch lý: doanh nghiệp tự động hóa Việt thường chỉ đảm nhận những phần việc nhỏ trong các dự án lớn, còn những hệ thống cốt lõi chủ yếu do nhà cung cấp nước ngoài thực hiện.
+BODY (2500 chars):
+Anh Nhi | 14-12-2026 - 17:10 PM | Kinh tế số
+6 năm làm việc tại ABB Robotics Việt Nam, trực tiếp phụ trách kinh doanh mảng Robotics & Automation và có cơ hội tiếp xúc với nhiều nhà máy, ông Võ Khôi nhận ra một nghịch lý: doanh nghiệp tự động hóa Việt thường chỉ đảm nhận những phần việc nhỏ trong các dự án lớn, còn những hệ thống cốt lõi chủ yếu do nhà cung cấp nước ngoài thực hiện.
+Trăn trở trước thực tế đó, năm 2023, ông rời môi trường tập đoàn quốc tế để cùng các cộng sự tại Viet Dynamic theo đuổi mục tiêu phát triển công nghệ riêng, góp phần nâng cao năng lực làm chủ công nghệ của doanh nghiệp trong nước.
+ViCore - nền tảng AI do Viet Dynamic phát triển nhằm giải quyết các bài toán trong sản xuất công nghiệp - là một trong ba giải pháp xuất sắc lọt vào vòng Chung khảo Giải thưởng Âu Lạc Grand Prize 2026 trị giá 26 tỷ đồng (tương đương 1 triệu USD), do Liên minh AI Âu Lạc khởi xướng, Tập đoàn FPT bảo trợ, nhằm tôn vinh những thành tựu AI do người Việt làm chủ, lan tỏa niềm tự hào về trí tuệ Việt Nam, đồng thời khuyến khích người Việt ở nhiều ngành nghề dấn thân nghiên cứu, phát triển và ứng dụng AI.
+Vì sao doanh nghiệp Việt vẫn “thua ngay trên sân nhà” trong các dự án tự động hóa?
+Khi các nhà máy mở rộng ứng dụng robot và hệ thống tự động hóa, yêu cầu đặt ra với doanh nghiệp cung cấp giải pháp cũng trở nên phức tạp hơn. Họ không chỉ cần chế tạo thiết bị hay thực hiện một công đoạn riêng lẻ, mà phải có khả năng thiết kế, kết nối và vận hành cả hệ thống, với sự phối hợp của cơ khí, điện, điều khiển, robot và phần mềm.
+Đây lại là khâu doanh nghiệp Việt còn gặp nhiều hạn chế: trong các dự án quy mô lớn, họ thường chỉ đảm nhận một số hạng mục, còn hệ thống cốt lõi chủ yếu do nhà cung cấp nước ngoài thực hiện. Với ông Khôi, điều đáng tiếc không chỉ là những cơ hội kinh doanh bị bỏ lỡ, mà còn là cơ hội để kỹ sư Việt tích lũy kinh nghiệm thiết kế hệ thống và phát triển công nghệ riêng. “Chúng ta đang thua ngay trên sân nhà, và mất luôn cơ hội tích lũy năng lực”, ông Khôi nhấn mạnh.
+Mong muốn trực tiếp xây dựng một doanh nghiệp có nền tảng kỹ thuật và tạo ra giá trị riêng đã khiến ông quyết định rời môi trường tập đoàn để gia nhập Viet Dynamic với vai trò đồng sáng lập vào năm 2023.
+Giải pháp của Viet Dynamic giúp phát hiện các lỗi bề mặt trên thước dây ngay tại dây chuyền. Ảnh: Viet Dynamic
+Những ngày đầu, công ty thiếu nhiều nguồn lực: thương hiệu chưa được biết đến, khách hàng trực tiếp còn ít, đội ngũ non trẻ, chuyên môn và quy trình vận hành vẫn cần hoàn thiệ
+
+=== ARTICLE 32 ===
+CAT: BANKING_CREDIT | PUB: Tạp chí Người Quan Sát | TS: 2026-12-15T08:55:01+07:00
+ORIG_HL: Cựu Tổng Giám đốc LPBank nhận nhiệm vụ mới tại PGBank
+URL: https://nguoiquansat.vn/cuu-tong-giam-doc-lpbank-nhan-nhiem-vu-moi-tai-pgbank-333459.html
+SUMMARY: Ông Phạm Doãn Sơn gia nhập Ngân hàng TMCP Bưu điện Liên Việt (LienVietPostBank), nay là LPBank từ năm 2008
+BODY (2500 chars):
+Ông Phạm Doãn Sơn gia nhập Ngân hàng TMCP Bưu điện Liên Việt (LienVietPostBank), nay là LPBank từ năm 2008
+Ngân hàng TMCP Thịnh vượng và Phát triển (PGBank - Mã: PGB ) vừa công bố Nghị quyết về việc tiếp nhận và bổ nhiệm ông Phạm Doãn Sơn làm Phó Tổng Giám đốc thường trực. Thời hạn bổ nhiệm là 3 năm, có hiệu lực từ ngày 14/12/2026.
+Trước khi được bổ nhiệm tại PGBank, ông Sơn từng giữ chức Phó Chủ tịch thường trực HĐQT kiêm Tổng Giám đốc Ngân hàng TMCP Lộc Phát Việt Nam (LPBank - Mã: LPB ). Việc gia nhập PGBank diễn ra hơn 3 năm sau khi ông rời các vị trí lãnh đạo tại ngân hàng này.
+Ông Phạm Doãn Sơn gia nhập Ngân hàng TMCP Bưu điện Liên Việt (LienVietPostBank), nay là LPBank từ năm 2008 với vai trò Trưởng ban Kiểm soát.
+Tháng 4/2012, ông đảm nhiệm chức Tổng Giám đốc và thôi giữ vị trí này vào tháng 3/2023 theo nguyện vọng cá nhân, sau gần 11 năm điều hành.
+Chỉ một tháng sau khi xin từ nhiệm ghế Tổng Giám đốc, ông cũng rời khỏi HĐQT LPBank.
+Trước đó, PGBank đã bổ nhiệm ông Nguyễn Bá Đức giữ chức Phó Tổng Giám đốc tại ngân hàng kể4/12/20264/12/2026, nhiệm kỳ 3 năm. Trước khi gia nhập ngân hàng, ông Đức đảm nhiệm vị trí Tổng Giám đốc CTCP Tập đoàn Công nghệ G-Group.
+Ngày hiệu lực của hai đợt bổ nhiệm ông Đức và ông Sơn cách nhau 10 ngày.
+Ông Đức có khoảng 17-18 năm kinh nghiệm quản lý trong lĩnh vực tài chính, ngân hàng, từng công tác tại ACB, VIB, Techcombank, SHB, SHBFinance, SCB và KienlongBank.
+G-Group, nơi ông Đức từng điều hành, hoạt động trong các lĩnh vực công nghiệp an ninh, chuyển đổi số, công nghệ tài chính và truyền thông đa phương tiện. Theo thông tin được công bố, tập đoàn có hơn 6.000 nhân sự và 9 công ty thành viên. Doanh nghiệp thành lập tháng 1/2016 với vốn điều lệ 30 tỷ đồng, sau đó tăng lên 60 tỷ đồng vào tháng 8/2018.
+Cũng từ ngày 4/12/2026, PGBank thông qua quyết định miễn nhiệm chức vụ Phó Tổng Giám đốc đối với ông Phương Tiến Dũng nhằm phù hợp với mô hình tổ chức. Sau khi thôi chức vụ, ông Dũng tiếp tục công tác tại ngân hàng với vai trò Giám đốc Khối Thẩm định.
+Trước đó, ông Dũng được bổ nhiệm làm Phó Tổng Giám đốc kiêm Giám đốc Khối Thẩm định và Phê duyệt từ ngày 20/6/2025.
+Sau khi bổ sung ông Phạm Doãn Sơn, Ban điều hành PGBank có 5 thành viên, gồm Tổng Giám đốc Nguyễn Văn Hương; các Phó Tổng Giám đốc thường trực Trần Văn Luận, Võ Hằng Phương, Phạm Doãn Sơn và Phó Tổng Giám đốc Nguyễn Bá Đức.
+Trang TTĐTTH của Công ty cổ phần Đầu tư đổi mới công nghệ INTECH
+Giấy phép số 2326/GP-TTĐT do Sở TTTT Thành phố Hà Nội cấp ngày 16/6/2021
+Địa 
+
+=== ARTICLE 33 ===
+CAT: CAPITAL_MARKETS | PUB: Thời báo Tài chính Việt Nam | TS: 2026-12-15T08:45:05+07:00
+ORIG_HL: Ngày 15/12: Giá bạc trong nước và thế giới biến động trái chiều
+URL: https://thoibaotaichinhvietnam.vn/ngay-15-12-gia-bac-trong-nuoc-va-the-gioi-bien-dong-trai-chieu-208514.html
+SUMMARY: Giá bạc trong nước và thế giới hôm nay (15/12) biến động trái chiều. Cụ thể, giá bạc thỏi Phú Quý 999 1kilo giảm 1.040.000 đồng/kg ở chiều mua vào và 1.067.000 đồng/kg ở chiều bán ra. Ngược lại, trên thị trường quốc tế, giá bạc giao ngay tăng 0,19% so với giá đóng cửa phiên hôm qua.
+BODY (2500 chars):
+Thời báo Tài chính Việt Nam trên Giá bạc trong nước và thế giới hôm nay (15/12) biến động trái chiều. Cụ thể, giá bạc thỏi Phú Quý 999 1kilo giảm 1.040.000 đồng/kg ở chiều mua vào và 1.067.000 đồng/kg ở chiều bán ra. Ngược lại, trên thị trường quốc tế, giá bạc giao ngay tăng 0,19% so với giá đóng cửa phiên hôm qua. a a Sao chép liên kết --> --> Giá bạc thế giới hôm nay điều chỉnh tăng so với giá đóng cửa phiên hôm qua. Ảnh minh họa Cập nhật lúc 8h35 ngày 15/12, giá bạc miếng Phú Quý 999 tại Tập đoàn Vàng bạc Đá quý Phú Quý niêm yết ở mức 1.510.000 đồng/lượng (mua vào) và 1.557.000 đồng/lượng (bán ra), giảm 39.000 đồng/lượng ở chiều mua vào và 40.000 đồng/lượng ở chiều bán ra so với giá niêm yết sáng hôm qua.
+Giá các thương hiệu bạc khác niêm yết trên Phú Quý cụ thể như sau: bạc 999 loại 10 lượng, 5 lượng ở mức 1.510.000 đồng/lượng (mua vào) và 1.557.000 đồng/lượng (bán ra); đồng bạc mỹ nghệ Phú Quý 999 ở mức 1.510.000 đồng/lượng (mua vào) và 1.776.000 đồng/lượng (bán ra); bạc thỏi Phú Quý 999 1kilo ở mức 40.266.566 đồng/kg (mua vào) và 41.519.896 đồng/kg (bán ra).
+Cập nhật bảng giá bạc lúc 8h35 ngày 15/12/2026 tại Tập đoàn Vàng bạc Đá quý Phú Quý:
+Trên thị trường quốc tế, giá bạc giao ngay ở mức 42,061 USD/ounce, tăng 0,19% so với giá đóng cửa phiên hôm qua.
+Giá bạc chịu áp lực trước những dự báo về chính sách tiền tệ của Cục Dự trữ Liên bang Mỹ (Fed). Khả năng lãi suất tiếp tục đi lên trong năm 2027 đang khiến giới đầu tư thận trọng hơn với kim loại quý, qua đó ảnh hưởng đến lực cầu trên thị trường.
+Triển vọng điều hành lãi suất của Fed tiếp tục là tâm điểm chú ý của thị trường tài chính. Những dự báo về mặt bằng lãi suất trong thời gian tới có thể tác động trực tiếp đến xu hướng dịch chuyển dòng vốn, đặc biệt đối với các tài sản không tạo ra thu nhập cố định như bạc.
+Nếu đồng USD tiếp tục tăng giá, bạc sẽ trở nên đắt đỏ hơn đối với nhà đầu tư sử dụng những đồng tiền khác. Điều này có thể làm suy giảm sức mua trên thị trường quốc tế, tạo thêm áp lực đối với giá kim loại quý.
+Ở chiều ngược lại, những tín hiệu cho thấy lạm phát Mỹ đang giảm tốc có thể làm thay đổi kỳ vọng về lộ trình lãi suất. Khi khả năng Fed tiếp tục nâng lãi suất suy yếu, đồng USD có thể mất đi một phần động lực tăng giá, qua đó tạo dư địa thuận lợi hơn cho bạc.
+Nhìn chung, giá bạc trong thời gian tới vẫn đứng trước nhiều yếu tố tác động đan xen. Diễn biến của đồng USD, lợi suất trái phiếu và các báo cáo kinh tế Mỹ sẽ tiếp tục là cơ sở để nhà đầu tư đánh giá xu hướng, trong khi những tín
+
+=== ARTICLE 34 ===
+CAT: CORPORATE_ENTERPRISE | PUB: Tạp chí Người Quan Sát | TS: 2026-12-15T07:55:01+07:00
+ORIG_HL: Nợ bà Trương Mỹ Lan 672 tỷ đồng, ba lô đất 8ha của Gia Tuệ sắp bị bán
+URL: https://nguoiquansat.vn/no-ba-truong-my-lan-672-ty-dong-ba-lo-dat-8ha-cua-gia-tue-sap-bi-ban-333455.html
+SUMMARY: Trước đó Gia Tuệ không đồng ý với kết quả thẩm định giá ba bất động sản này.
+BODY (2500 chars):
+Trước đó Gia Tuệ không đồng ý với kết quả thẩm định giá ba bất động sản này.
+Thi hành án dân sự TP. Hà Nội vừa thông báo kết quả lựa chọn tổ chức hành nghề đấu giá tài sản của CTCP Đầu tư và Phát triển du lịch Gia Tuệ - Lâm Đồng.
+Chọn đơn vị đấu giá tài sản Gia Tuệ Lâm Đồng
+Đây là tài sản bị kê biên nhằm đảm bảo nghĩa vụ trả lại tiền của Gia Tuệ Lâm Đồng đối với bà Trương Mỹ Lan theo bản án phúc thẩm vụ Vạn Thịnh Phát.
+Các bất động sản đưa ra đấu giá đều ở xã Ba Vì, TP. Hà Nội (trước đây là xã Minh Quang, huyện Ba Vì, tỉnh Hà Tây).
+Ba bất động sản có tổng diện tích 79.365m², đều đứng tên ông Trần Sơn Minh, được UBND huyện Ba Vì cấp giấy chứng nhận quyền sử dụng đất từ năm 2004.
+Trong đó, khu đất lớn nhất có diện tích 59.135m², được định giá hơn 256,18 tỷ đồng. Khu đất thứ hai có diện tích 11.468m² tại thôn Liên Bu, được định giá hơn 33,43 tỷ đồng. Khu đất thứ ba có diện tích 8.762m², cũng nằm tại thôn Liên Bu, được định giá hơn 25,77 tỷ đồng.
+Tổng giá khởi điểm của ba bất động sản hơn 315,38 tỷ đồng.
+Trong vụ Vạn Thịnh Phát, các tài sản bị kê biên này khá đặc biệt khi bên phải thi hành án không phải bà Trương Mỹ Lan mà là Gia Tuệ Lâm Đồng.
+Theo nội dung vụ án, Gia Tuệ Lâm Đồng là chủ đầu tư hai dự án tại Khu du lịch Hồ Tuyền Lâm, Đà Lạt. Cuối năm 2020, thông qua Sunny Island, bà Lan đạt thoả thuận mua lại dự án khu du lịch hồ Tuyền Lâm bằng hình thức mua cổ phần với giá 920 tỷ đồng.
+Bà Trương Mỹ Lan đã thanh toán 672 tỷ đồng cho Gia Tuệ để nắm giữ 70% cổ phần tại công ty. Tuy vậy các bên chưa hoàn thành thủ tục, nên đã chuyển tiền nhưng cổ phần chưa chính thức được chuyển qua.
+Các bên chưa hoàn tất thủ tục tăng vốn điều lệ và cấp sổ cổ đông. Vì vậy, dù đã thanh toán tiền, phía bà Lan chưa nắm giữ cổ phần tại công ty.
+Tại tòa, Gia Tuệ Lâm Đồng đề xuất hoàn trả 672 tỷ đồng cho bà Trương Mỹ Lan bằng việc chuyển nhượng 6 bất động sản khác được định giá khoảng 689 tỷ đồng.
+Sau khi chi 660 triệu đồng thẩm định lại, giá trị tài sản tăng thêm 8,5 tỷ đồng
+Điểm khác biệt thứ hai nữa là Gia Tuệ Lâm Đồng không đồng ý với kết quả thẩm định giá ban đầu. Dù chi phí thẩm định giá lại khá cao, Gia Tuệ Lâm Đồng vẫn chi khoảng 660 triệu đồng thẩm định lại .
+Kết quả, tổng giá trị khởi điểm cao hơn giá khởi điểm ban đầu hơn 8,5 tỷ đồng.
+Thi hành án Hà Nội sẽ chuẩn bị đưa tài sản ra đấu giá theo quy trình.
+Trang TTĐTTH của Công ty cổ phần Đầu tư đổi mới công nghệ INTECH
+Giấy phép số 2326/GP-TTĐT do Sở TTTT Thành phố Hà Nội cấp ngày 16/6/2021
+Địa chỉ: Tầng 14, tòa nhà CIC Tower,
+
+=== ARTICLE 35 ===
+CAT: MACRO_MONETARY | PUB: CafeBiz / VCCorp | TS: 2026-12-15T07:39:00+07:00
+ORIG_HL: Tổng Bí thư, Chủ tịch nước Tô Lâm là nguyên thủ khách mời đầu tiên phát biểu tại Hội nghị Thượng đỉnh G20
+URL: https://cafebiz.vn/tong-bi-thu-chu-tich-nuoc-to-lam-la-nguyen-thu-khach-moi-dau-tien-phat-bieu-tai-hoi-nghi-thuong-dinh-g20-176261215065254556.chn
+SUMMARY: Là nguyên thủ quốc gia khách mời đầu tiên phát biểu tại Hội nghị Thượng đỉnh G20, Tổng Bí thư, Chủ tịch nước Tô Lâm đề xuất ba định hướng chiến lược nhằm thúc đẩy tăng trưởng kinh tế.
+BODY (2500 chars):
+Là nguyên thủ quốc gia khách mời đầu tiên phát biểu tại Hội nghị Thượng đỉnh G20, Tổng Bí thư, Chủ tịch nước Tô Lâm đề xuất ba định hướng chiến lược nhằm thúc đẩy tăng trưởng kinh tế.
+Tổng Bí thư, Chủ tịch nước Tô Lâm chụp ảnh cùng lãnh đạo các quốc gia G20 và khách mời. (Ảnh: AP)
+Nhận lời mời của Tổng thống Mỹ Donald Trump, ngày 14/12, tại TP Miami, Mỹ, Tổng Bí thư, Chủ tịch nước Tô Lâm cùng đoàn đại biểu cấp cao Việt Nam tham dự các hoạt động trong ngày đầu tiên của Hội nghị Thượng đỉnh G20 năm 2026.
+Phát biểu khai mạc, Tổng thống nước chủ nhà Mỹ Donald Trump nhấn mạnh thế giới đang chứng kiến những cơ hội và chuyển đổi sâu sắc, cho rằng G20, với các thành viên chiếm tỷ trọng khoảng 85% GDP toàn cầu, có tiềm năng to lớn trong việc định hình tương lai thịnh vượng và hòa bình của nhân loại, thúc đẩy tăng trưởng kinh tế, nâng cao mức sống và xây dựng một thế giới tốt đẹp hơn.
+Tại Phiên họp toàn thể với chủ đề “Tăng trưởng và giảm quy định”, các nhà lãnh đạo nhận định kinh tế toàn cầu đã thể hiện sức chống chịu mạnh mẽ trước những cú sốc, song vẫn đối mặt nhiều thách thức ngắn hạn và mang tính cơ cấu.
+Trong bối cảnh đó, để bảo đảm tăng trưởng kinh tế mạnh mẽ, bền vững và cân bằng, Hội nghị nhấn mạnh yêu cầu cải thiện môi trường kinh doanh thông qua cắt giảm các quy định và rào cản không cần thiết; khuyến khích đầu tư chất lượng, nâng cao năng suất, phát triển nguồn nhân lực và thúc đẩy đổi mới sáng tạo, khởi nghiệp.
+Hội nghị cũng khẳng định vai trò quan trọng của khu vực tư nhân, đặc biệt là các doanh nghiệp siêu nhỏ, nhỏ và vừa, trong tạo việc làm và thúc đẩy đổi mới sáng tạo.
+Hội nghị đề cao ý nghĩa chiến lược của việc duy trì các chuỗi cung ứng thiết yếu, bảo đảm lưu thông hàng hải tự do, an toàn, thông suốt và hạn chế các biện pháp gây gián đoạn thương mại; đồng thời ghi nhận vai trò của hợp tác quốc tế trong củng cố ổn định kinh tế, an ninh kinh tế và hỗ trợ các quốc gia dễ bị tổn thương ứng phó với những thách thức về nợ.
+Là nguyên thủ quốc gia khách mời đầu tiên phát biểu tại Hội nghị, Tổng Bí thư, Chủ tịch nước Tô Lâm nhận định kinh tế thế giới sở hữu nguồn lực khổng lồ, song đang tăng trưởng chậm lại khi đứng trước những thách thức lớn về tình trạng bất ổn của môi trường quốc tế, rủi ro từ việc phát triển trí tuệ nhân tạo thiếu kiểm soát và các điểm nghẽn tăng trưởng do rào cản thể chế.
+Tổng Bí thư, Chủ tịch nước Tô Lâm tại Hội nghị Thượng đỉnh G20. (Ảnh: AP)
+Trên cơ sở đó, Tổng Bí thư, Chủ tịch nước Tô Lâm đề xuất ba định hướng chiến lược nhằm thúc
+
+=== ARTICLE 36 ===
+CAT: RETAIL_CONSUMER | PUB: Tạp chí Kinh tế Việt Nam (VnEconomy) | TS: 2026-12-15T08:45:39+07:00
+ORIG_HL: Thị trường nội thất cao cấp: Bài toán mới từ phân phối sản phẩm đến kinh doanh trải nghiệm
+URL: https://vneconomy.vn/thi-truong-noi-that-cao-cap-bai-toan-moi-tu-phan-phoi-san-pham-den-kinh-doanh-trai-nghiem.htm
+SUMMARY: Sự hiện diện của các thương hiệu nội thất quốc tế thông qua mô hình showroom chuyên biệt đang đặt ra bài toán mới đối với doanh nghiệp phân phối tại Việt Nam, khi năng lực cạnh tranh không chỉ nằm ở danh mục sản phẩm mà còn ở khả năng cung cấp giải pháp tổng thể, phát triển dịch vụ và nâng cao trải nghiệm khách hàng...
+BODY (320 chars):
+Sự hiện diện của các thương hiệu nội thất quốc tế thông qua mô hình showroom chuyên biệt đang đặt ra bài toán mới đối với doanh nghiệp phân phối tại Việt Nam, khi năng lực cạnh tranh không chỉ nằm ở danh mục sản phẩm mà còn ở khả năng cung cấp giải pháp tổng thể, phát triển dịch vụ và nâng cao trải nghiệm khách hàng...
+
+=== ARTICLE 37 ===
+CAT: FINTECH_PAYMENT | PUB: CafeF / VCCorp | TS: 2026-12-14T16:00:00+07:00
+ORIG_HL: Co-Founder MoMo Nguyễn Bá Diệp: Tiền dùng một hồi cũng hết, sự bảo chứng của Nhà nước mới giúp startup đi xa
+URL: https://cafef.vn/co-founder-momo-nguyen-ba-diep-tien-dung-mot-hoi-cung-het-su-bao-chung-cua-nha-nuoc-moi-giup-startup-di-xa-188261214160120004.chn
+SUMMARY: Giữa lúc Việt Nam đặt mục tiêu có ít nhất 10.000 doanh nghiệp khởi nghiệp sáng tạo và tối thiểu 5 kỳ lân công nghệ vào năm 2030, câu chuyện làm sao để startup vượt qua “thung lũng chết” trở thành tâm điểm tại TECHFEST Việt Nam 2026.
+BODY (2500 chars):
+Giữa lúc Việt Nam đặt mục tiêu có ít nhất 10.000 doanh nghiệp khởi nghiệp sáng tạo và tối thiểu 5 kỳ lân công nghệ vào năm 2030, câu chuyện làm sao để startup vượt qua “thung lũng chết” trở thành tâm điểm tại TECHFEST Việt Nam 2026.
+Ngày hội Khởi nghiệp sáng tạo quốc gia – TECHFEST Việt Nam 2026 (diễn ra từ ngày 11 đến 13/12/2026 tại Hà Nội) với chủ đề “Hành động đột phá, kiến tạo giá trị” đang thu hút sự quan tâm lớn của cộng đồng công nghệ và giới đầu tư.
+Trong khuôn khổ sự kiện, Diễn đàn Chính sách quốc gia về khởi nghiệp sáng tạo năm 2026 do Bộ Khoa học và Công nghệ phối hợp với UBND TP. Hà Nội tổ chức đã đặt ra thông điệp xuyên suốt: “Hợp lực quốc gia - Giữ chân và nuôi dưỡng kỳ lân”.
+Phát biểu khai mạc Diễn đàn, Bộ trưởng Bộ KH&CN Vũ Hải Quân nhấn mạnh thế giới đang bước vào kỷ nguyên mà sức mạnh quốc gia không còn được đo bằng tài nguyên hữu hạn, mà bằng khát vọng sáng tạo và năng lực làm chủ công nghệ sâu.
+Theo Bộ trưởng, mọi tập đoàn lớn đều bắt đầu từ một điểm khởi đầu giống nhau: tinh thần khởi nghiệp. Đó là tinh thần dám đặt câu hỏi khác đi, dám bước ra khỏi vùng an toàn và dám chấp nhận rủi ro để tạo ra những giá trị chưa từng có.
+Tuy nhiên, để tinh thần đó phát triển thành những doanh nghiệp có tầm vóc, cần giải quyết bài toán kết nối từ nghiên cứu cơ bản, nghiên cứu và phát triển (R&D) đến thị trường.
+Điểm nhấn đáng chú ý tại các phiên thảo luận không chỉ nằm ở những cam kết vĩ mô, mà ở góc nhìn thực chiến từ chính những doanh nghiệp công nghệ đã đi qua chặng đường dài gây dựng thị trường.
+Chia sẻ tại tọa đàm, ông Nguyễn Bá Diệp, Đồng sáng lập kiêm Phó Chủ tịch cấp cao MoMo, đã thẳng thắn bóc tách điểm nghẽn khiến nhiều startup công nghệ khó phát triển trong bối cảnh hiện nay, đồng thời đề xuất cách tiếp cận mới để Nhà nước thực sự trở thành khách hàng đầu tiên cho đổi mới sáng tạo.
+Nhìn lại hành trình gần 20 năm làm startup của chính mình, ông Nguyễn Bá Diệp cho biết mong muốn cung cấp dịch vụ cho các đơn vị khu vực công ở giai đoạn đầu là bài toán vô cùng gian nan.
+Nguyên nhân xuất phát từ quy định đấu thầu truyền thống vốn đặt ra hàng loạt tiêu chuẩn chặt chẽ về thâm niên hoạt động của doanh nghiệp, quy mô đội ngũ kỹ sư, năng lực tài chính, thậm chí là điều kiện đã hòa vốn hoặc có lãi. Đây đều là những rào cản mà một công ty khởi nghiệp non trẻ gần như không thể đáp ứng
+Theo lãnh đạo MoMo, nếu nhìn sang kinh nghiệm quốc tế, câu chuyện tỷ phú Elon Musk xây dựng doanh nghiệp hàng không vũ trụ là một gợi mở đáng suy ngẫm. Khi Chính phủ Mỹ mu
+
+=== ARTICLE 38 ===
+CAT: BANKING_CREDIT | PUB: Báo VietNamNet | TS: 2026-12-15T08:55:00+07:00
+ORIG_HL: Giá vàng hôm nay 15/12: Thế giới quay đầu giảm, vàng chịu nhiều sức ép
+URL: https://vietnamnet.vn/gia-vang-hom-nay-15-12-the-gioi-quay-dau-giam-vang-chiu-nhieu-suc-ep-2585219.html
+SUMMARY: Giá vàng thế giới vẫn suy yếu, rời xa mốc 3.700 USD/ounce. Ở trong nước, vàng SJC tiếp tục giảm 500 nghìn/lượng.
+BODY (2500 chars):
+Giá vàng thế giới vẫn suy yếu, rời xa mốc 3.700 USD/ounce. Ở trong nước, vàng SJC tiếp tục giảm 500 nghìn/lượng.
+Giá vàng thế giới hồi nhẹ trong sáng 15/12. Lúc 8h58 (giờ Việt Nam), Kitco niêm yết vàng giao ngay ở mức 3.669,9 USD/ounce chiều mua và 3.671,9 USD/ounce chiều bán. Giá mua tăng 5,7 USD/ounce, tương đương 0,16%.
+Lúc 21h30 ngày 14/12 (giờ Việt Nam), giá vàng giao ngay ở mức 3.704 USD/ounce, giảm 27 USD/ounce. Giá vàng kỳ hạn tháng 12/2026 giao dịch quanh mức 3.725 USD/ounce.
+Giá dầu thô thế giới tăng trở lại, làm dấy lên lo ngại lạm phát tại Mỹ tiếp tục duy trì ở mức cao. Diễn biến này củng cố kỳ vọng Cục Dự trữ Liên bang Mỹ (Fed) sẽ tiếp tục duy trì chính sách tiền tệ thắt chặt, thậm chí nâng lãi suất thêm trong thời gian tới.
+Những phát biểu gần đây của các quan chức Fed cũng cho thấy áp lực lạm phát vẫn dai dẳng.
+Chủ tịch Fed Chicago Austan Goolsbee và Chủ tịch Fed Richmond Thomas Barkin đều bày tỏ lo ngại về triển vọng lạm phát. Cả hai sẽ có quyền biểu quyết tại Ủy ban Thị trường Mở Liên bang (FOMC) từ tháng 1/2027.
+Thị trường hiện đánh giá xác suất Fed nâng lãi suất thêm 0,25 điểm phần trăm tại cuộc họp tháng 1/2027 ở mức hơn 82%.
+Chỉ số USD Index giao dịch quanh mức 105,5 điểm. Lợi suất trái phiếu kho bạc Mỹ kỳ hạn 10 năm ở mức 4,88%. Giá dầu WTI tăng lên quanh mức 78 USD/thùng, giá dầu Brent vượt 85 USD/thùng.
+Giới đầu tư đang chờ đợi Mỹ công bố chỉ số giá sản xuất (PPI) tháng 11 vào ngày 15/12, doanh số bán lẻ và chỉ số nhà quản trị mua hàng (PMI) sơ bộ tháng 12 vào ngày 16/12.
+Ngân hàng Trung ương châu Âu (ECB) và Ngân hàng Trung ương Anh (BoE) sẽ công bố quyết định lãi suất ngày 17/12. Ngân hàng Trung ương Nhật Bản (BoJ) công bố quyết định vào ngày 18/12. Thị trường kỳ vọng cả ba ngân hàng trung ương sẽ nâng lãi suất thêm 0,25 điểm phần trăm.
+Ông Sean Lusk, đồng giám đốc bộ phận phòng ngừa rủi ro thương mại tại Walsh Trading, nhận định các số liệu kinh tế Mỹ nhìn chung vẫn khá tích cực, đặc biệt trong lĩnh vực bán lẻ. Doanh số bán hàng dịp Black Friday và Cyber Monday đạt mức kỷ lục, tỷ lệ thất nghiệp giảm và số vị trí tuyển dụng tăng. Thị trường nhà ở là một trong số ít lĩnh vực rơi vào tình trạng trì trệ do giá nhà và lãi suất vay thế chấp ở mức cao.
+Ông Lusk cho rằng mức 3.500 USD/ounce sẽ là cơ hội tốt để mua vàng, nhưng khả năng kim loại quý giảm trở lại ngưỡng này không cao. Theo ông, mặt bằng giá hiện tại cũng đã đủ hấp dẫn để nhà đầu tư cân nhắc mua vào.
+Xét về yếu tố mùa vụ, ông Lusk kỳ vọng giá vàng có thể tăng trong hai tháng
+
+=== ARTICLE 39 ===
+CAT: CAPITAL_MARKETS | PUB: CafeF / VCCorp | TS: 2026-12-15T00:05:00+07:00
+ORIG_HL: Định giá cổ phiếu ngân hàng về vùng thấp, SGI Capital lưu ý một vấn đề lớn
+URL: https://cafef.vn/dinh-gia-co-phieu-ngan-hang-ve-vung-thap-sgi-capital-luu-y-mot-van-de-lon-188261214220506648.chn
+SUMMARY: SGI Capital dẫn lại bài học từ thị trường Thái Lan và Trung Quốc, nơi định giá cổ phiếu ngân hàng đã giảm rất sâu về một nền thấp mới sau chu kỳ bùng nổ tín dụng và bất động sản.
+BODY (2500 chars):
+Ngọc Ly | 15-12-2026 - 00:05 AM | Thị trường chứng khoán
+SGI Capital dẫn lại bài học từ thị trường Thái Lan và Trung Quốc, nơi định giá cổ phiếu ngân hàng đã giảm rất sâu về một nền thấp mới sau chu kỳ bùng nổ tín dụng và bất động sản.
+Trong nhận định mới đây, Công ty Quản lý quỹ SGI (SGI Capital) cho biết định giá thị trường chứng khoán Việt Nam tiếp tục rẻ đi dưới áp lực lãi suất cao và thanh khoản suy giảm, tương tự bối cảnh chung trên toàn cầu.
+Tuy nhiên, nếu xét về mức độ bền vững và chất lượng tăng trưởng lợi nhuận, thị trường chứng khoán Việt Nam cũng có những rủi ro riêng khi các ngành nhạy cảm với lãi suất như bất động sản, tài chính và ngân hàng chiếm hơn 2/3 vốn hóa.
+Theo SGI Capital, mức định giá P/E rẻ gần mức kỷ lục hiện nay đang phần nào phản ánh triển vọng lợi nhuận sẽ suy yếu từ quý 4/2026 và kéo dài sang năm 2027.
+Riêng với ngành ngân hàng, tham khảo thị trường Thái Lan và Trung Quốc, SGI Capital cho biết sau chu kỳ bùng nổ tín dụng và bất động sản, định giá ngân hàng đã giảm rất sâu về nền thấp mới do chi phí xử lý nợ xấu tăng, sau đó phản ánh triển vọng tăng trưởng dài hạn yếu cũng như hiệu quả hoạt động (ROE) thấp đi đáng kể.
+So với các nước trong khu vực, SGI Capital đánh giá ngành ngân hàng Việt Nam có hệ số an toàn vốn (CAR), bộ đệm dự phòng, dự trữ bắt buộc cũng như nhiều tiêu chuẩn an toàn vốn khác ở mức thấp hơn hẳn.
+Khi có rủi ro xảy ra với chất lượng tài sản và thanh khoản, khả năng hấp thụ và xử lý sẽ khó khăn và kéo dài hơn, đồng thời gây biến động lớn hơn tới kết quả kinh doanh.
+Thanh khoản hệ thống đang chuyển sang một giai đoạn mới﻿
+Khảo sát gần đây của SGI Capital cho thấy nhu cầu tín dụng đang trở nên phân hóa rõ hơn.
+Cụ thể, nhu cầu vay mua nhà, ô tô, tiêu dùng của cá nhân cùng với vay sản xuất kinh doanh của khối doanh nghiệp nhỏ và vừa (SME) đang giảm tốc, đồng thời tốc độ phát sinh nợ xấu đang tăng nhanh.
+Ngược lại, nhu cầu vay vốn của các tập đoàn lớn và khối doanh nghiệp FDI vẫn rất mạnh, trong đó nổi bật là vay vốn phục vụ các đại dự án hạ tầng và cả bất động sản.
+Tăng trưởng tín dụng tổng thể vì thế có dấu hiệu chậm lại do sự phân hóa nêu trên, khiến áp lực cầu kéo lên lãi suất cũng dịu bớt.
+Tuy vậy, SGI Capital cho rằng căng thẳng thanh khoản hệ thống đang chuyển qua giai đoạn mới với tâm điểm tác động là chất lượng nợ.
+“ Những ngân hàng nào có tỷ trọng cho vay bất động sản lớn và dư nợ tăng mạnh trong những năm gần đây sẽ có nợ xấu tăng nhanh hơn, thiếu hụt thanh khoản nặng hơn và nhu cầu huy động vốn bù đắp lớ
+
+=== ARTICLE 40 ===
+CAT: CORPORATE_ENTERPRISE | PUB: CafeBiz / VCCorp | TS: 2026-12-15T07:51:00+07:00
+ORIG_HL: Tổng Bí thư, Chủ tịch nước hoan nghênh Tập đoàn Trump đầu tư tại Việt Nam
+URL: https://cafebiz.vn/tong-bi-thu-chu-tich-nuoc-hoan-nghenh-tap-doan-trump-dau-tu-tai-viet-nam-176261215064559701.chn
+SUMMARY: Trao đổi với ông Eric Trump - Phó Chủ tịch điều hành Tập đoàn Trump, Tổng Bí thư, Chủ tịch nước Tô Lâm hoan nghênh Tập đoàn hợp tác đầu tư tại Việt Nam, góp phần thúc đẩy quan hệ giữa hai nước, nhất trong lĩnh vực du lịch, dịch vụ.
+BODY (2500 chars):
+Trao đổi với ông Eric Trump - Phó Chủ tịch điều hành Tập đoàn Trump, Tổng Bí thư, Chủ tịch nước Tô Lâm hoan nghênh Tập đoàn hợp tác đầu tư tại Việt Nam, góp phần thúc đẩy quan hệ giữa hai nước, nhất trong lĩnh vực du lịch, dịch vụ.
+Tổng Bí thư, Chủ tịch nước Tô Lâm tiếp ông Eric Trump. Ảnh: TTXVN
+Nhân dịp dự Hội nghị Thượng đỉnh G20 và làm việc song phương tại Mỹ, Tổng Bí thư, Chủ tịch nước Tô Lâm đã tiếp một số lãnh đạo tập đoàn, quỹ đầu tư hàng đầu của Mỹ cùng một số đối tác quốc tế.
+Trao đổi với ông Eric Trump - Phó Chủ tịch điều hành Tập đoàn Trump, Tổng Bí thư, Chủ tịch nước Tô Lâm hoan nghênh Tập đoàn hợp tác đầu tư tại Việt Nam, góp phần thúc đẩy quan hệ giữa hai nước, nhất trong lĩnh vực du lịch, dịch vụ.
+Ông Eric Trump trân trọng cảm ơn Tổng Bí thư, Chủ tịch nước Tô Lâm và đoàn đại biểu cấp cao Việt Nam dành thời gian tiếp, trao đổi về kế hoạch phối hợp với các đối tác Việt Nam thúc đẩy dự án Trump International Hưng Yên cũng như dự án Tháp Trump tại Hà Nội.
+Ông Eric Trump bày tỏ quan tâm tìm kiếm thêm cơ hội hợp tác trong lĩnh vực du lịch, nghỉ dưỡng và kết nối các doanh nghiệp hai nước trong lĩnh vực này.
+Tổng Bí thư, Chủ tịch nước Tô Lâm khẳng định Mỹ là đối tác có tầm quan trọng chiến lược hàng đầu của Việt Nam, nhấn mạnh hợp tác kinh tế, đầu tư và khoa học, công nghệ là trụ cột trong khuôn khổ Đối tác Chiến lược Toàn diện.
+Tổng Bí thư, Chủ tịch nước Tô Lâm nêu rõ, Việt Nam sẽ tiếp tục tạo điều kiện để doanh nghiệp Mỹ đầu tư, kinh doanh ở Việt Nam, biến ý tưởng tốt thành các dự án mang lại hiệu quả thiết thực cho doanh nghiệp và người dân hai nước.
+Tiếp ông John T. Raymond - đồng sáng lập Tập đoàn The Energy & Minerals Group (EMG), Tổng Bí thư, Chủ tịch nước Tô Lâm đề nghị EMG cùng doanh nghiệp Việt Nam tìm hiểu cơ hội đầu tư vào lĩnh vực khoáng sản thiết yếu, dầu khí, khí tự nhiên và hạ tầng năng lượng.
+Ông Raymond chia sẻ kinh nghiệm về phát triển các dự án ở nước ngoài, trong đó có việc thu xếp vốn dài hạn. Ông bày tỏ quan tâm tìm hiểu khả năng phát triển dự án tại Việt Nam và cơ hội hợp tác với doanh nghiệp trong nước.
+Tiếp ông Hussain Sajwani - nhà sáng lập, Chủ tịch Tập đoàn DAMAC (UAE), Tổng Bí thư, Chủ tịch nước Tô Lâm đề nghị DAMAC ưu tiên đầu tư trung tâm dữ liệu và hạ tầng phục vụ trí tuệ nhân tạo tại Việt Nam, đồng thời nghiên cứu các dự án đô thị, nghỉ dưỡng.
+Ông Hussain Sajwani giới thiệu kế hoạch mở rộng mạng lưới trung tâm dữ liệu tại Đông Nam Á và trao đổi về việc khảo sát các địa điểm đầu tư tại Việt Nam. DAMAC quan tâm đến n
+

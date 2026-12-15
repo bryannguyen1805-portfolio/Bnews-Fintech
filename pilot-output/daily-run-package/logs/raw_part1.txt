@@ -1,0 +1,338 @@
+=== ARTICLE 01 ===
+CAT: FINTECH_PAYMENT | PUB: Báo Đầu tư | TS: 2026-12-15T09:00:00+07:00
+ORIG_HL: Cửa hàng tiện lợi Nhật đặt hàng bằng AI: Bán lẻ Việt nên bắt đầu từ đâu?
+URL: https://baodautu.vn/cua-hang-tien-loi-nhat-dat-hang-bang-ai-ban-le-viet-nen-bat-dau-tu-dau-d758977.html
+SUMMARY: Tại Nhật Bản, AI dự báo nhu cầu và đề xuất số lượng đặt hàng đã trở thành công cụ hằng ngày của nhiều chuỗi cửa hàng tiện lợi. TDI AI Studio, đội ngũ, trung tâm nghiên cứu và phát triển (R&D) và nền tảng AI riêng của TDI APJ, giúp doanh nghiệp bán lẻ Việt Nam áp dụng cách làm tương tự ngay trên hệ thống đang có, nhằm giảm tình trạng hết hàng, tồn kho dư thừa và thời gian đặt hàng.
+BODY (2500 chars):
+Các chuỗi cửa hàng tiện lợi lớn tại Nhật Bản sử dụng AI để dự báo nhu cầu cho từng cửa hàng và đề xuất số lượng đặt hàng. Người phụ trách đặt hàng tại mỗi cửa hàng xem xét đề xuất, điều chỉnh khi cần và đưa ra quyết định cuối cùng, do các cửa hàng nhượng quyền chịu phần lớn rủi ro tồn kho. Mục tiêu là giảm khối lượng công việc tại cửa hàng trong bối cảnh thiếu hụt lao động.
+Các thị trường lân cận cũng đang đi theo hướng này. Theo một tổ chức nghiên cứu bán lẻ quốc tế, hệ thống AI tại Đài Loan có thể giúp giảm hơn 75% thời gian đặt hàng và hơn 10% lượng thực phẩm bị hủy.
+Bài toán này không xa với Việt Nam. Theo Cục Thống kê, tổng mức bán lẻ hàng hóa và doanh thu dịch vụ tiêu dùng 11 tháng năm 2026 đạt 7.343,0 nghìn tỷ đồng, tăng 13,9% so với cùng kỳ năm trước. Những cửa hàng nhỏ, nhiều mã hàng và cần bổ sung hàng thường xuyên chính là nơi AI đặt hàng có thể hỗ trợ nhiều nhất.
+TDI AI Studio cung cấp các bài toán ứng dụng AI (use case) và nền tảng AI được xây dựng riêng cho ngành bán lẻ. Nhờ đó, người phụ trách đặt hàng và vận hành cửa hàng nhận được đề xuất từ AI cho những công việc hằng ngày: cần bổ sung bao nhiêu hàng cho từng cửa hàng, nên bày bán sản phẩm nào cho từng nhóm cửa hàng, nên đề xuất mức giá nào và mỗi ca cần bao nhiêu nhân viên. Nhà quản lý cũng có thể đặt câu hỏi về tình hình kinh doanh bằng ngôn ngữ thông thường và nhận câu trả lời từ chính dữ liệu của doanh nghiệp.
+AI chỉ đưa ra đề xuất: mọi thay đổi ghi vào hệ thống đều cần người phụ trách phê duyệt, đúng tinh thần giám sát của con người mà Luật Trí tuệ nhân tạo, có hiệu lực từ ngày 1/3/2026, đặt ra.
+Làm việc trên hệ thống doanh nghiệp đang có
+TDI APJ, thành viên của Tập đoàn TDI (Nhật Bản), có 28 năm kinh nghiệm trong lĩnh vực dịch vụ công nghệ thông tin và đã thực hiện hơn 300 dự án triển khai SAP tại Việt Nam, Malaysia, Singapore và Indonesia. Đội ngũ TDI AI Studio quy tụ chuyên gia tư vấn SAP, chuyên gia ngành bán lẻ và kỹ sư AI. Bên cạnh các use case bán lẻ có sẵn, đội ngũ còn xây dựng use case AI theo nhu cầu riêng của từng doanh nghiệp.
+Không nhiều nhà bán lẻ có dữ liệu tập trung ở một nơi: một khảo sát năm 2026 tại Singapore cho thấy chỉ 23% nhà bán lẻ đa kênh có lớp dữ liệu thống nhất đủ để phục vụ AI theo thời gian thực. Thông qua cổng kết nối AI (AI gateway), TDI AI Studio kết nối AI trực tiếp với dữ liệu bán hàng, tồn kho và khách hàng trong các hệ thống như POS, CRM và SAP mà không cần xuất file, đồng thời giữ dữ liệu trong tầm kiểm soát. Thông tin nhạy cảm của doanh nghiệp v
+
+=== ARTICLE 02 ===
+CAT: FINTECH_PAYMENT | PUB: Tạp chí Kinh tế Việt Nam (VnEconomy) | TS: 2026-12-15T08:37:27+07:00
+ORIG_HL: Nước giàu ưu tiên AI an toàn, nước thu nhập thấp muốn mở rộng khả năng tiếp cận
+URL: https://vneconomy.vn/nuoc-giau-uu-tien-ai-an-toan-nuoc-thu-nhap-thap-muon-mo-rong-kha-nang-tiep-can.htm
+SUMMARY: Khảo sát trên 490.074 người dùng Claude tại 180 quốc gia cho thấy sự khác biệt về kỳ vọng đối với AI. Người dân ở các nước có GDP cao quan tâm nhiều hơn đến an toàn, trong khi tại các quốc gia thu nhập thấp, khả năng tiếp cận công nghệ với chi phí hợp lý được đặt lên hàng đầu.
+BODY (277 chars):
+Khảo sát trên 490.074 người dùng Claude tại 180 quốc gia cho thấy sự khác biệt về kỳ vọng đối với AI. Người dân ở các nước có GDP cao quan tâm nhiều hơn đến an toàn, trong khi tại các quốc gia thu nhập thấp, khả năng tiếp cận công nghệ với chi phí hợp lý được đặt lên hàng đầu.
+
+=== ARTICLE 03 ===
+CAT: FINTECH_PAYMENT | PUB: Báo Đầu tư | TS: 2026-12-15T07:43:00+07:00
+ORIG_HL: Việt - Mỹ ký tuyên bố chung kết thúc đàm phán Hiệp định thương mại đối ứng
+URL: https://baodautu.vn/viet----my-ky-tuyen-bo-chung-ket-thuc-dam-phan-hiep-dinh-thuong-mai-doi-ung-d759038.html
+SUMMARY: Sau hơn 20 tháng đàm phán, với 7 phiên chính thức, trực tiếp và nhiều phiên đàm phán trực tuyến, Việt Nam và Mỹ thống nhất nội dung Hiệp định thương mại đối ứng, chuẩn bị ký kết và thực thi thỏa thuận này.
+BODY (2500 chars):
+Theo Bộ Công thương, rạng sáng 15/12 giờ Việt Nam, tức chiều 14/12/2026 (giờ Mỹ), Tổng Bí thư, Chủ tịch nước Tô Lâm và Tổng thống Mỹ Donald Trump đã ký Tuyên bố chung về việc kết thúc đàm phán nội dung Hiệp định Thương mại đối ứng, công bằng và cân bằng Việt - Mỹ (Hiệp định ART).
+Tổng Bí thư, Chủ tịch nước Tô Lâm và Tổng thống Donald Trump nhất trí hai bên sẽ triển khai các thủ tục trong nước cần thiết để chuẩn bị cho việc ký kết và thực thi Hiệp định ART.
+Tại Tuyên bố chung, Việt Nam và Mỹ tiếp tục khẳng định quan hệ hữu nghị và hợp tác song phương như đã thể hiện trong quan hệ Đối tác Chiến lược Toàn diện giữa hai nước.
+Đồng thời, khẳng định Hiệp định ART sẽ bổ sung và tiếp tục phát huy quan hệ thương mại và đầu tư song phương đã có giữa hai bên, bao gồm: Hiệp định giữa Mỹ và Việt Nam về Quan hệ thương mại được ký năm 2000, Hiệp định khung về Thương mại và Đầu tư giữa Chính phủ Mỹ và Chính phủ Việt Nam được ký năm 2007.
+Hiệp định ART được 2 Bên đàm phán từ tháng 4/2025 với 7 phiên đàm phán chính thức, trực tiếp và nhiều phiên đàm phán trực tuyến ở cả cấp Bộ trưởng và cấp kỹ thuật.
+Đây là một nội dung toàn diện, bao gồm các lĩnh vực như thuế quan, biện pháp phi thuế (cấp phép nhập khẩu, hàng rào kỹ thuật trong thương mại, nông nghiệp, sở hữu trí tuệ, hợp tác hải quan, dịch vụ, đầu tư, môi trường), thương mại số, an ninh kinh tế , cơ hội thương mại, thực thi...
+Bộ Công thương cho biết, hiệp định có phạm vi điều chỉnh toàn diện, gồm thuế quan, các biện pháp phi thuế quan, thương mại số, an ninh kinh tế, cơ hội thương mại và thực thi cam kết. Trong đó, các biện pháp phi thuế quan bao gồm cấp phép nhập khẩu, hàng rào kỹ thuật trong thương mại, nông nghiệp, sở hữu trí tuệ, hợp tác hải quan, dịch vụ, đầu tư và môi trường.
+Việc ký kết Tuyên bố chung về kết thúc đàm phán nội dung Hiệp định, hướng tới ký kết và thực thi hiệp định sẽ mở rộng không gian hợp tác thực chất, tạo khuôn khổ hợp tác ổn định, lâu dài, thuận lợi giữa hai nước, bảo đảm lợi ích chính đáng của người dân, doanh nghiệp , nhà đầu tư hai bên, phù hợp với điều kiện phát triển của mỗi nước, đóng góp tích cực vào quan hệ Đối tác Chiến lược Toàn diện Việt - Mỹ.
+Mỹ hiện là đối tác thương mại lớn thứ hai và là thị trường xuất khẩu lớn nhất của Việt Nam. Tổng kim ngạch trao đổi thương mại song phương 11 tháng năm 2026 đạt khoảng 200,4 tỷ USD (tăng 28,7% so với cùng kỳ 2025).
+Về đầu tư, tính đến ngày 30/10/2026, Mỹ đứng thứ 11 trong số 154 quốc gia và vùng lãnh thổ có đầu tư còn hiệu lực tại Việt Nam, với
+
+=== ARTICLE 04 ===
+CAT: FINTECH_PAYMENT | PUB: Tạp chí Kinh tế Việt Nam (VnEconomy) | TS: 2026-12-15T00:00:00+07:00
+ORIG_HL: Phát triển kinh tế không gian vũ trụ, kinh tế tầm thấp tại Việt Nam
+URL: https://vneconomy.vn/phat-trien-kinh-te-khong-gian-vu-tru-kinh-te-tam-thap-tai-viet-nam-e733.htm
+SUMMARY: Phát triển kinh tế không gian vũ trụ, kinh tế tầm thấp tại Việt Nam
+BODY (67 chars):
+Phát triển kinh tế không gian vũ trụ, kinh tế tầm thấp tại Việt Nam
+
+=== ARTICLE 05 ===
+CAT: FINTECH_PAYMENT | PUB: Tạp chí Người Quan Sát | TS: 2026-12-14T19:16:01+07:00
+ORIG_HL: SHB hoàn trả gần 214 tỷ đồng tiền mua cổ phiếu cho 118 người lao động
+URL: https://nguoiquansat.vn/shb-hoan-tra-gan-214-ty-dong-tien-mua-co-phieu-cho-118-nguoi-lao-dong-333394.html
+SUMMARY: Sau điều chỉnh, SHB ghi nhận đã phân phối 69,2 triệu cổ phiếu ESOP, thu về 692,32 tỷ đồng.
+BODY (2500 chars):
+Sau điều chỉnh, SHB ghi nhận đã phân phối 69,2 triệu cổ phiếu ESOP, thu về 692,32 tỷ đồng.
+Ngân hàng TMCP Sài Gòn - Hà Nội (SHB - Mã: SHB ) vừa công bố Nghị quyết số 58/2026/NQ-HĐQT về việc điều chỉnh kết quả đợt phát hành cổ phiếu theo chương trình lựa chọn cho người lao động (ESOP).
+Hội đồng quản trị ngân hàng đồng thời thông qua việc hoàn trả 213,97 tỷ đồng tiền mua cổ phiếu cho 118 người lao động.
+Đợt phát hành kết thúc ngày 22/5/2026, với giá 10.000 đồng/cổ phiếu. Theo báo cáo kết quả chào bán ngày 29/5, SHB ghi nhận người lao động đã đăng ký và nộp tiền mua hơn 90,6 triệu cổ phiếu.
+Trong số này, 118 người lao động đăng ký và nộp tiền mua 21,397 triệu cổ phiếu thuộc phần ESOP còn dư được phân phối lại, chiếm 23,61% số cổ phiếu ghi nhận ban đầu.
+Theo Văn bản số 11493/NHNN-QLGS ngày 10/12/2026, Ngân hàng Nhà nước (NHNN) không chấp thuận đề nghị sửa đổi vốn điều lệ ghi trên giấy phép đối với phần vốn 213,97 tỷ đồng, tương ứng với gần 21,4 triệu cổ phiếu này.
+Cùng ngày, Hội đồng quản trị SHB thông qua việc điều chỉnh số cổ phiếu ESOP đã phân phối xuống còn 69,2 triệu cổ phiếu. Tổng số tiền thu được sau điều chỉnh là 692,32 tỷ đồng.
+Số tiền hoàn trả cho từng người lao động được xác định theo số cổ phiếu không được phân phối và giá phát hành 10.000 đồng/cổ phiếu. Hội đồng quản trị giao Tổng giám đốc quyết định thời gian, phương thức hoàn trả và thông báo đến những người có liên quan.
+SHB đã đề nghị Ủy ban Chứng khoán Nhà nước ghi nhận kết quả điều chỉnh và cho biết sẽ báo cáo nội dung này tại kỳ họp đại hội đồng cổ đông gần nhất.
+Ở diễn biến khác, NHNN đã chấp thuận sửa đổi Giấy phép thành lập và hoạt động của SHB, nâng vốn điều lệ từ 45.942 tỷ đồng lên 53.228 tỷ đồng, tương ứng mức tăng 15,9%. Ngân hàng hoàn tất ba đợt chào bán và phát hành cổ phiếu theo phương án tăng vốn đã được Đại hội đồng cổ đông thông qua.
+Cụ thể, SHB chào bán hơn 459,3 triệu cổ phiếu cho cổ đông hiện hữu, phát hành riêng lẻ 200 triệu cổ phiếu cho nhà đầu tư chứng khoán chuyên nghiệp và phát hành cổ phiếu theo chương trình lựa chọn cho người lao động (ESOP). Ngân hàng đã báo cáo kết quả các đợt phát hành lên Ủy ban Chứng khoán Nhà nước theo quy định.
+Việc NHNN ghi nhận mức vốn điều lệ mới trên giấy phép là bước pháp lý quan trọng trong quá trình tăng vốn của SHB. Ngân hàng đang tiếp tục thực hiện thủ tục niêm yết bổ sung và sẽ công bố thời điểm số cổ phiếu phát hành thêm được đưa vào giao dịch theo quy định.
+Trang TTĐTTH của Công ty cổ phần Đầu tư đổi mới công nghệ INTECH
+Giấy phép s
+
+=== ARTICLE 06 ===
+CAT: BANKING_CREDIT | PUB: Thời báo Ngân hàng | TS: 2026-12-15T06:06:09+07:00
+ORIG_HL: Chứng khoán Mỹ mất sắc xanh, nỗi lo AI và lãi suất bủa vây
+URL: https://thoibaonganhang.vn/chung-khoan-my-mat-sac-xanh-noi-lo-ai-va-lai-suat-bua-vay-192154.html
+SUMMARY: Chứng khoán Mỹ khép lại phiên 14/12 trong sắc đỏ khi đà phục hồi đầu phiên nhanh chóng đảo chiều. Áp lực từ nhóm ngân hàng, lo ngại lãi suất duy trì cao và bất ổn quanh lĩnh vực trí tuệ nhân tạo tiếp tục chi phối tâm lý nhà đầu tư.
+BODY (2500 chars):
+Những lo ngại về định giá AI và triển vọng lãi suất tiếp tục phủ bóng lên thị trường chứng khoán Mỹ - ảnh: AP Phố Wall đảo chiều, cả ba chỉ số chủ chốt đồng loạt giảm
+Kết thúc phiên giao dịch ngày 14/12 (rạng sáng ngày 15/12 giờ Việt Nam), chỉ số S&P 500 giảm 81,59 điểm, tương đương 1,2%, xuống 6.984,58 điểm. Chỉ số công nghệ Nasdaq Composite mất 279,21 điểm, tương đương 1,2%, còn 23.308,75 điểm. Dow Jones Industrial Average giảm 494,33 điểm, tương đương 1%, xuống 48.499,55 điểm. Trong khi đó, Russell 2000 đại diện cho nhóm doanh nghiệp vốn hóa nhỏ giảm 1%, xuống 2.620,58 điểm.
+Diễn biến này cho thấy tâm lý thận trọng vẫn chiếm ưu thế, bất chấp thị trường từng có thời điểm khởi sắc ngay từ đầu phiên. Nhà đầu tư tiếp tục cân nhắc triển vọng kinh tế Mỹ, chính sách tiền tệ và khả năng duy trì lợi nhuận của các doanh nghiệp trong bối cảnh chi phí vốn còn cao.
+Đáng chú ý, nhóm cổ phiếu ngân hàng trở thành một trong những lực cản lớn đối với thị trường. Theo AP, những lo ngại về việc lãi suất cao kéo dài có thể làm chậm tốc độ tăng trưởng kinh tế, đồng thời ảnh hưởng đến hoạt động tín dụng và triển vọng lợi nhuận của các tổ chức tài chính, khiến dòng tiền trở nên dè dặt hơn.
+Cổ phiếu JPMorgan Chase là một trong những tâm điểm chú ý khi thị giá đã giảm xuống thấp hơn gần 19% so với mức đỉnh thiết lập hồi tháng 8. Diễn biến của cổ phiếu này phản ánh những quan ngại của giới đầu tư về triển vọng ngành ngân hàng, trong bối cảnh môi trường lãi suất và tăng trưởng kinh tế có nhiều yếu tố khó lường.
+Trước đó, thị trường chứng khoán Mỹ bước vào phiên giao dịch với diễn biến khá trầm lắng. Các cổ phiếu liên quan đến trí tuệ nhân tạo (AI) liên tục dao động tăng giảm sau đợt bán tháo gần đây, xuất phát từ lo ngại về khả năng huy động vốn và hiệu quả tài chính của các khoản đầu tư khổng lồ vào công nghệ AI.
+Không chỉ nhóm ngân hàng, cổ phiếu công nghệ cũng khiến thị trường thiếu động lực phục hồi. Những lo ngại về quy mô đầu tư, khả năng sinh lời và nguồn vốn dành cho hạ tầng AI đang khiến nhà đầu tư đánh giá lại mức định giá của các doanh nghiệp công nghệ.
+Bên cạnh đó, Nvidia tiếp tục nằm trong tâm điểm chú ý khi Bộ trưởng Thương mại Mỹ Howard Lutnick dự kiến điều trần trước Quốc hội về vấn đề kiểm soát xuất khẩu chip. Những diễn biến liên quan đến chính sách xuất khẩu công nghệ có thể tác động đáng kể đến triển vọng kinh doanh của các nhà sản xuất bán dẫn Mỹ.
+Đáng chú ý, Reuters cho biết Nvidia đã mất gần một nửa giá trị so với mức đỉnh hồi tháng 10, tương ứng khoảng 2.80
+
+=== ARTICLE 07 ===
+CAT: BANKING_CREDIT | PUB: Tạp chí Thị trường Tài chính Tiền tệ | TS: 2026-12-15T09:39:01+07:00
+ORIG_HL: 19 cổ phiếu ngân hàng dự kiến được HOSE xếp vào Prime Board
+URL: https://thitruongtaichinhtiente.vn/19-co-phieu-ngan-hang-du-kien-duoc-hose-xep-vao-prime-board-87751.html
+SUMMARY: Theo danh sách phân loại dự kiến vừa công bố, có 19 mã cổ phiếu ngân hàng được xếp vào Prime Board. Tỷ lệ cổ phiếu tự do chuyển nhượng giữa các ngân hàng có sự khác biệt đáng kể, từ 5,5% tại BIDV đến 91,77% tại SACOMBANK.
+BODY (2500 chars):
+Theo danh sách phân loại dự kiến vừa công bố, có 19 mã cổ phiếu ngân hàng được xếp vào Prime Board. Tỷ lệ cổ phiếu tự do chuyển nhượng giữa các ngân hàng có sự khác biệt đáng kể, từ 5,5% tại BIDV đến 91,77% tại SACOMBANK.
+Sở Giao dịch Chứng khoán TP. Hồ Chí Minh (HOSE) vừa công bố kết quả phân loại dự kiến cổ phiếu niêm yết, trong đó có 19 mã cổ phiếu ngân hàng được xếp vào Prime Board.
+Danh sách gồm: ACB, BID, CTG, EIB, HDB, KLB, LPB, MBB, MSB, NAB, OCB, SHB, SSB, STB, TCB, VBB, VCB, VIB và VPB.
+Dữ liệu của HOSE cho thấy tỷ lệ cổ phiếu tự do chuyển nhượng giữa các ngân hàng có sự phân hóa rõ rệt.
+Sacombank (STB) có tỷ lệ Free-float cao nhất nhóm ngân hàng, đạt 91,77%. Tiếp theo là ACB với 83,42%, LPBank (LPB) đạt 83,37%, Nam A Bank (NAB) đạt 80,32% và HDBank (HDB) đạt 76,51%.
+Một số ngân hàng khác cũng có tỷ lệ cổ phiếu tự do chuyển nhượng tương đối cao như Eximbank (EIB) đạt 75,01%, SHB đạt 71,96%, MSB đạt 64,32% và VIB đạt 55,27%.
+Vietcombank (VCB) có tỷ lệ Free-float 10,13%, VietinBank (CTG) đạt 14,52% và BIDV (BID) chỉ ở mức 5,5%.
+Tỷ lệ Free-float thấp tại 3 ngân hàng này chủ yếu xuất phát từ cơ cấu sở hữu, trong đó phần lớn cổ phần do Nhà nước và các cổ đông chiến lược nắm giữ. Đây là những lượng cổ phiếu không được tính vào khối lượng cổ phiếu tự do chuyển nhượng theo phương pháp phân loại của HOSE.
+Cụ thể, tại BIDV, Nhà nước là cổ đông lớn nhất, bên cạnh cổ đông chiến lược nước ngoài Hana Bank. Vietcombank cũng có cơ cấu sở hữu tập trung với phần vốn lớn do Nhà nước và cổ đông chiến lược Mizuho Bank nắm giữ. Trong khi đó, tại VietinBank, Nhà nước sở hữu 64,46% vốn điều lệ và MUFG Bank nắm giữ 19,73% vốn tại thời điểm ngày 30/9/2026.
+Đối với nhóm ngân hàng có vốn điều lệ lớn, Vietcombank ghi nhận vốn điều lệ đã góp hơn 83.556 tỷ đồng, MB đạt khoảng 80.550 tỷ đồng, VPBank đạt hơn 79.339 tỷ đồng, VietinBank đạt hơn 77.669 tỷ đồng và BIDV đạt hơn 70.213 tỷ đồng.
+Bên cạnh Free-float, HOSE cũng công bố tỷ lệ sở hữu nước ngoài (FOL) và giá trị vốn điều lệ được điều chỉnh theo tỷ lệ này.
+Trong nhóm ngân hàng, tỷ lệ FOL được ghi nhận ở mức 30% tại nhiều ngân hàng như ACB, BIDV, VietinBank, Eximbank, LPBank, Nam A Bank, SHB, SACOMBANK, Vietcombank và VPBank.
+Một số ngân hàng có tỷ lệ FOL thấp hơn như VIB ở mức 5%; MB và Techcombank cùng ở mức 23%; OCB ở mức 22%. MSB và VietBank (VBB) được ghi nhận tỷ lệ 30%.
+Theo HOSE, việc phân loại dự kiến căn cứ vào Quy chế phân loại cổ phiếu niêm yết ban hành ngày 9/12/2026. Trong đó, vốn điều lệ đã góp được xác định the
+
+=== ARTICLE 08 ===
+CAT: BANKING_CREDIT | PUB: Báo VietNamNet | TS: 2026-12-15T09:27:00+07:00
+ORIG_HL: Lãi suất ngân hàng hôm nay 15/12/2026: Chứng chỉ tiền gửi lên đến 8,2%/năm
+URL: https://vietnamnet.vn/lai-suat-ngan-hang-hom-nay-15-12-2026-chung-chi-tien-gui-8-2-nam-2585274.html
+SUMMARY: Lãi suất ngân hàng hôm nay 15/12/2026, nhiều ngân hàng đẩy mạnh huy động vốn thông qua các sản phẩm chứng chỉ tiền gửi có lợi suất cao. Lãi suất chứng chỉ tiền gửi được một ngân hàng công bố lên tới 8,2%/năm cho kỳ hạn 3 tháng.
+BODY (2280 chars):
+Lãi suất ngân hàng hôm nay 15/12/2026, nhiều ngân hàng đẩy mạnh huy động vốn thông qua các sản phẩm chứng chỉ tiền gửi có lợi suất cao. Lãi suất chứng chỉ tiền gửi được một ngân hàng công bố lên tới 8,2%/năm cho kỳ hạn 3 tháng.
+Chứng chỉ tiền gửi Bảo Lộc của Techcombank có lợi suất tối đa lên đến 8,2%/năm, áp dụng cho các kỳ hạn từ 3 tháng đến 6 tháng.
+Lãi suất chứng chỉ tiền gửi kỳ hạn từ 15 ngày đến dưới 1 tháng cũng lên đến 5%/năm, kỳ hạn 1 tháng đến dưới 2 tháng là 7,5%/năm, kỳ hạn 2 tháng đến dưới 3 tháng là 7,6%/năm.
+Mức lợi suất 8,2%/năm thuộc nhóm cao trên thị trường chứng chỉ tiền gửi, nhưng chưa phải mức cao nhất nếu xét cả những sản phẩm có điều kiện phát hành và nắm giữ đặc thù.
+Trong khi đó, theo biểu lãi suất tiền gửi trực tuyến được cập nhật ngày 14/12, Techcombank niêm yết mức 4,55%/năm cho kỳ hạn 3 tháng, thấp hơn đáng kể so với mức 8,2%.
+Trên thực tế, mức lợi suất của chứng chỉ tiền gửi cao nhất hiện là 9,1%/năm do VPBank công bố cho kỳ hạn từ 184 ngày (hơn 6 tháng) đến 389 ngày (hơn 12 tháng).
+VPBank cũng công bố mức lãi suất từ 8,4%/năm đến 8,6%/năm áp dụng cho thời gian nắm giữ chứng chỉ tiền gửi từ 90 đến 183 ngày; 7,5%/năm đến 7,6%/năm cho thời gian nắm giữ từ 30 đến 89 ngày.
+Để được hưởng mức lợi suất trên, chứng chỉ tiền gửi phải có mệnh giá từ 10 tỷ đồng trở lên.
+Đối với chứng chỉ tiền gửi có mệnh giá dưới 100 triệu đồng, VPBank niêm yết mức lợi suất cao nhất 8,5%/năm, áp dụng cho thời gian nắm giữ từ 184-389 ngày.
+Với kỳ hạn dưới 13 ngày, mức lãi suất niêm yết là 1,5%/năm, kỳ hạn 14-29 ngày có lãi suất từ 2-2,5%/năm, kỳ hạn 30-59 ngày lãi suất 6,8%/năm, kỳ hạn 60-89 ngày là 6,9%/năm, kỳ hạn 90-119 ngày là 7,6%/năm, kỳ hạn 120-183 ngày lợi suất tối đa lên đến 7,7%/năm.
+Tại Ngân hàng MB, lãi suất chứng chỉ tiền gửi vẫn được giữ nguyên mức cao nhất là 7,1%/năm, áp dụng cho kỳ hạn 6 tháng. Các kỳ hạn 3, 4, 5 tháng được niêm yết lãi suất 7%/năm, kỳ hạn 1 và 2 tháng lần lượt 6,5%/năm và 6,7%/năm, kỳ hạn 1, 2, 3 tuần lãi suất 4%/năm và kỳ hạn dưới 1 tuần là 1,8%/năm.
+Còn tại Vietcombank, nhà băng này phát hành chứng chỉ tiền gửi mệnh giá 100.000 đồng và chỉ duy nhất kỳ hạn 6 tháng, lãi suất lên đến 7,5%/năm.
+Trong khi đó, BIDV niêm yết lãi suất chứng chỉ tiền gửi kỳ hạn 1-5 tháng là 4,75%/năm, kỳ hạn 6-10 tháng 7,2%/năm.
+
+=== ARTICLE 09 ===
+CAT: BANKING_CREDIT | PUB: Tạp chí Người Quan Sát | TS: 2026-12-15T09:41:01+07:00
+ORIG_HL: VIB chuẩn bị ứng phó các tình huống có thể dẫn đến can thiệp sớm
+URL: https://nguoiquansat.vn/vib-chuan-bi-ung-pho-cac-tinh-huong-co-the-dan-den-can-thiep-som-333468.html
+SUMMARY: Cổ đông VIB thông qua phương án khắc phục dự kiến trong trường hợp được can thiệp sớm và ba quy chế quản trị mới nhằm đáp ứng yêu cầu pháp luật, đồng bộ với điều lệ ngân hàng.
+BODY (2500 chars):
+Cổ đông VIB thông qua phương án khắc phục dự kiến trong trường hợp được can thiệp sớm và ba quy chế quản trị mới nhằm đáp ứng yêu cầu pháp luật, đồng bộ với điều lệ ngân hàng.
+Mới đây, Ngân hàng TMCP Quốc tế Việt Nam (VIB - Mã: VIB ) đã công bố Nghị quyết Đại hội đồng cổ đông (ĐHĐCĐ) thông qua phương án khắc phục dự kiến trong trường hợp được can thiệp sớm và thay thế ba quy chế quản trị ban hành năm 2024. Các nội dung được thông qua bằng hình thức lấy ý kiến cổ đông bằng văn bản.
+Theo tài liệu, VIB cập nhật phương án theo Điều 143 Luật Các tổ chức tín dụng năm 2024 và yêu cầu tại Công văn số 995/QLGS4 ngày 27/3/2026 của Ngân hàng Nhà nước. Đây là bản cập nhật lần 1 của phương án đã được ĐHĐCĐ thường niên năm 2025 thông qua nội dung chính và HĐQT phê duyệt chi tiết ngày 16/6/2025.
+Phương án được xây dựng để chủ động ứng phó với các tình huống có thể dẫn đến can thiệp sớm, đồng thời được rà soát, cập nhật ít nhất 2 năm một lần. Việc thông qua phương án không đồng nghĩa VIB đang bị áp dụng can thiệp sớm. Theo tài liệu, ngân hàng triển khai phương án khi có yêu cầu của Ngân hàng Nhà nước.
+Ngoài ra, ba quy chế được thay thế gồm quy chế nội bộ về quản trị công ty, quy chế tổ chức và hoạt động của Hội đồng quản trị, quy chế tổ chức và hoạt động của Ban Kiểm soát. Việc sửa đổi nhằm đồng bộ với Điều lệ VIB có hiệu lực từ ngày 15/4/2026 và áp dụng các khuyến nghị tại Bộ Nguyên tắc Quản trị Công ty Việt Nam 2026.
+Về hoạt động kinh doanh, VIB ghi nhận kết quả tăng trưởng trong quý III/2026 với thu nhập lãi thuần đạt 4.781 tỷ đồng, tăng 14,6% so với cùng kỳ năm trước.
+Hoạt động dịch vụ ghi nhận mức tăng trưởng cao khi lãi thuần đạt 990 tỷ đồng, tăng 100,7% so với cùng kỳ. Qua đó, tổng thu nhập hoạt động (TOI) trong quý đạt 6.101 tỷ đồng, tăng 21,9%.
+Sau khi trừ các khoản chi phí, VIB báo lãi trước thuế 2.405,8 tỷ đồng, tăng 18,5% so với quý III/2025. Lợi nhuận sau thuế đạt 1.925 tỷ đồng, cũng tăng 18,5%.
+Lũy kế 9 tháng đầu năm 2026, thu nhập lãi thuần của ngân hàng đạt 13.187 tỷ đồng, tăng 11% so với cùng kỳ năm trước.
+Lợi nhuận trước thuế đạt 7.592 tỷ đồng, tăng 7,7% so với mức 7.046 tỷ đồng của 9 tháng đầu năm 2025. Lợi nhuận sau thuế đạt 6.072 tỷ đồng, tăng 7,7% so với mức 5.638 tỷ đồng cùng kỳ.
+Tại ngày 30/9/2026, tổng tài sản VIB đạt 599.584 tỷ đồng, tăng 7,8% so với cuối năm 2025. Như vậy, quy mô tài sản của ngân hàng đã mở rộng thêm 43.485 tỷ đồng sau 9 tháng.
+Trang TTĐTTH của Công ty cổ phần Đầu tư đổi mới công nghệ INTECH
+Giấy phép số 2326/GP-TTĐT do Sở TTTT 
+
+=== ARTICLE 10 ===
+CAT: BANKING_CREDIT | PUB: CafeF / VCCorp | TS: 2026-12-15T01:00:00+07:00
+ORIG_HL: Giá vàng nhẫn trơn, vàng miếng sáng 15/12 tại PNJ, DOJI, SJC, Bảo Tín Minh Châu và Bảo Tín Mạnh Hải
+URL: https://cafef.vn/gia-vang-nhan-tron-vang-mieng-sang-15-12-tai-pnj-doji-sjc-bao-tin-minh-chau-va-bao-tin-manh-hai-188261214223435358.chn
+SUMMARY: Giá vàng trong nước mở đầu phiên sáng 15/12 đi ngang sau khi đồng loạt trong phiên hôm qua, với giá bán vàng miếng SJC duy trì ở mức 135,5 triệu đồng/lượng. Trong khi đó, giá vàng thế giới tiếp tục chịu sức ép từ đồng USD mạnh và kỳ vọng Fed sẽ duy trì lãi suất ở mức cao.
+BODY (2500 chars):
+Mạnh Đức | 15-12-2026 - 01:00 AM | Tài chính - ngân hàng
+Giá vàng trong nước mở đầu phiên sáng 15/12 đi ngang sau khi đồng loạt trong phiên hôm qua, với giá bán vàng miếng SJC duy trì ở mức 135,5 triệu đồng/lượng. Trong khi đó, giá vàng thế giới tiếp tục chịu sức ép từ đồng USD mạnh và kỳ vọng Fed sẽ duy trì lãi suất ở mức cao.
+Mở đầu phiên giao dịch sáng 15/12, giá vàng trong nước không ghi nhận biến động so với cuối phiên hôm qua. Giá bán vàng miếng SJC tại cả 5 thương hiệu được khảo sát duy trì ở mức 135,5 triệu đồng/lượng, trong khi giá bán vàng nhẫn dao động từ 132-135,3 triệu đồng/lượng.
+Trước đó, trong phiên giao dịch ngày 14/12, giá bán vàng miếng SJC tại các thương hiệu đồng loạt giảm 500.000 đồng/lượng, trong khi giá vàng nhẫn giảm từ 300.000 đồng đến 2 triệu đồng/lượng ở cả hai chiều mua - bán.
+Tại SJC, giá mua - bán vàng nhẫn được niêm yết ở mức 131,3-135,3 triệu đồng/lượng, trong khi vàng miếng SJC mua - bán ở mức 131,5-135,5 triệu đồng/lượng. Cả hai loại vàng đều giữ nguyên giá so với cuối phiên trước.
+Tại PNJ, giá mua - bán vàng nhẫn duy trì ở mức 127-132 triệu đồng/lượng. Vàng miếng SJC được niêm yết ở mức 131,5-135,5 triệu đồng/lượng, không thay đổi so với cuối phiên hôm qua.
+Tại DOJI, giá mua - bán vàng nhẫn ở mức 130,7-134,7 triệu đồng/lượng, trong khi vàng miếng SJC mua - bán ở mức 131,5-135,5 triệu đồng/lượng. Cả hai loại vàng đều không ghi nhận điều chỉnh.
+Tại Bảo Tín Minh Châu, giá mua - bán vàng nhẫn được niêm yết ở mức 131-135 triệu đồng/lượng. Vàng miếng SJC mua - bán ở mức 131-135,5 triệu đồng/lượng, giữ nguyên so với cuối phiên trước.
+Tại Bảo Tín Mạnh Hải, giá mua - bán vàng nhẫn tiếp tục duy trì ở mức 131-135 triệu đồng/lượng, trong khi vàng miếng SJC mua - bán ở mức 131,5-135,5 triệu đồng/lượng, không thay đổi so với cuối phiên hôm qua.
+Trong nhóm khảo sát, giá mua vàng nhẫn cao nhất là 131,3 triệu đồng/lượng tại SJC, thấp nhất là 127 triệu đồng/lượng tại PNJ, chênh lệch 4,3 triệu đồng/lượng. Ở chiều bán ra, SJC cũng niêm yết mức cao nhất là 135,3 triệu đồng/lượng, trong khi PNJ thấp nhất ở mức 132 triệu đồng/lượng, chênh lệch 3,3 triệu đồng/lượng.
+Đối với vàng miếng SJC, cả 5 thương hiệu được khảo sát cùng niêm yết giá bán ra ở mức 135,5 triệu đồng/lượng. Giá mua vào tại SJC, PNJ, DOJI và Bảo Tín Mạnh Hải cùng ở mức 131,5 triệu đồng/lượng, cao hơn 500.000 đồng/lượng so với Bảo Tín Minh Châu.
+Trên thị trường quốc tế, giá vàng giảm nhẹ trong phiên giao dịch ngày thứ Hai do đồng USD mạnh lên, trong khi lo ngại lạm phát gia tăng 
+
+=== ARTICLE 11 ===
+CAT: CAPITAL_MARKETS | PUB: CafeF / VCCorp | TS: 2026-12-15T00:01:00+07:00
+ORIG_HL: Hơn 150.000 tỷ đồng được bổ sung vào hệ thống ngân hàng, Dragon Capital nhìn thấy tín hiệu gì cho chứng khoán?
+URL: https://cafef.vn/hon-150000-ty-dong-duoc-bo-sung-vao-he-thong-ngan-hang-dragon-capital-nhin-thay-tin-hieu-gi-cho-chung-khoan-188261214220843712.chn
+SUMMARY: Trong khi định giá thị trường đã chiết khấu đáng kể, Dragon Capital nhận thấy những chuyển động đáng chú ý trên thị trường tiền tệ đang tạo điều kiện để áp lực lãi suất dần được giải tỏa.
+BODY (2500 chars):
+Mai Chi | 15-12-2026 - 00:01 AM | Thị trường chứng khoán
+Trong khi định giá thị trường đã chiết khấu đáng kể, Dragon Capital nhận thấy những chuyển động đáng chú ý trên thị trường tiền tệ đang tạo điều kiện để áp lực lãi suất dần được giải tỏa.
+Trong báo cáo mới đây, ông Nguyễn Khương Duy – Giám đốc Nghiệp vụ Dragon Capital nhận định áp lực chi phí huy động vốn tiếp tục là một trong những yếu tố chi phối diễn biến thị trường chứng khoán Việt Nam.
+Tính theo USD, VN-Index giảm 5,1% trong tháng 11, đưa hiệu suất từ đầu năm xuống mức âm 4%. Nhóm cổ phiếu ngân hàng đóng góp gần một nửa mức giảm của chỉ số trong bối cảnh các ngân hàng chịu áp lực giảm lãi suất cho vay theo chỉ đạo của Ngân hàng Nhà nước (NHNN), trong khi chi phí huy động vẫn duy trì ở mức cao. Nhóm bất động sản chiếm phần lớn mức giảm còn lại.
+Dòng tiền trên thị trường cũng suy yếu khi giá trị giao dịch khớp lệnh bình quân mỗi phiên giảm xuống còn 426 triệu USD, thấp nhất kể từ tháng 1/2025. Cùng với đó, khối ngoại bán ròng 396 triệu USD trên HoSE trong tháng 11.
+Sau nhịp điều chỉnh, hệ số P/E tính trên lợi nhuận 12 tháng gần nhất của thị trường giảm xuống còn 11 lần vào cuối tháng 11, tương đương vùng đáy tháng 11/2022. Đáng chú ý, P/E từng chạm mức 10,8 lần vào ngày 27/11, thấp nhất kể từ ít nhất năm 2018.
+Trong khi định giá thị trường đã chiết khấu đáng kể, Dragon Capital nhận thấy những chuyển động đáng chú ý trên thị trường tiền tệ đang tạo điều kiện để áp lực lãi suất dần được giải tỏa.
+Ngân hàng Nhà nước tăng cường cung ứng thanh khoản
+Trong tháng 11, NHNN đã cung ứng thanh khoản cho hệ thống ngân hàng với quy mô lớn nhất kể từ đầu năm 2026. Giá trị bơm ròng qua nghiệp vụ thị trường mở (OMO) đạt 104.000 tỷ đồng, trong khi nghiệp vụ hoán đổi ngoại tệ kỳ hạn 6 tháng với quy mô 2 tỷ USD bổ sung thêm gần 49.000 tỷ đồng vào hệ thống. Một giao dịch hoán đổi với quy mô tương đương tiếp tục được thực hiện vào ngày 3/12.
+Không chỉ gia tăng quy mô, NHNN còn đẩy mạnh sử dụng các công cụ cung ứng vốn có kỳ hạn dài hơn. Riêng lượng vốn cung ứng qua OMO kỳ hạn 91 ngày trong tháng 11 đạt 67.000 tỷ đồng, gấp hơn 11 lần mức 6.000 tỷ đồng của tháng trước. Theo Dragon Capital, diễn biến này cho thấy NHNN đang chuyển dần từ cung ứng thanh khoản kỳ hạn một tuần sang các nguồn vốn có kỳ hạn kéo dài qua Tết Nguyên đán.
+Dư địa hỗ trợ thanh khoản được mở rộng trong bối cảnh áp lực lạm phát hạ nhiệt. Chỉ số giá tiêu dùng (CPI) tháng 11 giảm 1,4% so với tháng trước, mức giảm mạnh nhất kể từ tháng 4/2020, chủ yếu tr
+
+=== ARTICLE 12 ===
+CAT: CAPITAL_MARKETS | PUB: CafeF / VCCorp | TS: 2026-12-15T09:36:00+07:00
+ORIG_HL: Thành viên nhóm CII gom cổ phiếu PC1
+URL: https://cafef.vn/thanh-vien-nhom-cii-gom-co-phieu-pc1-188261215093610064.chn
+SUMMARY: Đối Tác Công Tư CII vừa mua vào 1,45 triệu cổ phiếu PC1 trong phiên giao dịch 11/12/2026, qua đó nâng sở hữu lên 0,67% vốn doanh nghiệp này.
+BODY (2500 chars):
+PV | 15-12-2026 - 09:36 AM | Thị trường chứng khoán
+Đối Tác Công Tư CII vừa mua vào 1,45 triệu cổ phiếu PC1 trong phiên giao dịch 11/12/2026, qua đó nâng sở hữu lên 0,67% vốn doanh nghiệp này.
+Công ty TNHH Đối Tác Công Tư CII (Đối Tác Công Tư CII) vừa có báo cáo gửi UBCKNN, Sở GDCK và Công ty CP Tập đoàn PC1 (MCK: PC1) về thay đổi sở hữu của cổ đông lớn, nhà đầu tư nắm giữ từ 5% trở lên cổ phiếu.
+Cụ thể, Đối Tác Công Tư CII vừa mua vào 1,45 triệu cổ phiếu PC1 trong phiên giao dịch 11/12/2026, qua đó nâng sở hữu từ hơn 1,7 triệu cổ phiếu PC1 (0,37%) lên gần 3,2 triệu cổ phiếu, tương ứng 0,67% vốn doanh nghiệp này.
+Theo báo cáo này, Công ty TNHH Thương mại Đầu tư CII (CII Invest) là công ty mẹ của Công ty TNHH Một Thành Viên Dịch Vụ và Đầu Tư CII – thành viên góp vốn của Đối Tác Công Tư CII.
+Hiện, CII Invest đang sở hữu hơn 43,75 triệu cổ phiếu PC1, tương ứng tỷ lệ 9,23%. Ngoài ra, công ty mẹ của CII Invest là Công ty CP Đầu tư Hạ tầng Kỹ thuật TP.HCM (MCK: CII, sàn HoSE), cũng nắm giữ hơn 29,1 triệu cổ phiếu PC1 (tỷ lệ 6,15%).
+Sau giao dịch của Đối Tác Công Tư CII, nhóm CII nâng sở hữu lên hơn 76 triệu cổ phiếu PC1, tương đương 16,08% vốn doanh nghiệp này. Nhóm CII bắt đầu trở thành cổ đông lớn của PC1 sau khi CII Invest mua vào 3,88 triệu cổ phiếu trong phiên giao dịch ngày 2/6/2026.
+Tại ĐHĐCĐ bất thường năm 2026 diễn ra ngày 7/12/2026 vừa qua, ông Lê Quốc Bình- Tổng Giám đốc CII, cho biết doanh nghiệp muốn tiếp tục tăng sở hữu lên 20,1% vốn tại PC1, hướng tới đưa doanh nghiệp này trở thành công ty liên kết của CII.
+Cũng tại đại hội, cổ đông còn thông qua định hướng đầu tư cho giai đoạn năm 2027 - 2032 và điều chỉnh thay đổi, bổ sung, bỏ một số ngành nghề kinh doanh của công ty theo Quyết định 36/2025/QĐ-TTg ngày 29/9/2025 của Thủ tướng Chính phủ ban hành.
+Đại hội cũng thông qua việc điều chỉnh phương án phát hành trái phiếu chuyển đổi gói 2. Cụ thể, doanh nghiệp dự kiến phát hành tối đa gần 67,2 triệu trái phiếu loại chuyển đổi thành cổ phần phổ thông, không kèm chứng quyền và không có tài sản đảm bảo.
+Trái phiếu sẽ được phát hành trong 1 đợt, kỳ hạn 25 năm. Đối tượng phát hành là cổ đông hiện hữu của công ty, tỷ lệ thực hiện quyền mua là 10:1, tức cổ đông sở hữu 1 cổ phiếu sẽ được 1 quyền mua và cứ 10 quyền sẽ được mua 1 trái phiếu.
+Với giá chào bán 100.000 đồng/trái phiếu, CII dự kiến thu về gần 6.720 tỷ đồng sẽ được dùng để đầu tư vào các chương trình, dự án của công ty.
+Thời gian dự kiến phát hành trong năm 2026 hoặc năm 2027 và ngay sau khi CII nhận 
+
+=== ARTICLE 13 ===
+CAT: CAPITAL_MARKETS | PUB: CafeF / VCCorp | TS: 2026-12-15T08:00:00+07:00
+ORIG_HL: Chứng khoán An Bình (ABS) và bước ngoặt ở tuổi 20: Khi nội lực tạo nên tăng trưởng đột phá
+URL: https://cafef.vn/chung-khoan-an-binh-abs-va-buoc-ngoat-o-tuoi-20-khi-noi-luc-tao-nen-tang-truong-dot-pha-188261214221707498.chn
+SUMMARY: Giữa những khó khăn của thị trường, Công ty Cổ phần Chứng khoán An Bình (ABS) tạo nên bước nhảy vọt về hiệu quả kinh doanh ngay tại cột mốc 20 năm thành lập. Sự đột phá này không đến từ yếu tố ngẫu nhiên, mà là kết quả của quyết tâm mở rộng năng lực tài chính, tư duy điều hành linh hoạt và khả năng khai phá những động lực tăng trưởng mới.
+BODY (2500 chars):
+Hạ Anh | 15-12-2026 - 08:00 AM | Thị trường chứng khoán
+Giữa những khó khăn của thị trường, Công ty Cổ phần Chứng khoán An Bình (ABS) tạo nên bước nhảy vọt về hiệu quả kinh doanh ngay tại cột mốc 20 năm thành lập. Sự đột phá này không đến từ yếu tố ngẫu nhiên, mà là kết quả của quyết tâm mở rộng năng lực tài chính, tư duy điều hành linh hoạt và khả năng khai phá những động lực tăng trưởng mới.
+Năm 2026 đặt ra không ít phép thử đối với khối công ty chứng khoán. Biến động của thị trường, sự sụt giảm của dòng tiền nhà đầu tư cá nhân trong nhiều giai đoạn cùng cuộc đua ngày càng khốc liệt về vốn, công nghệ và biên lợi nhuận buộc các doanh nghiệp phải tái định vị chiến lược. Trong bức tranh phân hóa đó, Công ty Cổ phần Chứng khoán An Bình (ABS, mã chứng khoán: ABW) nổi lên với một trong những bước tiến ấn tượng nhất sau hai thập kỷ hiện diện trên thị trường.
+Chỉ sau ba quý đầu năm 2026, ABS đã cán đích và vượt mục tiêu lợi nhuận của cả năm, với mức lợi nhuận tăng trưởng gấp gần 5 lần so với cùng kỳ năm trước và cao gần gấp 3 lần kết quả của trọn vẹn năm 2025. Điểm đáng nói là cú bứt tốc ngoạn mục này diễn ra đúng vào năm doanh nghiệp tròn 20 tuổi (2006 - 2026) - thời điểm một định chế tài chính lâu năm đứng trước áp lực phải bứt khỏi vùng an toàn để cạnh tranh trên một thị trường ngày càng đòi hỏi cao về tầm vóc. Thay vì chờ đợi sự thuận lợi từ thanh khoản chung, ABS lựa chọn chủ động xoay trục từ chính nội lực doanh nghiệp.
+Bước ngoặt từ quyết tâm mở rộng năng lực tài chính
+Làn sóng tăng vốn trong ngành chứng khoán những năm gần đây đang vẽ lại bản đồ thị phần. Đặc thù của lĩnh vực này là mọi giới hạn nghiệp vụ - từ trần cho vay ký quỹ đối với từng khách hàng, năng lực tự doanh cho đến khả năng bảo lãnh phát hành hay thu xếp vốn cho doanh nghiệp - đều neo chặt vào quy mô vốn chủ sở hữu. Khi quy mô vốn còn khiêm tốn, nhiều thương vụ lớn hay tệp khách hàng tổ chức, khách hàng VIP gần như nằm ngoài tầm với của các công ty chứng khoán quy mô vừa.
+Với ABS, tuổi 20 đánh dấu sự hội tụ giữa bề dày kinh nghiệm qua nhiều chu kỳ thị trường và quyết tâm đầu tư mạnh mẽ từ phía cổ đông để giải quyết triệt để nút thắt quy mô này. Trong năm 2026, doanh nghiệp đã thực hiện tăng vốn điều lệ lên gần gấp ba lần, từ mức hơn 1.000 tỷ đồng lên hơn 3.000 tỷ đồng, kéo theo quy mô tổng tài sản bứt lên hơn 7.500 tỷ đồng và vốn chủ sở hữu vượt mốc 4.000 tỷ đồng.
+Chia sẻ về nền tảng cho sự chuyển mình này, ông Nguyễn Quang Đạt, Tổng Giám đốc ABS nhấn mạnh: “Đối với công ty chứng khoán, vố
+
+=== ARTICLE 14 ===
+CAT: CAPITAL_MARKETS | PUB: Báo Tuổi Trẻ | TS: 2026-12-15T07:29:00+07:00
+ORIG_HL: Chứng khoán 15-12: Thị trường chờ tin Hiệp định thương mại đối ứng Việt - Mỹ
+URL: https://tuoitre.vn/chung-khoan-15-12-thi-truong-cho-tin-hiep-dinh-thuong-mai-doi-ung-viet-my-100261214223208638.htm
+SUMMARY: VN-Index chưa vượt qua mốc 1.680 điểm. Tiến triển trong đàm phán thương mại Việt - Mỹ được dự báo sẽ hỗ trợ tâm lý thị trường.
+BODY (2500 chars):
+VN-Index chưa vượt qua ngưỡng 1.680 điểm - Ảnh: QUANG ĐỊNH
+Phiên 14-12, VN-Index có thời điểm tăng mạnh, hướng đến vùng 1.680 điểm nhưng dần thu hẹp đà tăng về cuối phiên. Chốt phiên, chỉ số tăng 1,92 điểm (0,12%), lên 1.662,02 điểm.
+Chứng khoán TP.HCM (HSC) cho rằng lực cầu phiên 14-12 chưa đủ mạnh để hấp thụ áp lực bán tại vùng giá cao. HSC dự báo thị trường có thể tiếp tục giằng co để kiểm định cung cầu, với vùng hỗ trợ gần 1.650 điểm và vùng hỗ trợ mạnh hơn tại 1.600-1.620 điểm. Ở chiều ngược lại, vùng 1.680-1.700 điểm là kháng cự cần vượt qua để mở rộng nhịp hồi phục.
+Cùng quan điểm thận trọng, Chứng khoán ACB (ACBS) nhận định thị trường đang trong giai đoạn ảm đạm. Lực cầu suy yếu sau khi VN-Index tiến sát 1.680 điểm. Nhiều cổ phiếu vốn hóa lớn thu hẹp đà tăng, thậm chí quay đầu giảm. ACBS khuyến nghị nhà đầu tư hạn chế mua đuổi, ưu tiên quản trị rủi ro và nắm giữ cổ phiếu với tầm nhìn trung, dài hạn.
+Trong khi đó, Chứng khoán Sài Gòn - Hà Nội (SHS) cho rằng để vượt qua vùng 1.680 điểm, thị trường cần sự đồng thuận từ nhóm ngân hàng, Vingroup cùng thanh khoản cải thiện.
+SHS cho biết giá trị giao dịch bình quân trên HoSE trong hai tuần đầu tháng 12 chỉ gần 14.000 tỉ đồng/phiên và vẫn trong xu hướng giảm. Nhóm Vingroup tiếp tục đóng vai trò dẫn dắt, nhưng thị trường phân hóa giữa các nhóm ngành.
+Chứng khoán Yuanta Việt Nam lưu ý rủi ro điều chỉnh tập trung ở nhóm chứng khoán, ngân hàng và dầu khí. Tuy nhiên, áp lực bán chưa lan rộng sang phần lớn nhóm ngành khác. Tuy nhiên, cần quan sát khả năng cân bằng của chỉ số quanh vùng 1.630-1.645 điểm trước để đánh giá nguy cơ giảm sâu hơn.
+Ở chiều tích cực hơn, Chứng khoán Vietcombank (VCBS) nhận định các chỉ báo kỹ thuật trên đồ thị ngày vẫn hướng lên, ủng hộ khả năng duy trì nhịp hồi. VN-Index có thể hướng đến vùng 1.680-1.690 điểm, dù sẽ xuất hiện những nhịp rung lắc để kiểm định cung cầu. Trong ngắn hạn, chỉ số có thể dao động quanh 1.660-1.670 điểm.
+HSC khuyến nghị nhà đầu tư duy trì sự thận trọng, hạn chế mua đuổi cổ phiếu tăng mạnh và sử dụng đòn bẩy. Những nhịp hồi phục có thể được tận dụng để cơ cấu danh mục, giảm tỉ trọng ở các cổ phiếu yếu hơn thị trường hoặc chưa có tín hiệu cải thiện dòng tiền.
+Yuanta Việt Nam khuyến nghị duy trì tỉ trọng 30% cổ phiếu và 70% tiền mặt. Nhà đầu tư chưa nên giải ngân ở nhóm dầu khí và tài chính do đang có động lượng giảm mạnh. Thay vào đó, có thể theo dõi cổ phiếu bán lẻ - tiêu dùng, điện và những doanh nghiệp có nền giá tích lũy tốt, triển vọng kinh doanh khả quan.
+
+
+=== ARTICLE 15 ===
+CAT: CAPITAL_MARKETS | PUB: Thời báo Tài chính Việt Nam | TS: 2026-12-15T06:35:44+07:00
+ORIG_HL: Giá vàng hôm nay ngày 15/12: Vàng thế giới mất mốc 3.700 USD/ounce, trong nước giảm tới 2 triệu đồng/lượng
+URL: https://thoibaotaichinhvietnam.vn/gia-vang-hom-nay-ngay-15-12-vang-the-gioi-mat-moc-3-700-usd-ounce-trong-nuoc-giam-toi-2-trieu-dong-luong-208510.html
+SUMMARY: Giá vàng thế giới lùi về 3.666 USD/ounce, trong khi vàng trong nước tiếp tục đi xuống, có nơi giảm tới 2 triệu đồng/lượng.
+BODY (2500 chars):
+Thời báo Tài chính Việt Nam trên (TBTCO) - Giá vàng thế giới lùi về 3.666 USD/ounce, trong khi vàng trong nước tiếp tục đi xuống, có nơi giảm tới 2 triệu đồng/lượng. a a Sao chép liên kết --> --> Giá vàng thế giới Giá vàng thế giới niêm yết ở mức 3.666 USD/ounce, giảm khoảng 65 USD/ounce so với sáng hôm qua. Quy đổi theo tỷ giá Vietcombank, chưa bao gồm thuế và phí, mức giá này tương đương khoảng 114 triệu đồng/lượng.
+Theo Reuters, giá vàng giảm khoảng 2% trong phiên giao dịch ngày 14/12, chịu sức ép từ đà tăng của đồng USD. Bên cạnh đó, lo ngại lạm phát gia tăng do giá năng lượng đi lên cũng củng cố dự báo Cục Dự trữ Liên bang Mỹ (Fed) sẽ duy trì lãi suất ở mức cao trong thời gian tới.
+Ông Peter Grant, Phó chủ tịch kiêm chiến lược gia cấp cao về kim loại tại Zaner Metals, cho biết chỉ số USD tăng lên mức cao nhất trong hơn 20 tháng. Thị trường cũng dự báo Fed có thể tăng lãi suất ít nhất hai lần trong năm 2027. Đồng USD mạnh khiến vàng trở nên đắt đỏ hơn đối với người mua sử dụng các đồng tiền khác, qua đó gây thêm áp lực lên giá kim loại quý.
+Trong khi đó, giá dầu tăng hơn 1% sau các cuộc tấn công mới tại Trung Đông, làm dấy lên lo ngại về nguồn cung và áp lực lạm phát. Chi phí năng lượng tăng có thể khiến chi phí sản xuất leo thang, buộc doanh nghiệp chuyển một phần gánh nặng sang người tiêu dùng. Diễn biến này có thể khiến Fed duy trì lãi suất cao lâu hơn. Theo công cụ FedWatch của CME, thị trường hiện đánh giá khả năng Fed tăng lãi suất trong tháng 1/2027 ở mức 85%.
+Lãi suất cao thường làm giảm sức hấp dẫn của vàng, vốn không sinh lãi, đồng thời tăng lợi suất của các tài sản sinh lời như trái phiếu kho bạc Mỹ.
+Kết phiên giao dịch ngày 14/12, giá vàng trong nước tiếp tục giảm ở cả phân khúc vàng miếng và vàng nhẫn.
+Cụ thể, đối với phân khúc vàng miếng, giá vàng miếng tại DOJI, SJC, PNJ và Tập đoàn Vàng bạc Đá quý Phú Quý giảm 500.000 đồng/lượng, giao dịch ở mức 131,5 - 135,5 triệu đồng/lượng. Bảo Tín Minh Châu giảm 1 triệu đồng/lượng ở chiều mua vào và 500.000 đồng/lượng ở chiều bán ra, giá vàng miếng kết phiên ngưỡng 131 - 135,5 triệu đồng/lượng.
+Đối với vàng nhẫn, DOJI giảm 300.000 đồng/lượng, niêm yết ở ngưỡng 130,7 - 134,7 triệu đồng/lượng. Bảo Tín Minh Châu giảm 1 triệu đồng/lượng, giao dịch tại 131 - 135 triệu đồng/lượng. Tập đoàn Vàng bạc Đá quý Phú Quý giảm 500.000 đồng/lượng, giá vàng nhẫn giảm xuống mức 131,5 - 135 triệu đồng/lượng.
+Tương tự, SJC giảm 500.000 đồng/lượng, giao dịch ở ngưỡng 131,3 - 135,3 triệu đồng/lượng. PNJ giảm sâu nhất lên
+
+=== ARTICLE 16 ===
+CAT: CORPORATE_ENTERPRISE | PUB: Báo Tuổi Trẻ | TS: 2026-12-15T08:05:00+07:00
+ORIG_HL: Đọc nhanh 15-12: Vinhomes nâng vốn đầu tư Hạ Long Xanh lên 20 tỉ USD
+URL: https://tuoitre.vn/doc-nhanh-15-12-vinhomes-nang-von-dau-tu-ha-long-xanh-len-20-ti-usd-100261215075129599.htm
+SUMMARY: Ba chỉ số chính của chứng khoán Mỹ giảm hơn 1%. Trong nước, Vinhomes điều chỉnh tổng mức đầu tư dự án Hạ Long Xanh lên hơn 528.000 tỉ đồng. Chủ tịch Vietourist tính mua cổ phiếu cao gấp 4,5 lần thị giá.
+BODY (2500 chars):
+Vinhomes tăng tổng mức đầu tư dự án Hạ Long Xanh - Ảnh: VHM
+- Kết thúc phiên 14-12, Dow Jones giảm 1,01%, còn 48.499,55 điểm. S&P 500 mất 1,15%, xuống 6.984,58 điểm. Nasdaq Composite giảm 1,18%, còn 23.308,75 điểm.
+Theo Reuters, nhóm cổ phiếu công nghệ và doanh nghiệp liên quan AI kéo thị trường đi xuống sau đợt bán tháo tuần trước. Cổ phiếu ngân hàng cũng gây sức ép khi nhà đầu tư lo ngại lãi suất cao kéo dài có thể làm chậm tăng trưởng kinh tế.
+- Giá dầu Brent giao tháng 2-2027 nhích nhẹ 0,01%, lên 84,78 USD/thùng. Dầu WTI giao tháng 1-2027 tăng khoảng 0,41%, lên 77,52 USD/thùng. Dù hồi phục nhẹ, giá dầu vẫn ở gần vùng thấp nhất trong bốn tháng.
+Theo dữ liệu phiên 11-12 của Cơ quan Thông tin Năng lượng Mỹ (EIA), giá dầu Brent giao ngay giảm 7,1%, còn 84,37 USD/thùng. Dầu WTI ở mức 79 USD/thùng, giảm 5,7%.
+Phiên 14-12, lợi suất trái phiếu Mỹ kỳ hạn 2 năm giảm 2 điểm cơ bản, còn 4,72%. Kỳ hạn 10 năm giảm 2 điểm cơ bản, còn 4,86%. Trong khi đó, chỉ số DXY tăng khoảng 0,4%, lên 105,92 điểm.
+- Trong nước, chứng khoán Việt Nam mở cửa phiên 14-12 trong trạng thái tích cực, được hỗ trợ bởi diễn biến khởi sắc của các thị trường chứng khoán châu Á và kỳ vọng về tiến triển của Hiệp định thương mại Việt - Mỹ.
+Tuy nhiên, áp lực bán gia tăng về cuối phiên khiến VN-Index thu hẹp gần như toàn bộ mức tăng trong ngày. Đóng cửa, VN-Index tăng 1,92 điểm (+0,12%) lên 1.662,02 điểm với độ rộng thị trường nghiêng nhẹ về phía giảm.
+- Ông Trần Văn Tuấn, Chủ tịch HĐQT Công ty CP Vietourist Holdings (VTD) , đăng ký mua toàn bộ 10 triệu cổ phiếu trong đợt phát hành riêng lẻ với giá 10.000 đồng/cổ phiếu. Cổ phiếu VTD đang giao dịch quanh 2.200 đồng, thấp hơn khoảng 78% so với giá chào bán. Nếu giao dịch thành công, ông Tuấn sẽ nâng sở hữu từ 6,29% lên 41,38% vốn điều lệ.
+- Công ty CP Chứng khoán Stanley Brothers (VUA) trình cổ đông phương án đổi tên thành Công ty CP Chứng khoán MRISE. Động thái diễn ra sau khi doanh nghiệp hoàn tất phát hành riêng lẻ 166,1 triệu cổ phiếu trong tháng 1-2026, thu về 1.661 tỉ đồng, nâng vốn điều lệ từ 339 tỉ lên 2.000 tỉ đồng.
+9 tháng đầu năm 2026, doanh thu hoạt động của VUA đạt 212,6 tỉ đồng, gấp khoảng 43 lần cùng kỳ. Lợi nhuận sau thuế đạt 101,8 tỉ đồng, đảo chiều so với khoản lỗ gần 7,5 tỉ đồng cùng kỳ năm trước.
+- Tổng công ty Đầu tư và Kinh doanh vốn nhà nước (SCIC) đưa toàn bộ 516.655 cổ phiếu đang nắm giữ tại Công ty CP Thiết bị phụ tùng Sài Gòn (SMA) ra đấu giá trọn lô, với giá khởi điểm 15,73 tỉ đồng, tương đương 30.446 đồng/cổ phiếu. Thị gi
+
+=== ARTICLE 17 ===
+CAT: CORPORATE_ENTERPRISE | PUB: Tạp chí Người Quan Sát | TS: 2026-12-15T09:46:01+07:00
+ORIG_HL: Bức tranh vay nợ của 14 doanh nghiệp bất động sản nhà ở: Dư nợ tăng 112.000 tỷ đồng, ai vay thêm - ai trả bớt?
+URL: https://nguoiquansat.vn/buc-tranh-vay-no-cua-14-doanh-nghiep-bat-dong-san-nha-o-du-no-tang-112-000-ty-dong-ai-vay-them-ai-tra-bot-333472.html
+SUMMARY: Bức tranh vay nợ của các doanh nghiệp bất động sản nhà ở niêm yết cho thấy sự phân hóa rõ nét trong chu kỳ đầu tư mới.
+BODY (2500 chars):
+Bức tranh vay nợ của các doanh nghiệp bất động sản nhà ở niêm yết cho thấy sự phân hóa rõ nét trong chu kỳ đầu tư mới.
+Thị trường bất động sản năm 2026 chứng kiến nhiều chuyển động đáng chú ý. Một trong những chuyển động lớn nhất đến từ nỗ lực tháo gỡ vướng mắc pháp lý của các cơ quan Nhà nước, tạo động lực để hàng loạt doanh nghiệp tái khởi động những dự án đã đình trệ nhiều năm.
+Theo Bộ Xây dựng, riêng quý II/2026, cả nước có 113 dự án nhà ở thương mại được cấp phép mới với quy mô hơn 103.000 căn, gấp hơn 3 lần cùng kỳ.
+Cùng với đó, việc đồng loạt triển khai các dự án hạ tầng giao thông quy mô lớn đang mở ra những không gian phát triển mới cho thị trường bất động sản.
+Tuy nhiên, những chuyển biến tích cực về nguồn cung và hạ tầng chưa đi cùng với sự phục hồi tương ứng về thanh khoản. Một trong những biến số đáng chú ý là dòng vốn tín dụng bất động sản.
+Theo Ngân hàng Nhà nước, đến cuối tháng 8/2026, tổng dư nợ tín dụng bất động sản đạt 5,21 triệu tỷ đồng, tăng 9,49% so với cuối năm 2025 và chiếm 25,39% tổng dư nợ tín dụng toàn nền kinh tế.
+Trong đó, dư nợ tín dụng phục vụ hoạt động kinh doanh bất động sản đạt 2,59 triệu tỷ đồng, tăng 19,59%, trong khi dư nợ phục vụ nhu cầu tiêu dùng, tự sử dụng bất động sản đạt 2,61 triệu tỷ đồng, chỉ tăng 1,02%.
+Tốc độ tăng tín dụng ở phía phát triển nguồn cung vượt xa phía tiêu dùng đặt ra bài toán về khả năng hấp thụ sản phẩm, tốc độ thu hồi vốn và hiệu quả sử dụng đòn bẩy tài chính của các doanh nghiệp bất động sản.
+Bức tranh vay nợ của các doanh nghiệp bất động sản nhà ở niêm yết cũng đang cho thấy sự phân hóa rõ nét trong chu kỳ đầu tư mới.
+Hơn 112.000 tỷ đồng dư nợ tăng thêm trong 9 tháng đầu năm 2026
+Tại ngày 30/9/2026, tổng dư nợ vay ngắn hạn và dài hạn của 14 doanh nghiệp bất động sản nhà ở niêm yết đạt 415.166 tỷ đồng, tăng 112.379 tỷ đồng, tương đương 37,1% so với đầu kỳ.
+Danh sách 14 doanh nghiệp này gồm Vinhomes ( VHM ), Novaland ( NVL ), Sunshine Group ( KSF ), Phát Đạt ( PDR ), Đất Xanh ( DXG ), Khang Điền ( KDH ), Taseco Land ( TAL ), Văn Phú ( VPI ), Tập đoàn CEO ( CEO ), An Gia ( AGG ), Nam Long ( NLG ), Hodeco ( HDC ), DIC Corp ( DIG ) và Hoàng Huy ( TCH ).
+Đáng chú ý, gần 92% tổng dư nợ tập trung tại 5 doanh nghiệp gồm Vinhomes (240.622 tỷ đồng), Novaland (72.412 tỷ đồng), Sunshine Group (36.099 tỷ đồng), Khang Điền (17.776 tỷ đồng) và Phát Đạt (13.638 tỷ đồng). Chín doanh nghiệp còn lại chỉ chiếm khoảng 8,3% tổng dư nợ.
+Trong bối cảnh mặt bằng lãi suất gia tăng và tín dụng được kiểm soát chặt chẽ hơ
+
+=== ARTICLE 18 ===
+CAT: CORPORATE_ENTERPRISE | PUB: Thời báo Tài chính Việt Nam | TS: 2026-12-15T09:54:39+07:00
+ORIG_HL: Hoàn tất đàm phán thương mại Việt Nam - Hoa Kỳ mở ra triển vọng mới cho doanh nghiệp
+URL: https://thoibaotaichinhvietnam.vn/hoan-tat-dam-phan-thuong-mai-viet-nam-hoa-ky-mo-ra-trien-vong-moi-cho-doanh-nghiep-208520.html
+SUMMARY: Những chuyển biến tích cực trong quan hệ thương mại Việt Nam - Hoa Kỳ được kỳ vọng sẽ tạo môi trường kinh doanh ổn định và dễ dự báo hơn, mở thêm dư địa cho hoạt động sản xuất, xuất khẩu và đầu tư.
+BODY (2500 chars):
+Thời báo Tài chính Việt Nam trên Những chuyển biến tích cực trong quan hệ thương mại Việt Nam - Hoa Kỳ được kỳ vọng sẽ tạo môi trường kinh doanh ổn định và dễ dự báo hơn, mở thêm dư địa cho hoạt động sản xuất, xuất khẩu và đầu tư. a a Sao chép liên kết --> --> Bước tiến trong thương mại song phương Ngày 14/12, tại Miami, Tổng Bí thư, Chủ tịch nước Tô Lâm và Tổng thống Hoa Kỳ Donald Trump đã ký Tuyên bố chung về việc kết thúc đàm phán Hiệp định Thương mại đối ứng, công bằng và cân bằng (ART). Hai nước sẽ tiếp tục hoàn tất các thủ tục trong nước trước khi chính thức ký kết và thực thi Hiệp định.
+Ngoài các nội dung liên quan đến thuế quan, ART còn bao gồm những cam kết về mở cửa thị trường, hàng rào phi thuế quan, sở hữu trí tuệ, quy tắc xuất xứ và hợp tác kinh tế.
+Theo phân tích của Công ty Chứng khoán SSI (SSI), kết quả đàm phán củng cố kịch bản cơ sở về mức thuế đối ứng 20% đối với hàng hóa Việt Nam xuất khẩu sang Hoa Kỳ. Việc giảm bớt những bất định liên quan đến chính sách thuế quan góp phần tạo môi trường thương mại thuận lợi và dễ dự báo hơn, mặc dù chi phí thương mại vẫn duy trì ở mức cao.
+Tuy nhiên, quá trình thực thi Hiệp định có thể cần thêm thời gian. Thực tế, Thái Lan đã ký tuyên bố tương tự từ ngày 17/11 nhưng đến nay vẫn chưa hoàn tất việc ký kết ART.
+SSI duy trì ước tính sơ bộ rằng thuế suất thực tế bình quân gia quyền đối với hàng hóa Việt Nam xuất khẩu sang Hoa Kỳ có thể tăng từ 5,25% trong tháng 10 lên khoảng 9 - 10% theo kịch bản thuế đối ứng 20%. Tỷ trọng lớn của nhóm hàng công nghệ thông tin và truyền thông (ICT), vốn chịu mức thuế thấp, góp phần giảm thuế suất bình quân.
+Tuy nhiên, mức độ tác động giữa các ngành có sự chênh lệch đáng kể. Theo Bloomberg, thuế suất thực tế trong tháng 10 đối với máy móc và thiết bị điện chỉ ở mức 1,7%, trong khi dệt may chịu mức thuế 29,1%, kim loại cơ bản 27,1% và giày dép 24,5%.
+Tác động cuối cùng còn phụ thuộc vào danh mục hàng hóa được miễn trừ, cách áp dụng các loại thuế hiện hành, quy tắc xuất xứ và thời điểm thực thi Hiệp định. Ngoài ra, hai cuộc điều tra riêng biệt theo Điều 301 liên quan đến tình trạng dư thừa công suất và sở hữu trí tuệ vẫn chưa kết thúc.
+Về phía Việt Nam, cam kết xóa bỏ thuế nhập khẩu đối với phần lớn hàng công nghiệp và nông sản Hoa Kỳ được SSI đánh giá sẽ có tác động hạn chế đến tổng kim ngạch nhập khẩu trong ngắn hạn.
+Trong 11 vừa qua, hàng hóa Hoa Kỳ chỉ chiếm 3,7% tổng kim ngạch nhập khẩu của Việt Nam, mặc dù giá trị nhập khẩu từ thị trường này tăng 25,5% so với cùng kỳ. N
+
+=== ARTICLE 19 ===
+CAT: CORPORATE_ENTERPRISE | PUB: Tạp chí Kinh tế Việt Nam (VnEconomy) | TS: 2026-12-15T09:47:42+07:00
+ORIG_HL: Nhu cầu sử dụng AI tăng gấp 52 lần, chi phí chỉ tăng 8,4 lần do giá token giảm mạnh
+URL: https://vneconomy.vn/nhu-cau-su-dung-ai-tang-gap-52-lan-chi-phi-chi-tang-84-lan-do-gia-token-giam-manh.htm
+SUMMARY: Mức sử dụng AI tăng mạnh nhưng chi phí không tăng tương ứng. Trong khi đó, chi phí xây dựng trung tâm dữ liệu ngày càng đắt đỏ, còn vòng đời mô hình AI liên tục rút ngắn, tạo thêm áp lực thu hồi vốn và duy trì lợi nhuận cho các doanh nghiệp…
+BODY (241 chars):
+Mức sử dụng AI tăng mạnh nhưng chi phí không tăng tương ứng. Trong khi đó, chi phí xây dựng trung tâm dữ liệu ngày càng đắt đỏ, còn vòng đời mô hình AI liên tục rút ngắn, tạo thêm áp lực thu hồi vốn và duy trì lợi nhuận cho các doanh nghiệp…
+
+=== ARTICLE 20 ===
+CAT: CORPORATE_ENTERPRISE | PUB: CafeF / VCCorp | TS: 2026-12-15T08:04:00+07:00
+ORIG_HL: Con trai Tổng thống Trump tiết lộ kế hoạch xây tháp 86 tầng tại Hà Nội
+URL: https://cafef.vn/con-trai-tong-thong-trump-tiet-lo-ke-hoach-xay-thap-86-tang-tai-ha-noi-188261215064443202.chn
+SUMMARY: Tòa tháp này có tổng giá trị đầu tư lên tới gần 1 tỷ USD.
+BODY (2500 chars):
+Theo Minh Hằng | 15-12-2026 - 08:04 AM | Doanh nghiệp
+Tổng Bí thư, Chủ tịch nước Tô Lâm tiếp ông Eric Trump, Phó Chủ tịch điều hành Tập đoàn Trump. Ảnh: TTXVN
+Tòa tháp này có tổng giá trị đầu tư lên tới gần 1 tỷ USD.
+Ngày 14/12, theo TTXVN, nhân dịp dự Hội nghị Thượng đỉnh G20 và làm việc song phương tại Mỹ, Tổng Bí thư, Chủ tịch nước Tô Lâm đã tiếp một số lãnh đạo tập đoàn, quỹ đầu tư hàng đầu của Mỹ cùng một số đối tác quốc tế. Trong số đó, có ông Eric Trump, Phó Chủ tịch điều hành Tập đoàn Trump.
+Tại cuộc gặp, ông Eric Trump đã trao đổi về kế hoạch phối hợp với các đối tác Việt Nam thúc đẩy dự án Trump International Hưng Yên cũng như dự án Tháp Trump tại Hà Nội. Đồng thời, ông Eric Trump cho biết, tập đoàn muốn tìm kiếm thêm cơ hội hợp tác trong lĩnh vực du lịch, nghỉ dưỡng và kết nối doanh nghiệp hai nước trong lĩnh vực này.
+Tổng Bí thư, Chủ tịch nước Tô Lâm hoan nghênh Tập đoàn Trump hợp tác đầu tư tại Việt Nam, đặc biệt là trong lĩnh vực du lịch, dịch vụ.
+Tổng Bí thư, Chủ tịch nước khẳng định Mỹ là đối tác có tầm quan trọng chiến lược hàng đầu của Việt Nam, nhấn mạnh hợp tác kinh tế, đầu tư và khoa học, công nghệ là trụ cột trong khuôn khổ Đối tác Chiến lược Toàn diện.
+Đồng thời, Tổng Bí thư, Chủ tịch nước khẳng định Việt Nam sẽ tiếp tục tạo điều kiện để doanh nghiệp Mỹ đầu tư, kinh doanh ở Việt Nam, biến ý tưởng tốt thành các dự án mang lại hiệu quả thiết thực cho doanh nghiệp và người dân hai nước.
+Tháp Trump Tower tại khu Manhattan, New York (Mỹ). Ảnh: Trump Tower New York
+Trước đó, vào ngày 13/12, quyết định chấp thuận chủ trương đầu tư dự án đầu tư xây dựng Trump Tower Hanoi và nhiều văn kiện hợp tác, hợp đồng các lĩnh vực khác đã được trao tại Mỹ.
+Đáng chú ý, theo thông tin được Sở Tài chính Hà Nội đã công bố trước đó, dự án Tháp Trump khu Đoàn ngoại giao (Trump Tower) tại phường Xuân Đỉnh có diện tích khoảng 3,4 ha.
+Quy mô đầu tư xây dựng dự án bao gồm tổ hợp tháp hỗn hợp cao 86 tầng nổi, 6 tầng hầm, chiều cao khoảng 360 m, với tổng diện tích sàn khoảng 650.000m² và 30 biệt thự thấp tầng với diện tích sàn khoảng 15.829m².
+Quy mô dân số của dự án tháp Trump là khoảng 3.590 người. Tổng vốn đầu tư khoảng 23.866 tỷ đồng (gần 1 tỷ USD). Nếu được xây dựng đúng quy mô công bố, Trump Tower sẽ vượt chiều cao của tòa nhà Keangnam Landmark 72 (336m), trở thành một trong những tòa nhà cao nhất Thủ đô.
+Nhiều tập đoàn, quỹ đầu tư Mỹ quan tâm tới ﻿các dự án tại Việt Nam
+Tổng Bí thư, Chủ tịch nước Tô Lâm tiếp ông Hussain Sajwani, nhà sáng lập, Chủ tịch Tập đo
+
