@@ -1,14 +1,14 @@
 {
-  "editionId": "ED-20261221-D01",
-  "checkedAt": "2026-12-21T11:05:58.891420",
+  "editionId": "ED-20261222-D01",
+  "checkedAt": "2026-12-22T10:41:41.653372",
   "articlesChecked": 40,
   "expectedArticles": 40,
   "categoryCounts": {
-    "Thanh toán": 6,
+    "Thanh toán": 7,
     "Ngân hàng": 7,
     "Thị trường vốn": 7,
     "Doanh nghiệp": 7,
-    "Kinh tế vĩ mô": 7,
+    "Kinh tế vĩ mô": 6,
     "Bán lẻ, D2C và xu hướng tiêu dùng": 6
   },
   "categoryBalanceViolations": [],
