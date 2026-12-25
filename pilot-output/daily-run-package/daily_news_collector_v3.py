@@ -869,7 +869,7 @@ def classify_canonical_category(headline: str, summary: str, text: str = "", fee
         CATEGORY_GLOBAL_MACRO: 0
     }
 
-    if feed_category and feed_category in scores:
+    if feed_category and feed_category in scores and feed_category != CATEGORY_FINTECH_PAYMENT:
         scores[feed_category] += 6
 
     # 1. FinTech & Payment Keywords
@@ -881,10 +881,14 @@ def classify_canonical_category(headline: str, summary: str, text: str = "", fee
         "chuyển đổi số ngân hàng", "open banking", "open api", "bnpl", "ví trả sau",
         "momo", "zalopay", "vnpay", "apple pay", "google pay", "tap to phone", "dịch vụ ngân hàng số"
     ]
+    fintech_hits = 0
     for k in fintech_kw:
         if k in content:
+            fintech_hits += 1
             weight = 4 if k in head_sum else 1
             scores[CATEGORY_FINTECH_PAYMENT] += weight
+    if feed_category == CATEGORY_FINTECH_PAYMENT and fintech_hits > 0:
+        scores[CATEGORY_FINTECH_PAYMENT] += 6
 
     # 2. Macro & Monetary
     macro_kw = [
