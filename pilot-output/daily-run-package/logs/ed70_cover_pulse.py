@@ -2,23 +2,23 @@
 """Cover Story Metadata and Live Market Pulse for Edition 70 (ED-20261226-D01 — 26/12/2026)."""
 
 COVER_STORY_META = {
-    "leadEventId": "EVT-20261226-24",
-    "editorialHeadline": "Tỷ giá ngân hàng giảm sâu về 26.100 đồng, NHNN đảo chiều bơm ròng 36.555 tỷ đồng và HoSE chốt 153 cổ phiếu Prime Board",
-    "editorialSubheadline": "Sáng 26/12/2026, Vietcombank XML hạ giá bán USD về 26.100 đồng và tỷ giá trung tâm neo 25.701 đồng (-24 đồng/tuần) khi DXY chấm dứt chuỗi tăng 8 tuần ở 106,12 điểm; trong nước NHNN bơm ròng 36.555,48 tỷ đồng qua OMO, tín dụng chạm 21,49 triệu tỷ đồng và HoSE công bố 153 mã vào bảng chính Prime Board từ 28/12.",
-    "dek": "Nhịp hạ nhiệt 240 đồng/tuần của tỷ giá ngân hàng mở ra dư địa để Ngân hàng Nhà nước hỗ trợ thanh khoản cuối năm mà không gây sốc ngoại hối, tạo điểm tựa cho thị trường vốn trước cột mốc hợp nhất 712 cổ phiếu trên HoSE ngày 28/12 và mùa cao điểm thanh toán không tiền mặt tăng gần 34%.",
+    "leadEventId": "EVT-20261226-14",
+    "editorialHeadline": "HOSE chốt 153 cổ phiếu vào Prime Board từ 28/12 khi USD ngân hàng giảm sâu về 26.100 đồng và tín dụng 2027 hướng tới 15–16%",
+    "editorialSubheadline": "Tối 25/12, HOSE chính thức xếp 153 trong tổng số 712 cổ phiếu sau hợp nhất vào Prime Board (gồm 22 mã chuyển từ HNX sang), vận hành từ 28/12; cùng sáng 26/12, tỷ giá bán USD tại Vietcombank hạ tiếp về 26.100 đồng khi DXY đứt chuỗi tăng 8 tuần, tạo lực đỡ cho VN-Index đóng cửa tuần tại 1.573,14 điểm.",
+    "dek": "Cấu trúc lại thị trường niêm yết với bộ đôi chỉ số VNPrime và VNStandard diễn ra đúng thời điểm đồng bạc xanh tại ngân hàng thương mại giảm tới 240 đồng trong tuần và dòng vốn đầu tư hướng trọng tâm về kỳ vọng tăng trưởng 2027, bất chấp mặt bằng lãi suất huy động đặc biệt vẫn neo cao và doanh nghiệp thận trọng trước chu kỳ chi phí vốn mới.",
     "executiveSummary": (
-        "Thị trường tài chính ngày thứ Bảy 26/12/2026 ghi nhận bức tranh điều hành tiền tệ linh hoạt khi tỷ giá USD tại Vietcombank XML lúc 12h02 lùi tiếp về 25.690–26.100 VND/USD (Sacombank bán 26.080 đồng), khép lại tuần giảm tới 240 đồng cùng mức tỷ giá trung tâm 25.701 đồng (-24 đồng/tuần). "
-        "Sự hạ nhiệt này diễn ra khi chỉ số DXY quốc tế chốt tuần ở 106,12 điểm (-0,21%), chấm dứt chuỗi 8 tuần tăng liên tiếp trong kỳ nghỉ lễ Giáng sinh, dù xác suất Fed nâng lãi suất 25 điểm cơ bản vào tháng 1/2027 vẫn ở mức 85% sau số liệu GDP quý III Mỹ tăng 4,3% và PCE lõi đạt 3,8%. "
-        "Nhờ áp lực ngoại hối tạm dịu, tuần 21–25/12 Ngân hàng Nhà nước đã đảo chiều bơm ròng 36.555,48 tỷ đồng qua kênh OMO (lãi suất 4,5%/năm, đưa dư nợ lưu hành lên 188.408,34 tỷ đồng) kèm hoán đổi ngoại tệ 7 ngày để giữ ổn định thanh khoản cuối năm giữa lúc tín dụng đến 21/12 đạt 21,49 triệu tỷ đồng (+15,5%) và giao dịch không tiền mặt tăng 33,78%. "
-        "Trên thị trường vốn, sau khi VN-Index chốt phiên 25/12 hồi phục nhẹ lên 1.573,14 điểm (+0,13%, thanh khoản HoSE 13.030 tỷ đồng), HoSE chính thức công bố phân loại 712 cổ phiếu sau hợp nhất HNX với 153 mã vào Prime Board từ ngày 28/12/2026. "
-        "Song hành với nền kinh tế thực ghi nhận du lịch Việt Nam ước đón 24 triệu lượt khách quốc tế năm 2026 (+13%) và xuất khẩu gạo vượt 8,1 triệu tấn thu 3,96 tỷ USD, hạ tầng thanh toán số tiếp tục bứt phá qua ký kết NAPAS – Hội Sinh viên, bước tiến gần 30 triệu người dùng định danh VNeID của Viettel Tammi và quyết định đóng Internet Banking web của MB từ 7/1/2027."
+        "Sở Giao dịch Chứng khoán TP.HCM (HOSE) công bố kết quả phân loại 712 cổ phiếu niêm yết sau hợp nhất với HNX, đưa 153 mã đạt chuẩn vốn điều lệ tối thiểu 1.000 tỷ đồng và thanh khoản vào Prime Board (chiếm 21,5%, bổ sung 22 mã chuyển từ HNX như SHS, MBS, PVS, IDC, NTP) và 559 mã vào Standard Board từ ngày 28/12/2026. "
+        "Cùng nhịp cấu trúc lại sàn giao dịch, 299 cổ phiếu chuyển từ HNX sang HOSE sẽ thu hẹp biên độ dao động từ ±10% xuống ±7% ngay phiên 28/12, trước khi hai chỉ số mới VNPrime và VNStandard bắt đầu được tính toán từ 4/1/2027, đặt nền tảng phân tầng chất lượng khi VN-Index chốt tuần 25/12 hồi phục lên 1.573,14 điểm (+0,13%, thanh khoản 13.030,5 tỷ đồng). "
+        "Trên thị trường tiền tệ sáng 26/12/2026, tỷ giá trung tâm giữ tại 25.701 VND/USD (giảm 24 đồng trong tuần), trong khi giá bán USD tại Vietcombank XML lúc 12h02 lùi tiếp về 26.100 VND/USD (giảm 100 đồng cả tuần tại Vietcombank và giảm tới 240 đồng trên mặt bằng chung) theo đà chững lại của DXY tại 106,12 điểm sau chuỗi tăng 8 tuần liên tiếp. "
+        "Ở khu vực ngân hàng, dư nợ tín dụng toàn hệ thống đến 21/12/2026 đạt 21,49 triệu tỷ đồng (+15,5%), làm bệ phóng cho dự báo tăng trưởng tín dụng năm 2027 đạt 15–16% nhờ nhu cầu vốn hạ tầng 355.000–505.000 tỷ đồng/năm và khối ngân hàng tư nhân, đồng thời thúc đẩy các chuẩn thanh toán số mới từ NAPAS, MB, VPBank và Viettel Tammi. "
+        "Về kinh tế thực và chính sách hỗ trợ, tổng kim ngạch xuất nhập khẩu cả năm 2026 ước lập kỷ lục 1.255 tỷ USD cùng khoảng 24 triệu lượt khách quốc tế (+13% YoY), trong khi Chính phủ ban hành Nghị quyết 51/2026/NQ-CP tháo gỡ biện pháp tạm hoãn xuất cảnh và xử lý mã số thuế tồn đọng cho cộng đồng doanh nghiệp."
     ),
     "editorialSynthesis": (
         "Bốn chuyển động trọng tâm phiên 26/12/2026 từ 40 tin xác minh: "
-        "(1) Ngoại hối, Tiền tệ & Vĩ mô: Sáng 26/12 tỷ giá trung tâm giữ ở 25.701 VND/USD (-24 đồng/tuần), Vietcombank XML hạ giá bán về 26.100 đồng (Sacombank 26.080 đồng, giảm 240 đồng cả tuần) khi DXY lùi 0,21% về 106,12 điểm chấm dứt 8 tuần tăng liên tiếp dù xác suất Fed nâng lãi suất tháng 1/2027 đạt 85%, tạo điều kiện để NHNN đảo chiều bơm ròng 36.555,48 tỷ đồng qua OMO tuần 21–25/12 (lưu hành 188.408 tỷ đồng) cùng hoán đổi ngoại tệ 7 ngày; trong nước Nghị quyết 51/2026 và Công điện 43/CĐ-CT kích hoạt tạm ngưng tạm hoãn xuất cảnh 180 ngày cho kiều bào rà soát thuế và lộ trình đóng mã số thuế tồn đọng 10 năm đến 30/6/2028, Bộ Xây dựng kiến nghị miễn thuế GTGT đào tạo lái xe, trong khi học giả quốc tế dự báo tăng trưởng quý IV/2026 của Việt Nam có thể vượt 12% hướng tới mục tiêu hai con số; "
-        "(2) Ngân hàng, Tín dụng & Thanh toán số: Dư nợ tín dụng đến 21/12/2026 đạt 21,49 triệu tỷ đồng (+15,5%) và giao dịch không tiền mặt tăng 33,78% về số lượng, TCBS dự báo tín dụng 2027 tăng 15–16% (VPBank, HDBank, MB dẫn đầu 26%–28% nhờ vốn hạ tầng PPP và doanh nghiệp), Chính phủ sửa quy chế xử lý nợ rủi ro tại NHCSXH theo mô hình chính quyền 2 cấp (Quyết định 58/2026); trên mặt trận số hóa, NAPAS ký kết với Hội Sinh viên đưa thẻ NAPAS, VietQRPay và VietQRGlobal vào trường đại học, Viettel Tammi tiến sát 30 triệu người dùng gắn xác thực VNeID, MB thông báo ngừng Internet Banking web cá nhân từ 7/1/2027 để dồn về app sinh trắc học, VPBank cùng Central Retail ra mắt thẻ tín dụng The 1 tích 25–50 điểm/1.000 đồng, Vikki Digital Bank tung hệ sinh thái vé phim – vé bay mùa lễ hội, còn TECHFEST 2026 chỉ ra 3 điểm nghẽn 'thung lũng chết' của startup; "
-        "(3) Thị trường vốn, Doanh nghiệp & Tài sản: HoSE chính thức công bố 153 cổ phiếu vào bảng chính Prime Board (gồm 22 mã từ HNX) và 559 mã vào Standard Board từ 28/12 với biên độ mã chuyển sàn ±7% trước khi tính chỉ số VNPrime/VNStandard ngày 4/1/2027, ABBank chốt kế hoạch đưa 1,799 tỷ cổ phiếu ABB lên HoSE năm 2027 (thanh khoản phiên 25/12 tăng gấp 8 lần lên 14,5 triệu cổ phiếu) và MBS dự báo 70% vốn nâng hạng FTSE giải ngân từ cuối quý II/2027; song song đó Thanh tra Chứng khoán phạt PVI AM, Chứng khoán Capital và PSI 535 triệu đồng, CIO AFC Vietnam Fund nhắc lại bài học lỗ 90% vì mua P/E 100 lần và Chủ tịch FIDT khuyên giữ quỹ dự phòng 3–6 tháng lãi suất 7%/năm cho năm 2027, THACO trắng lịch đáo hạn trái phiếu năm 2027 trước điểm rơi 12.380 tỷ cuối 2028, HoREA đề xuất nhà ở xã hội cho thuê 100% và Cà Mau giao dự án sân golf 1.847 tỷ đồng; "
-        "(4) Hàng hóa, Năng lượng & Tiêu dùng cuối năm: Dầu Brent sáng 26/12 lùi khỏi mốc 90 USD về 87,97 USD/thùng (-3%/tuần) và WTI còn 80,63 USD/thùng, vàng miếng SJC đứng yên ở 135,5 triệu đồng/lượng (đắt hơn thế giới 21 triệu đồng) còn bạc Phú Quý bán 1,589 triệu đồng/lượng giữa dự báo thiếu cung 35 triệu ounce; xuất khẩu gạo đến 15/12 đạt 8,1 triệu tấn (3,96 tỷ USD, Philippines chiếm 40,7%), Campuchia thu 222 triệu USD xuất khẩu chuối 11 tháng (+36,4%) và Trung Quốc nhập sầu riêng tươi Malaysia tăng 330%; trong nước, tìm kiếm trang phục Tết trên Shopee tăng gấp 11 lần và bán hàng Việt qua livestream tăng gấp 9 lần, xe bán tải cabin kép chuẩn bị tăng thuế TTĐB 3 điểm % từ 1/1/2027, phân khúc xe sang cuối năm giảm tới 1 tỷ đồng xả kho VIN cũ và dưa hấu vụ Tết vào cao điểm với giá 15.000–35.000 đồng/kg."
+        "(1) Ngoại hối, Tiền tệ & Vĩ mô: Sáng 26/12 tỷ giá trung tâm duy trì 25.701 VND/USD (-24đ cả tuần), Vietcombank XML lúc 12h02 hạ giá bán còn 26.100 VND/USD (mua 25.690–25.720đ) và BIDV lùi về 25.699–26.079 đồng giữa lúc DXY chốt tuần 106,12 điểm chấm dứt 8 tuần tăng liên tiếp, trên thị trường mở NHNN đảo chiều bơm ròng gần 37.000 tỷ đồng tuần 21–25/12 cùng giao dịch hoán đổi ngoại tệ ngắn hạn, trong khi kinh tế Việt Nam năm 2026 tăng trưởng Q3 đạt 9,95% với triển vọng Q4 vượt 12%, Chính phủ ban hành Nghị quyết 51/2026/NQ-CP cùng Công điện 43/CĐ-CT tạm ngưng tạm hoãn xuất cảnh cho kiều bào và hộ kinh doanh nợ thuế dưới 50 triệu đồng, Bộ Xây dựng đề xuất sửa luật miễn thuế GTGT đào tạo lái xe còn đầu tư toàn cầu cho AI chạm ngưỡng 1.000 tỷ USD bất chấp làn sóng hoài nghi từ giới trẻ Mỹ; "
+        "(2) Thị trường vốn & Cấu trúc cổ phiếu: HOSE chính thức xếp 153 cổ phiếu vào Prime Board (21,5%, gồm 22 mã từ HNX) và 559 mã vào Standard Board từ ngày 28/12 với biên độ ±7% cho nhóm chuyển sàn trước khi vận hành chỉ số VNPrime/VNStandard ngày 4/1/2027, phiên chốt tuần 25/12 VN-Index hồi phục lên 1.573,14 điểm (+0,13%) với thanh khoản 13.030,5 tỷ đồng dù khối ngoại bán ròng 499 tỷ đồng, HĐQT ABBank thông qua chuyển gần 1,8 tỷ cổ phiếu ABB lên HoSE trong năm 2027, giới phân tích dự báo VN-Index nửa cuối 2027 có thể hướng 1.850–1.900 điểm nhờ 70% dòng vốn nâng hạng FTSE giải ngân từ cuối Q2/2027 nhưng cảnh báo áp lực lãi suất, tỷ giá (97.000 tỷ hoán đổi đáo hạn tháng 5–6/2027) và khuyến nghị giữ 80–90% tiền gửi ngắn hạn tạo vùng đệm bên cạnh giá bạc Phú Quý giữ quanh 1,589 triệu đồng/lượng; "
+        "(3) Ngân hàng, Tín dụng & Thanh toán số: Dư nợ tín dụng đến 21/12/2026 đạt 21,49 triệu tỷ đồng (+15,5%) và giao dịch không tiền mặt tăng 33,78% về số lượng, TCBS dự báo tín dụng 2027 tăng 15–16% dẫn dắt bởi VPBank (+28%), HDBank (+27%), MB (+26%) và nhu cầu vốn hạ tầng PPP/điện 355.000–505.000 tỷ đồng/năm, lợi nhuận Q4/2026 nhóm 13 ngân hàng phân hóa với ACB dự báo tăng 65% còn VPBank tăng 15,6%, mặt bằng lãi suất tiết kiệm 12T Big4 ở mức 5,40–5,50%/năm tại quầy và NHTMCP phổ biến 4,30–7,00%/năm (gói đặc biệt PVcomBank tới 10,00%), đồng thời NAPAS ký kết với Hội Sinh viên mở rộng VietQRPay/VietQRGlobal học đường, MB dừng Internet Banking cá nhân từ 7/1/2027 để dồn sang ứng dụng sinh trắc học, Viettel Tammi tiến sát 30 triệu người dùng gắn định danh VNeID, Vikki Digital Bank kích hoạt ưu đãi thanh toán số còn VPBank bắt tay Central Retail ra mắt thẻ The 1 tích điểm gấp 5 lần và nhận 14 giải thưởng Mastercard; "
+        "(4) Doanh nghiệp, Giá cả & Tiêu dùng cuối năm: Thanh tra Chứng khoán xử phạt PVI AM, Chứng khoán Capital và PSI tổng cộng 535 triệu đồng, THACO không có lô trái phiếu nội địa đáo hạn năm 2027 nhưng dồn 12.380 tỷ đồng vào 47 ngày cuối năm 2028, xuất khẩu gạo đến 15/12 đạt 8,1 triệu tấn (3,96 tỷ USD), Cà Mau duyệt nhà đầu tư sân golf hơn 1.847 tỷ đồng, HoREA đề xuất mở rộng mô hình nhà ở xã hội cho thuê 100%, giá vàng SJC sáng 26/12 giữ mức 135,5 triệu đồng/lượng cao hơn thế giới 21 triệu đồng, dầu Brent lùi khỏi mốc 90 USD về 87,97 USD/thùng, thương hiệu Việt tăng tốc qua Shopee Live (gấp 9 lần dịp 12/12) đón Tết 2027, thị trường ô tô chứng kiến xe sang giảm tới 1 tỷ đồng xả VIN 2026 trước lộ trình tăng thuế TTĐB bán tải cabin kép từ 1/1/2027 cùng sức cầu sầu riêng Malaysia (+330%) và chuối Campuchia (+36,4%) tăng mạnh tại châu Á."
     ),
 }
 
@@ -36,14 +36,14 @@ MARKET_PULSE_2612 = [
         "isLocked": True,
         "lockNotice": "Cập nhật trực tiếp 26/12/2026 từ NHNN, Vietcombank XML (12h02), Thời báo Tài chính & Thanh Niên.",
         "value": "26.100 VND/USD",
-        "referenceValue": "VCB XML live 12h02 ngày 26/12: Mua TM 25.690, CK 25.720, Bán 26.100 VND/USD (giảm tiếp 10đ so với 25/12 và -240đ cả tuần; Sacombank bán 26.080đ, ACB 26.090đ) | Trung tâm NHNN 26/12: 25.701đ (-24đ/tuần, biên độ 24.416–26.986đ) | Tự do: 26.260–26.320đ | DXY chốt tuần: 106,12đ (-0,21%, chấm dứt chuỗi 8 tuần tăng)",
-        "change": "VCB XML bán 26.100đ (-240đ/tuần) · Trung tâm 25.701đ · DXY 106,12đ",
-        "compactDelta": "VCB 25.690-26.100 (-240đ/tuần)",
-        "compactSubRef": "TT 25.701đ · Tự do 26.260-26.320 · DXY 106,12",
+        "referenceValue": "VCB XML live 12h02 ngày 26/12: Mua TM 25.690, CK 25.720, Bán 26.100 VND/USD (giảm thêm 10đ so với sáng 25/12; cả tuần ngân hàng giảm 100-240đ; BIDV 25.699-26.079đ) | Trung tâm NHNN 26/12: 25.701đ (-24đ cả tuần, biên độ 24.416-26.986đ) | Tự do: 26.130-26.320đ | DXY chốt tuần: 106,12đ (-0,21%, đứt chuỗi tăng 8 tuần)",
+        "change": "VCB XML bán 26.100đ (-100đ/tuần) · TT 25.701đ · DXY 106,12đ",
+        "compactDelta": "VCB 25.690-26.100 · TT 25.701đ",
+        "compactSubRef": "Tự do 26.130-26.320 · DXY 106,12đ",
         "unit": "VND/USD",
         "status": "VERIFIED",
         "trend": "down",
-        "source": "NHNN, Vietcombank XML, Thời báo Tài chính, Thanh Niên 26/12/2026",
+        "source": "NHNN, Vietcombank XML (12h02), Thời báo Tài chính, Thanh Niên 26/12/2026",
         "updatedAt": "2026-12-26T12:02:37+07:00",
     },
     {
@@ -57,17 +57,17 @@ MARKET_PULSE_2612 = [
         "referenceCode": "Lãi suất ngân hàng",
         "searchKeyword": "Lãi suất ngân hàng 26/12/2026",
         "isLocked": True,
-        "lockNotice": "Cập nhật trực tiếp 26/12/2026 từ NHNN, Thời báo Tài chính, Lao Động & VietnamNet.",
-        "value": "5,50% - 7,00%/năm",
-        "referenceValue": "Big4 (Agribank, VCB, BIDV, VietinBank) 12T tại quầy: 5,40%/năm; NHTMCP 12T phổ biến 5,50%–7,00%/năm (Sacombank & VIB online tới 7,00%, Cake by VPBank 6,90%–7,90%) | Ưu đãi phê duyệt/đặc biệt: GPBank 6–13T tới 8,05%–8,90%/năm, PVcomBank 9,00%/năm, ABBank tích lũy tới 9,50%–10,00%/năm | Tuần 21–25/12 NHNN đảo chiều bơm ròng 36.555,48 tỷ đồng OMO (lãi suất 4,5%/năm, lưu hành 188.408 tỷ)",
-        "change": "Big4 5,40% · NHTMCP 5,50-7,00% · Đặc biệt tới 9,50-10% · OMO bơm ròng 36.555 tỷ",
-        "compactDelta": "Big4 5,40% · NHTMCP 5,50%-7,00%",
-        "compactSubRef": "GPBank 8,9% · Đặc biệt tới 10% · OMO +36,5k tỷ",
+        "lockNotice": "Cập nhật trực tiếp 26/12/2026 từ NHNN, Báo Lao Động, Tạp chí Kinh tế Tài chính & Thời báo Tài chính.",
+        "value": "4,30% - 7,00%/năm",
+        "referenceValue": "Big4 (Agribank, VCB, BIDV, VietinBank) 12T tại quầy 26/12: 5,40%-5,50%/năm (kênh online đặc thù tới 6,60%-6,80%/năm) | NHTMCP 12T thông thường: 4,30%-7,00%/năm (Techcombank online 6,80%, Cake by VPBank & BVBank 6,90%, Sacombank/VCBNeo/MBV 7,00%, Bac A Bank 6,60%, ABBank 6,10%) | Gói đặc biệt số dư lớn: PVcomBank tới 10,00%/năm (từ 2.000 tỷ), MSB 9,00%/năm (từ 500 tỷ)",
+        "change": "Big4 5,40-5,50% · NHTMCP 4,30-7,00% · PVcomBank max 10,00%",
+        "compactDelta": "Big4 5,40%-5,50% · NHTMCP tới 7,00%",
+        "compactSubRef": "Cake 6,90% · Đặc biệt tới 10,00%",
         "unit": "%/năm",
         "status": "VERIFIED",
         "trend": "up",
-        "source": "NHNN, Thời báo Tài chính, Lao Động, VietnamNet 26/12/2026",
-        "updatedAt": "2026-12-26T10:00:00+07:00",
+        "source": "NHNN, Báo Lao Động, Tạp chí Kinh tế Tài chính, Thời báo Tài chính 26/12/2026",
+        "updatedAt": "2026-12-26T10:30:00+07:00",
     },
     {
         "cardNumber": "03",
@@ -80,17 +80,17 @@ MARKET_PULSE_2612 = [
         "referenceCode": "VN-Index hôm nay",
         "searchKeyword": "VN-Index 26/12/2026",
         "isLocked": True,
-        "lockNotice": "Cập nhật chốt tuần (phiên 25/12) & phân bảng HoSE ngày 26/12/2026 từ HoSE, Thời báo Tài chính & Vietstock.",
+        "lockNotice": "Chốt phiên tuần 25/12/2026 (Sàn nghỉ T7 26/12) từ HoSE, CafeF, Vietstock & Thời báo Tài chính.",
         "value": "1.573,14 điểm",
-        "referenceValue": "Chốt tuần (phiên thứ Sáu 25/12): VN-Index hồi phục tăng +2,03 điểm (+0,13%) lên 1.573,14 điểm (cả tuần -70đ ~4,3%), VN30 đạt 1.667,97đ (+6,58đ) | Thanh khoản HoSE: 700 triệu CP, 13.030 tỷ đồng (-0,35%) | Khối ngoại bán ròng 499 tỷđ (bán VIC 464 tỷ, mua FPT 92 tỷ, CTG 68 tỷ, STB 62 tỷ) | Từ 28/12: HoSE vận hành Prime Board 153 mã & Standard Board 559 mã",
-        "change": "1.573,14đ (+0,13%) · HoSE 13.030 tỷ · Khối ngoại -499 tỷ · 28/12 mở Prime Board",
-        "compactDelta": "1.573,14đ (+0,13%) · 13.030 tỷ",
-        "compactSubRef": "Khối ngoại -499 tỷ · Hỗ trợ 1.550đ",
+        "referenceValue": "Chốt phiên cuối tuần 25/12 (T7 nghỉ giao dịch): VN-Index đảo chiều tăng +2,03đ (+0,13%) lên 1.573,14 điểm sau khi có lúc thủng 1.560đ; VN30 tăng +6,58đ lên 1.667,97đ | Thanh khoản HoSE: 13.030,51 tỷ đồng (khớp lệnh >9.204 tỷđ / 700tr cp); khối ngoại bán ròng 499 tỷđ | Từ 28/12/2026: HOSE áp dụng Prime Board (153 mã) & Standard Board (559 mã)",
+        "change": "Chốt tuần: 1.573,14đ (+0,13%) · Thanh khoản 13.030,5 tỷ · Prime 153 mã",
+        "compactDelta": "1.573,14đ (+0,13%) · GTGD 13.030 tỷ",
+        "compactSubRef": "Khối ngoại -499 tỷ · Prime Board 153 mã",
         "unit": "điểm",
         "status": "VERIFIED",
         "trend": "up",
-        "source": "HoSE, Thời báo Tài chính, Vietstock, CafeF 26/12/2026",
-        "updatedAt": "2026-12-26T08:00:00+07:00",
+        "source": "HoSE, CafeF, Vietstock, Thời báo Tài chính 26/12/2026",
+        "updatedAt": "2026-12-26T09:00:00+07:00",
     },
     {
         "cardNumber": "04",
@@ -101,18 +101,18 @@ MARKET_PULSE_2612 = [
         "label": "04. KHÁCH QUỐC TẾ & KINH TẾ THỰC",
         "shortLabel": "KHÁCH QUỐC TẾ & TIÊU DÙNG",
         "referenceCode": "Khách quốc tế 2026",
-        "searchKeyword": "Kinh tế thực Việt Nam 26/12/2026",
+        "searchKeyword": "Khách quốc tế xuất nhập khẩu Việt Nam 26/12/2026",
         "isLocked": True,
-        "lockNotice": "Cập nhật trực tiếp 26/12/2026 từ Cục Du lịch Quốc gia (VOV), Cục Hải quan & Vietstock.",
-        "value": "~24,0 triệu lượt",
-        "referenceValue": "Báo cáo tổng kết ngành Du lịch (VOV 25/12): Cả năm 2026 Việt Nam ước đón khoảng 24 triệu lượt khách quốc tế (+13% YoY, vượt xa mức 1%–2% toàn cầu; Trung Quốc & Hàn Quốc chiếm ~40%), mục tiêu 2027 đón 28–29 triệu lượt | Xuất khẩu gạo đến 15/12 đạt 8,1 triệu tấn / 3,96 tỷ USD | Tín dụng đến 21/12 đạt 21,49 triệu tỷ (+15,5%), GDP Q4 dự báo >12%",
-        "change": "Khách QT 2026 ~24tr (+13%) · Gạo 8,1tr tấn (3,96 tỷ$) · Tín dụng +15,5%",
-        "compactDelta": "Khách QT ~24,0tr (+13% YoY)",
-        "compactSubRef": "Gạo 8,1tr tấn · Tín dụng 21,49 triệu tỷ",
+        "lockNotice": "Cập nhật 26/12/2026 từ Hội nghị tổng kết Cục Du lịch Quốc gia (25/12), Cục Thống kê (NSO) & VCCI.",
+        "value": "24,0 triệu lượt",
+        "referenceValue": "Tại Hội nghị tổng kết 25/12/2026, Cục Du lịch Quốc gia báo cáo ước cả năm 2026 đón ~24 triệu lượt khách quốc tế (+13% YoY, đạt 96% kế hoạch 25 triệu; 11T chính thức đạt ~21,6 triệu lượt, +12,6% YoY) | Tổng kim ngạch XNK vượt 1.200 tỷ USD từ giữa T12 và ước cả năm lập kỷ lục 1.255 tỷ USD | Dư nợ tín dụng đến 21/12 đạt 21,49 triệu tỷđ (+15,5%)",
+        "change": "Khách QT 2026 ~24tr (+13%) · XNK ước 1.255 tỷ USD · Tín dụng +15,5%",
+        "compactDelta": "Khách QT ~24,0tr (+13%) · 11T 21,6tr",
+        "compactSubRef": "XNK ước 1.255 tỷ$ · Tín dụng +15,5%",
         "unit": "triệu lượt",
         "status": "VERIFIED",
         "trend": "up",
-        "source": "Cục Du lịch Quốc gia (VOV), Cục Hải quan, Bộ Công Thương, Vietstock 26/12/2026",
+        "source": "Cục Du lịch Quốc gia, Cục Thống kê (NSO), VOV, Nhân Dân 26/12/2026",
         "updatedAt": "2026-12-26T09:00:00+07:00",
     },
 ]

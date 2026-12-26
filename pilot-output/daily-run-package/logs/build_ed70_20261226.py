@@ -30,7 +30,7 @@ ED_DATE_ISO = "2026-12-26"
 ED_NUM = "Ấn bản số 70"
 DAY_OF_WEEK = "THỨ BẢY"
 
-AI_COVER_SRC = os.path.join(PKG_DIR, "logs", "cover_hero_ed70.jpg")
+AI_COVER_SRC = "/Users/quangtri/.gemini/antigravity/brain/f06ada6a-acf0-42e7-9db5-0a0a3c55fbda/cover_hero_ed70_20261226_1798262372479.jpg"
 
 CAT_MAP = {
     "FINTECH_PAYMENT": "Thanh toán",
@@ -197,6 +197,7 @@ def main():
     ensure_unique_images.save_history(ED_ID, res[4])
     print(f"🖼 {primary_path}: {res[1]}/{res[2]} unique clean stock images (assigned {res[3]})")
 
+    # Re-sync all 3 directories from primary edition-data.json
     with open(primary_path, "r", encoding="utf-8") as f:
         synced_data = json.load(f)
     for d_dir in TARGET_DIRS:
@@ -205,17 +206,17 @@ def main():
         with open(os.path.join(d_dir, "edition-data.js"), "w", encoding="utf-8") as f:
             f.write("window.__BNEWS_EDITION_DATA__ = " + json.dumps(synced_data, ensure_ascii=False) + ";\n")
 
-    # Layer 1 clean copyright-free editorial Cover Story image -> cover-hero.jpg
-    assert os.path.exists(AI_COVER_SRC), f"Missing cover image: {AI_COVER_SRC}"
+    # Layer 1 clean copyright-free AI editorial Cover Story image -> cover-hero.jpg
+    assert os.path.exists(AI_COVER_SRC), f"Missing AI cover image: {AI_COVER_SRC}"
     for d_dir in TARGET_DIRS:
         shutil.copy2(AI_COVER_SRC, os.path.join(d_dir, "cover-hero.jpg"))
-    print(f"✅ Updated cover-hero.jpg across all targets ({os.path.getsize(AI_COVER_SRC)} bytes)")
+    print(f"✅ Updated AI cover-hero.jpg across all targets ({os.path.getsize(AI_COVER_SRC)} bytes)")
 
     ts = int(NOW_VN.timestamp())
     cover_hl_esc = escape(cs["editorialHeadline"])
     cover_sapo_esc = escape(cs["executiveSummary"])
-    cover_pub_esc = escape(lead_art.get("publisher", "Thời báo Tài chính Việt Nam"))
-    cover_cat_esc = escape(f"{lead_art.get('category', 'Kinh tế vĩ mô')} · Tiêu điểm")
+    cover_pub_esc = escape(lead_art.get("publisher", "CafeF / VCCorp"))
+    cover_cat_esc = escape(f"{lead_art.get('category', 'Thị trường vốn')} · Tiêu điểm")
     ssr_cover_html = (
         f'<div class="v4-hero-col v4-hero-col-center" id="v4CoverCol" data-edition-id="{ED_ID}" data-open-cover="true">'
         f'<article class="v4-cover-card">'
@@ -248,6 +249,12 @@ def main():
             ht = re.sub(r'src="(?:\.\/)?magspread\.js(?:\?v=[^"]*)?"', f'src="./magspread.js?v={ts}"', ht)
             ht = re.sub(r'(<span[^>]*id="v4EditionLabel"[^>]*>)[^<]+(</span>)', rf'\g<1>{ED_NUM}\g<2>', ht)
             ht = re.sub(r'(<span[^>]*id="v4DrawerEditionBadge"[^>]*>)[^<]+(</span>)', rf'\g<1>{ED_NUM}\g<2>', ht)
+            ht = re.sub(r'(<span[^>]*id="v4Date"[^>]*>)[^<]+(</span>)', rf'\g<1>Thứ Bảy, {ED_DATE}\g<2>', ht)
+            ht = re.sub(r'(<span[^>]*id="v4FooterEditionMeta"[^>]*>)[^<]+(</span>)', rf'\g<1>{ED_ID} · {ED_DATE} · Institutional V4.0\g<2>', ht)
+            ht = re.sub(r'(<meta property="og:image" content=")[^"]+(")', rf'\g<1>https://bnews.bryanportfolio.io.vn/cover-hero.jpg?v={ts}\g<2>', ht)
+            ht = re.sub(r'(<meta name="twitter:image" content=")[^"]+(")', rf'\g<1>https://bnews.bryanportfolio.io.vn/cover-hero.jpg?v={ts}\g<2>', ht)
+            ht = re.sub(r'(<meta property="og:image:width" content=")[^"]+(")', r'\g<1>1344\g<2>', ht)
+            ht = re.sub(r'(<meta property="og:image:height" content=")[^"]+(")', r'\g<1>756\g<2>', ht)
             with open(hp, "w", encoding="utf-8") as f:
                 f.write(ht)
         sm_path = os.path.join(d_dir, "sitemap.xml")
