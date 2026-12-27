@@ -6,8 +6,10 @@ using fine-grained topic matching + Wikimedia Commons API + 3-edition history de
 """
 import json
 import os
+import time
 import urllib.parse
 import urllib.request
+import urllib.error
 
 TOPIC_QUERIES = [
     (["vàng", "gold", "trang sức", "kim loại quý"], "gold bullion bars finance"),
@@ -48,15 +50,34 @@ def pick_query(item):
     return "financial business economy"
 
 
-def fetch_wikimedia_candidates(query, limit=15):
+_WIKI_CACHE = {}
+
+
+def fetch_wikimedia_candidates(query, limit=25):
+    cache_key = (query, limit)
+    if cache_key in _WIKI_CACHE:
+        return _WIKI_CACHE[cache_key]
     url = (
         "https://commons.wikimedia.org/w/api.php?action=query&generator=search"
         f"&gsrsearch={urllib.parse.quote(query)}&gsrnamespace=6&gsrlimit={limit}"
         "&prop=imageinfo&iiprop=url|mime&iiurlwidth=1280&format=json"
     )
-    req = urllib.request.Request(url, headers={"User-Agent": "BnewsEditorialBot/1.0"})
-    with urllib.request.urlopen(req, timeout=10) as resp:
-        data = json.loads(resp.read().decode("utf-8"))
+    headers = {
+        "User-Agent": "BnewsEditorialBot/1.0 (https://bnews.bryanportfolio.io.vn; editorial@bryanportfolio.io.vn)"
+    }
+    data = {}
+    for attempt in range(4):
+        try:
+            time.sleep(0.5 * (attempt + 1))
+            req = urllib.request.Request(url, headers=headers)
+            with urllib.request.urlopen(req, timeout=15) as resp:
+                data = json.loads(resp.read().decode("utf-8"))
+            break
+        except urllib.error.HTTPError as e:
+            if e.code == 429 and attempt < 3:
+                time.sleep(2.5 * (attempt + 1))
+                continue
+            raise
     out = []
     for p in data.get("query", {}).get("pages", {}).values():
         ii = (p.get("imageinfo") or [{}])[0]
@@ -64,6 +85,7 @@ def fetch_wikimedia_candidates(query, limit=15):
             u = (ii.get("thumburl") or ii.get("url") or "").split("?")[0]
             if u:
                 out.append(u)
+    _WIKI_CACHE[cache_key] = out
     return out
 
 
@@ -113,9 +135,22 @@ def deduplicate_edition(path, recent_other_urls):
                 chosen = cand
                 break
         if not chosen:
-            for cand in fetch_wikimedia_candidates("financial business city skyline", limit=25):
-                if cand not in used and cand not in recent_other_urls:
-                    chosen = cand
+            fallback_queries = [
+                "financial business city skyline",
+                "modern corporate office glass building",
+                "singapore financial district skyline",
+                "tokyo financial district building",
+                "ho chi minh city skyline",
+                "london canary wharf financial",
+                "digital technology data network",
+                "asian city business district",
+            ]
+            for fq in fallback_queries:
+                for cand in fetch_wikimedia_candidates(fq, limit=40):
+                    if cand not in used and cand not in recent_other_urls:
+                        chosen = cand
+                        break
+                if chosen:
                     break
         if not chosen and img and base not in used:
             chosen = img

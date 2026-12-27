@@ -121,7 +121,7 @@ def main():
             "sectionG_practicalTakeaway": ed["c4"],
             "computedSha256": a.get("computedSha256") or a.get("evidenceSha256") or "",
             "snapshotFile": a.get("snapshotFile") or a.get("evidenceSnapshotPath") or a.get("evidencePath") or "",
-            "imageUrl": (a.get("imageUrl") or "").strip(),
+            "imageUrl": "",
             "verificationStatus": "VERIFIED",
             "dataAgeHours": age_h,
         }
