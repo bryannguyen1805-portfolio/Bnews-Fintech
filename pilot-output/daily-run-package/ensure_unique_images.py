@@ -144,9 +144,19 @@ def deduplicate_edition(path, recent_other_urls):
                 "london canary wharf financial",
                 "digital technology data network",
                 "asian city business district",
+                "hong kong financial district",
+                "new york wall street",
+                "seoul gangnam skyline",
+                "banking terminal payment",
+                "ecommerce warehouse logistics",
+                "factory automation robot",
+                "railway train infrastructure",
+                "retail shopping mall interior",
+                "hanoi city architecture",
+                "corporate meeting office",
             ]
             for fq in fallback_queries:
-                for cand in fetch_wikimedia_candidates(fq, limit=40):
+                for cand in fetch_wikimedia_candidates(fq, limit=50):
                     if cand not in used and cand not in recent_other_urls:
                         chosen = cand
                         break
