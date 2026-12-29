@@ -26,6 +26,35 @@
   --font-mono: 'JetBrains Mono', 'Inter', monospace;
 
   --container-max: 1280px;
+
+  /* Liquid Glass & Soft Rounded Tokens (BPortal DNA) */
+  --lg-radius-sm: 12px;
+  --lg-radius-md: 18px;
+  --lg-radius-lg: 24px;
+  --lg-radius-pill: 9999px;
+
+  --lg-blur-sm: blur(8px);
+  --lg-blur-nav: blur(18px) saturate(160%);
+  --lg-blur-modal: blur(24px) saturate(175%);
+
+  --lg-surface-nav: rgba(255, 255, 255, 0.82);
+  --lg-surface-pulse: rgba(248, 250, 252, 0.84);
+  --lg-surface-card: rgba(255, 255, 255, 0.90);
+  --lg-surface-subband: rgba(241, 245, 249, 0.72);
+  --lg-surface-modal: rgba(255, 255, 255, 0.86);
+  --lg-surface-input: rgba(255, 255, 255, 0.84);
+  --lg-surface-ghost: rgba(255, 255, 255, 0.82);
+  --lg-backdrop: rgba(15, 23, 42, 0.36);
+
+  --lg-border: rgba(15, 23, 42, 0.08);
+  --lg-border-strong: rgba(255, 255, 255, 0.85);
+  --lg-border-input: rgba(148, 163, 184, 0.38);
+
+  --lg-shadow-nav: 0 4px 16px rgba(15, 23, 42, 0.05);
+  --lg-shadow-card: 0 4px 18px rgba(15, 23, 42, 0.045), inset 0 1px 0 rgba(255, 255, 255, 0.90);
+  --lg-shadow-modal: 0 24px 60px rgba(15, 23, 42, 0.16), inset 0 1px 0 rgba(255, 255, 255, 0.95);
+  --lg-shadow-cta: 0 6px 16px rgba(10, 61, 122, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.24);
+  --lg-focus-ring: 0 0 0 3px rgba(10, 61, 122, 0.14);
 }
 
 html[data-theme="dark"] {
@@ -43,11 +72,29 @@ html[data-theme="dark"] {
   --v4-crimson: #F87171;
   --v4-up: #34D399;
   --v4-border: #1E293B;
+
+  --lg-surface-nav: rgba(11, 18, 32, 0.84);
+  --lg-surface-pulse: rgba(17, 27, 46, 0.82);
+  --lg-surface-card: rgba(17, 27, 46, 0.88);
+  --lg-surface-subband: rgba(255, 255, 255, 0.04);
+  --lg-surface-modal: rgba(15, 23, 42, 0.86);
+  --lg-surface-input: rgba(255, 255, 255, 0.07);
+  --lg-surface-ghost: rgba(255, 255, 255, 0.08);
+  --lg-backdrop: rgba(2, 6, 23, 0.62);
+
+  --lg-border: rgba(255, 255, 255, 0.10);
+  --lg-border-strong: rgba(255, 255, 255, 0.16);
+  --lg-border-input: rgba(255, 255, 255, 0.18);
+
+  --lg-shadow-nav: 0 4px 18px rgba(0, 0, 0, 0.35);
+  --lg-shadow-card: 0 6px 20px rgba(0, 0, 0, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  --lg-shadow-modal: 0 24px 64px rgba(0, 0, 0, 0.58), inset 0 1px 0 rgba(255, 255, 255, 0.16);
+  --lg-shadow-cta: 0 6px 18px rgba(0, 0, 0, 0.40), inset 0 1px 0 rgba(255, 255, 255, 0.16);
+  --lg-focus-ring: 0 0 0 3px rgba(96, 165, 250, 0.20);
 }
 
 *, *::before, *::after {
   box-sizing: border-box;
-  box-shadow: none !important;
 }
 
 [hidden] {
@@ -2920,12 +2967,13 @@ html[data-theme="dark"] .v4-top-utility {
 }
 
 /* =========================================================================
-   EDITORIAL WELCOME MODAL (CHUẨN PHẲNG INSTITUTIONAL V4.0)
+   EDITORIAL WELCOME MODAL (LIQUID GLASS & SOFT ROUNDED — BPORTAL DNA)
    ========================================================================= */
 .v4-welcome-modal {
   width: min(680px, calc(100vw - 32px));
   padding: 0;
-  border-top: 3px solid var(--v4-navy-fill);
+  border-radius: var(--lg-radius-lg);
+  overflow: hidden;
 }
 
 .v4-welcome-top {
@@ -3516,5 +3564,268 @@ html[data-theme="dark"] .v4-top-utility {
   .v4-drawer-close {
     min-width: 44px;
     min-height: 44px;
+  }
+}
+
+/* =========================================================================
+   BPORTAL LIQUID GLASS & SOFT ROUNDED SYSTEM (LIGHT + DARK)
+   ========================================================================= */
+body {
+  background-image:
+    radial-gradient(circle at 12% 8%, rgba(10, 61, 122, 0.045) 0%, transparent 42%),
+    radial-gradient(circle at 88% 16%, rgba(14, 165, 233, 0.04) 0%, transparent 40%);
+}
+html[data-theme="dark"] body {
+  background-image:
+    radial-gradient(circle at 12% 8%, rgba(30, 58, 138, 0.22) 0%, transparent 44%),
+    radial-gradient(circle at 88% 16%, rgba(15, 118, 110, 0.14) 0%, transparent 42%);
+}
+
+/* Sticky Nav & Header Controls */
+.v4-cat-nav {
+  background: var(--lg-surface-nav);
+  backdrop-filter: var(--lg-blur-nav);
+  -webkit-backdrop-filter: var(--lg-blur-nav);
+  border-bottom: 1px solid var(--lg-border);
+  box-shadow: var(--lg-shadow-nav);
+}
+
+.v4-pulse-strip {
+  background: var(--lg-surface-pulse);
+  backdrop-filter: var(--lg-blur-sm);
+  -webkit-backdrop-filter: var(--lg-blur-sm);
+  border-bottom: 1px solid var(--lg-border);
+}
+.v4-pulse-item {
+  border-radius: var(--lg-radius-sm);
+}
+
+.v4-utility-vcard-btn,
+.v4-utility-page-btn,
+.v4-cat-btn,
+.v4-home-icon-btn,
+.v4-readiness-pill {
+  border-radius: var(--lg-radius-pill);
+}
+
+.v4-menu-btn,
+.v4-bell-btn {
+  border-radius: var(--lg-radius-sm);
+  background: var(--lg-surface-ghost);
+  border: 1px solid var(--lg-border);
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+}
+.v4-menu-btn:hover,
+.v4-bell-btn:hover {
+  border-color: var(--v4-navy);
+}
+
+.v4-search-input {
+  border-radius: var(--lg-radius-pill);
+  background: var(--lg-surface-input);
+  border: 1px solid var(--lg-border-input);
+  backdrop-filter: var(--lg-blur-sm);
+  -webkit-backdrop-filter: var(--lg-blur-sm);
+}
+.v4-search-input:focus {
+  border-color: var(--v4-navy);
+  box-shadow: var(--lg-focus-ring);
+}
+
+/* Buttons & CTAs */
+.v4-btn-navy,
+.v4-btn-navy-lg,
+.v4-welcome-nl-btn,
+.v4-read-inline-btn,
+.v4-cat-more-btn,
+.v4-back-front-btn,
+.v4-filtered-read-btn,
+.v4-vcard-action-btn,
+.v4-vcard-social,
+.v4-step-pager-btn {
+  border-radius: var(--lg-radius-pill);
+  transition: transform 0.16s ease, background-color 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+}
+.v4-btn-navy,
+.v4-btn-navy-lg,
+.v4-welcome-nl-btn {
+  box-shadow: var(--lg-shadow-cta);
+}
+.v4-vcard-action-btn,
+.v4-vcard-social,
+.v4-cat-more-btn,
+.v4-back-front-btn,
+.v4-filtered-read-btn {
+  background: var(--lg-surface-ghost);
+  border: 1px solid var(--lg-border);
+}
+
+/* Cards & Editorial Blocks (No blur on repeating cards for 60fps & PageSpeed 99+) */
+.v4-cover-img-btn,
+.v4-sparse-card,
+.v4-fintech-card,
+.v4-playbook-card,
+.v4-chain-header,
+.v4-macro-article,
+.v4-nl-card {
+  border-radius: var(--lg-radius-md);
+  border-color: var(--lg-border);
+  box-shadow: var(--lg-shadow-card);
+}
+.v4-sparse-card,
+.v4-fintech-card,
+.v4-playbook-card,
+.v4-chain-header,
+.v4-nl-card {
+  background: var(--lg-surface-card);
+}
+.v4-step-btn,
+.v4-sidebar-cat-btn,
+.v4-chain-tab,
+.v4-drawer-block,
+.v4-drawer-quote,
+.v4-drawer-alert,
+.v4-drawer-img,
+.v4-vcard-qr-tabs,
+.v4-vcard-qr-frame {
+  border-radius: var(--lg-radius-sm);
+}
+
+/* Backdrops, Modals & Drawers (Full BPortal Liquid Glass) */
+.v4-drawer-backdrop,
+.v4-modal-backdrop {
+  background: var(--lg-backdrop);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+.v4-modal,
+.v4-vcard-modal,
+.v4-welcome-modal {
+  border-radius: var(--lg-radius-lg);
+  background: var(--lg-surface-modal);
+  backdrop-filter: var(--lg-blur-modal);
+  -webkit-backdrop-filter: var(--lg-blur-modal);
+  border: 1px solid var(--lg-border-strong);
+  box-shadow: var(--lg-shadow-modal);
+}
+
+.v4-drawer {
+  border-radius: var(--lg-radius-lg) 0 0 var(--lg-radius-lg);
+  background: var(--lg-surface-modal);
+  backdrop-filter: var(--lg-blur-modal);
+  -webkit-backdrop-filter: var(--lg-blur-modal);
+  border-left: 1px solid var(--lg-border-strong);
+  box-shadow: var(--lg-shadow-modal);
+}
+.v4-nav-drawer {
+  border-radius: 0 var(--lg-radius-lg) var(--lg-radius-lg) 0;
+  background: var(--lg-surface-modal);
+  backdrop-filter: var(--lg-blur-modal);
+  -webkit-backdrop-filter: var(--lg-blur-modal);
+  border-right: 1px solid var(--lg-border-strong);
+  box-shadow: var(--lg-shadow-modal);
+}
+
+.v4-drawer-top,
+.v4-welcome-top,
+.v4-welcome-nl {
+  background: var(--lg-surface-subband);
+  border-color: var(--lg-border);
+}
+
+.v4-welcome-item {
+  border-radius: 16px;
+  background: var(--lg-surface-card);
+  border: 1px solid var(--lg-border);
+  box-shadow: var(--lg-shadow-card);
+  transition: transform 0.18s ease, border-color 0.18s ease;
+}
+.v4-welcome-item:hover {
+  transform: translateY(-1px);
+  border-color: var(--v4-navy-soft);
+}
+
+.v4-drawer-close,
+.v4-modal-close {
+  border-radius: var(--lg-radius-pill);
+  background: var(--lg-surface-ghost);
+  border: 1px solid var(--lg-border);
+}
+
+.v4-subscribe-input,
+.v4-welcome-nl-input,
+.v4-nl-input {
+  border-radius: var(--lg-radius-sm);
+  background: var(--lg-surface-input);
+  border: 1px solid var(--lg-border-input);
+}
+.v4-subscribe-input:focus,
+.v4-welcome-nl-input:focus,
+.v4-nl-input:focus {
+  border-color: var(--v4-navy);
+  box-shadow: var(--lg-focus-ring);
+}
+.v4-subscribe-feedback {
+  border-radius: var(--lg-radius-sm);
+}
+
+/* Floating Quick-Connect Dock */
+.v4-float-btn,
+.v4-fab-toggle {
+  border-radius: 14px;
+  backdrop-filter: var(--lg-blur-sm);
+  -webkit-backdrop-filter: var(--lg-blur-sm);
+  box-shadow: var(--lg-shadow-nav);
+}
+.v4-float-btn {
+  background: var(--lg-surface-modal);
+  border: 1px solid var(--lg-border-strong);
+}
+
+/* Mobile Performance Guard (PageSpeed 99+ & 60fps scroll) */
+@media (max-width: 768px) {
+  :root {
+    --lg-blur-sm: none;
+    --lg-blur-nav: blur(10px) saturate(140%);
+    --lg-blur-modal: blur(14px) saturate(150%);
+    --lg-surface-nav: rgba(255, 255, 255, 0.92);
+    --lg-surface-modal: rgba(255, 255, 255, 0.94);
+  }
+  html[data-theme="dark"] {
+    --lg-surface-nav: rgba(11, 18, 32, 0.92);
+    --lg-surface-modal: rgba(15, 23, 42, 0.94);
+  }
+  .v4-drawer {
+    border-radius: 0;
+  }
+  .v4-modal,
+  .v4-vcard-modal,
+  .v4-welcome-modal {
+    border-radius: 20px;
+  }
+}
+
+/* Accessibility: Reduced Motion & Reduced Transparency */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .v4-cat-nav,
+  .v4-pulse-strip,
+  .v4-modal,
+  .v4-vcard-modal,
+  .v4-welcome-modal,
+  .v4-drawer,
+  .v4-nav-drawer,
+  .v4-modal-backdrop,
+  .v4-drawer-backdrop,
+  .v4-float-btn,
+  .v4-search-input {
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
   }
 }
