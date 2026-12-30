@@ -52,6 +52,80 @@ def pick_query(item):
 
 _WIKI_CACHE = {}
 
+QUERY_TO_CATEGORIES = {
+    "gold bullion bars finance": ["Category:Silver_coins", "Category:Gold", "Category:Central_banks"],
+    "oil refinery energy": ["Category:Oil_refineries", "Category:Wind_turbines"],
+    "semiconductor microchip cleanroom": ["Category:Semiconductors", "Category:Data_centers"],
+    "artificial intelligence data center": ["Category:Data_centers", "Category:Semiconductors"],
+    "electric vehicle charging car": ["Category:Highways_in_Vietnam", "Category:Factories"],
+    "highway bridge infrastructure": ["Category:Highways_in_Vietnam", "Category:Ho_Chi_Minh_City"],
+    "container port cargo ship": ["Category:Container_ships", "Category:Airports_in_Vietnam"],
+    "central bank currency finance": ["Category:Central_banks", "Category:Bank_buildings"],
+    "stock exchange trading": ["Category:Stock_exchanges", "Category:Wall_Street"],
+    "financial chart corporate bond": ["Category:Stock_exchanges", "Category:Financial_districts"],
+    "modern apartment architecture": ["Category:Office_buildings", "Category:Ho_Chi_Minh_City"],
+    "modern bank building": ["Category:Bank_buildings", "Category:Central_banks"],
+    "mobile payment smartphone": ["Category:Smartphones", "Category:Payment_cards"],
+    "solar wind green energy": ["Category:Wind_turbines", "Category:Factories"],
+    "international airport travel": ["Category:Airports_in_Vietnam", "Category:Ho_Chi_Minh_City"],
+    "agriculture coffee harvest": ["Category:Agriculture_in_Vietnam", "Category:Durian", "Category:Coffee_beans"],
+    "supermarket retail commerce": ["Category:Shopping_malls", "Category:Supermarkets"],
+    "financial business economy": ["Category:Financial_districts", "Category:Office_buildings"],
+    "financial business city skyline": ["Category:Financial_districts", "Category:Canary_Wharf"],
+    "modern corporate office glass building": ["Category:Office_buildings", "Category:Skyscrapers_in_Tokyo"],
+    "singapore financial district skyline": ["Category:Skyscrapers_in_Singapore"],
+    "tokyo financial district building": ["Category:Skyscrapers_in_Tokyo"],
+    "ho chi minh city skyline": ["Category:Ho_Chi_Minh_City", "Category:Skyscrapers_in_Ho_Chi_Minh_City"],
+    "london canary wharf financial": ["Category:Canary_Wharf"],
+    "digital technology data network": ["Category:Data_centers", "Category:Smartphones"],
+    "asian city business district": ["Category:Central,_Hong_Kong", "Category:Skyscrapers_in_Singapore"],
+    "hong kong financial district": ["Category:Central,_Hong_Kong"],
+    "new york wall street": ["Category:Wall_Street"],
+    "seoul gangnam skyline": ["Category:Skyscrapers_in_Tokyo", "Category:Office_buildings"],
+    "banking terminal payment": ["Category:Payment_cards", "Category:Smartphones"],
+    "ecommerce warehouse logistics": ["Category:Container_ships", "Category:Shopping_malls"],
+    "factory automation robot": ["Category:Factories", "Category:Semiconductors"],
+    "railway train infrastructure": ["Category:Highways_in_Vietnam"],
+    "retail shopping mall interior": ["Category:Shopping_malls"],
+    "hanoi city architecture": ["Category:Hanoi"],
+    "corporate meeting office": ["Category:Office_buildings", "Category:Financial_districts"],
+}
+
+
+def _fetch_category_candidates(cat_title, limit=25):
+    cache_key = ("cat", cat_title, limit)
+    if cache_key in _WIKI_CACHE:
+        return _WIKI_CACHE[cache_key]
+    url = (
+        "https://commons.wikimedia.org/w/api.php?action=query&generator=categorymembers"
+        f"&gcmtitle={urllib.parse.quote(cat_title)}&gcmtype=file&gcmlimit={limit}"
+        "&prop=imageinfo&iiprop=url|mime|size&iiurlwidth=1280&format=json"
+    )
+    headers = {
+        "User-Agent": "BnewsEditorialBot/1.0 (https://bnews.bryanportfolio.io.vn; editorial@bryanportfolio.io.vn)"
+    }
+    data = {}
+    for attempt in range(3):
+        try:
+            time.sleep(0.35 * (attempt + 1))
+            req = urllib.request.Request(url, headers=headers)
+            with urllib.request.urlopen(req, timeout=15) as resp:
+                data = json.loads(resp.read().decode("utf-8"))
+            break
+        except Exception:
+            if attempt == 2:
+                return []
+    out = []
+    for p in data.get("query", {}).get("pages", {}).values():
+        ii = (p.get("imageinfo") or [{}])[0]
+        w, h = ii.get("width", 0), ii.get("height", 0)
+        if ii.get("mime", "").startswith("image/jpeg") and w >= 600 and w >= h * 0.9:
+            u = (ii.get("thumburl") or ii.get("url") or "").split("?")[0]
+            if u:
+                out.append(u)
+    _WIKI_CACHE[cache_key] = out
+    return out
+
 
 def fetch_wikimedia_candidates(query, limit=25):
     cache_key = (query, limit)
@@ -68,10 +142,12 @@ def fetch_wikimedia_candidates(query, limit=25):
     data = {}
     for attempt in range(4):
         try:
-            time.sleep(0.5 * (attempt + 1))
+            time.sleep(0.4 * (attempt + 1))
             req = urllib.request.Request(url, headers=headers)
             with urllib.request.urlopen(req, timeout=15) as resp:
                 data = json.loads(resp.read().decode("utf-8"))
+            if data.get("error", {}).get("code") == "cirrussearch-too-busy-error":
+                continue
             break
         except urllib.error.HTTPError as e:
             if e.code == 429 and attempt < 3:
@@ -85,6 +161,11 @@ def fetch_wikimedia_candidates(query, limit=25):
             u = (ii.get("thumburl") or ii.get("url") or "").split("?")[0]
             if u:
                 out.append(u)
+    if not out:
+        for cat in QUERY_TO_CATEGORIES.get(query, ["Category:Financial_districts", "Category:Office_buildings"]):
+            for u in _fetch_category_candidates(cat, limit=max(limit, 25)):
+                if u not in out:
+                    out.append(u)
     _WIKI_CACHE[cache_key] = out
     return out
 
